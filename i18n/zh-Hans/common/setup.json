@@ -323,8 +323,28 @@
       "translation": "Visual Studio Code 使用<strong>英文界面</strong>。如果不是英文显示，按 <kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>P</kbd> 打开命令列表，找到 <code>Configure Display Language</code>。选择 <code>English</code>，按提示重启。详细步骤可以在<a1>官方的显示语言更改步骤</a1>中查看。"
     },
     {
-      "source": "<a1>公式のFlutter拡張</a1>を開き、<code>Install</code> からVisual Studio Codeに入れます。Flutter拡張を入れると、Dart拡張も入ります。",
-      "translation": "打开<a1>官方的 Flutter 扩展</a1>，通过 <code>Install</code> 安装到 Visual Studio Code 中。安装 Flutter 扩展时，Dart 扩展也会一起安装。"
+      "source": "Visual Studio Codeの左側にある、四角が並んだ <code>Extensions</code> のアイコンを選びます。<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>X</kbd> でも開けます。",
+      "translation": "选择 Visual Studio Code 左侧由几个方块组成的 <code>Extensions</code> 图标。也可以按 <kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>X</kbd> 打开。"
+    },
+    {
+      "source": "検索欄に <code>Flutter</code> と入力し、名前が <code>Flutter</code>、発行元が <code>Dart Code</code> の拡張機能を探します。",
+      "translation": "在搜索框中输入 <code>Flutter</code>，找到名称为 <code>Flutter</code>、发布者为 <code>Dart Code</code> 的扩展。"
+    },
+    {
+      "source": "その拡張機能の <code>Install</code> を押し、インストールが終わるまで待ちます。Flutter拡張を入れると、Dart拡張も入ります。既に入っている場合は、次の確認へ進みます。",
+      "translation": "点击该扩展的 <code>Install</code>，等待安装完成。安装 Flutter 扩展时，也会安装 Dart 扩展。如果已经安装，请继续进行下一项检查。"
+    },
+    {
+      "source": "Visual Studio CodeのExtensionsアイコン、Flutterを入力した検索欄、発行元Dart CodeのFlutter拡張のInstallボタン",
+      "translation": "Visual Studio Code 的 Extensions 图标、已输入 Flutter 的搜索框，以及发布者为 Dart Code 的 Flutter 扩展的 Install 按钮"
+    },
+    {
+      "source": "赤枠の順に、左の <code>Extensions</code> → 検索欄 → <code>Install</code> と進みます。名前が似た拡張機能もあるので、発行元の <code>Dart Code</code> を確かめます。",
+      "translation": "按红框标出的顺序，依次操作左侧的 <code>Extensions</code> → 搜索框 → <code>Install</code>。因为有些扩展的名称相似，请确认发布者是 <code>Dart Code</code>。"
+    },
+    {
+      "source": "選ぶ拡張機能は、<a1>公式のFlutter拡張のページ</a1>でも確認できます。",
+      "translation": "也可以在<a1>官方 Flutter 扩展页面</a1>确认要选择的扩展。"
     },
     {
       "source": "Visual Studio Code の <code>Extensions</code> で、<code>Flutter</code> と <code>Dart</code> が入っていることを確かめます。",
@@ -385,6 +405,70 @@
     {
       "source": "Flutterでも、iOS向けのビルドとシミュレータにはXcodeの環境を使います。iOSの授業で使っている環境を生かし、Flutter専用の資材を追加します。実際の起動とアプリの実行は、Flutterプロジェクトを作る授業で確認します。そのとき動かない場合も、すぐにランタイムを取得し直さず、先生と原因を確認します。",
       "translation": "在 Flutter 中，面向 iOS 的构建和模拟器同样使用 Xcode 的环境。利用 iOS 课程中正在使用的环境，再添加 Flutter 专用的资源。实际的启动和应用的运行，在创建 Flutter 项目的那节课确认。那时如果运行不了，也不要马上重新获取运行时，先和老师确认原因。"
+    },
+    {
+      "source": "Android toolchainにCommand-line Toolsやライセンスの警告が出たとき",
+      "translation": "Android toolchain 出现 Command-line Tools 或许可证警告时"
+    },
+    {
+      "source": "<code>Android toolchain</code> の項目に <code>cmdline-tools component is missing</code> や <code>Android license status unknown</code> などが表示された場合は、次の手順で確認します。初回の実行先はiOSなので、Android側の警告だけで準備を止めず、対応するタイミングを先生と確認します。インストールや更新も授業内で行います。",
+      "translation": "如果 <code>Android toolchain</code> 项目中显示 <code>cmdline-tools component is missing</code> 或 <code>Android license status unknown</code> 等信息，请按以下步骤检查。首次运行使用 iOS，因此不要仅因 Android 方面的警告就停止准备，请与老师确认何时处理。安装和更新也在课堂内完成。"
+    },
+    {
+      "source": "Androidの授業で使っているAndroid SDKを、Flutterでも利用します。Android Studioで開発できていても、Flutterがライセンス確認などに使う <code>Android SDK Command-line Tools</code> が不足していたり、更新が必要だったりすることがあります。",
+      "translation": "Flutter 也会使用 Android 课上使用的 Android SDK。即使能够在 Android Studio 中开发，Flutter 用来检查许可证等的 <code>Android SDK Command-line Tools</code> 也可能尚未安装，或需要更新。"
+    },
+    {
+      "source": "Android Studioを開きます。開始画面では <code>New Project</code>・<code>Open</code> の右にある <code>…</code>（<code>More Actions</code>）から <code>SDK Manager</code> を選びます。プロジェクトを開いている場合は、メニューの <code>Tools → SDK Manager</code> を選びます。",
+      "translation": "打开 Android Studio。在启动界面中，从 <code>New Project</code>、<code>Open</code> 右侧的 <code>…</code>（<code>More Actions</code>）选择 <code>SDK Manager</code>。如果已经打开项目，请选择菜单中的 <code>Tools → SDK Manager</code>。"
+    },
+    {
+      "source": "Android Studioの開始画面で、New ProjectとOpenの右のメニューからSDK Managerを選ぶ画面",
+      "translation": "在 Android Studio 启动界面中，从 New Project 和 Open 右侧的菜单选择 SDK Manager 的界面"
+    },
+    {
+      "source": "開始画面のメニューから <code>SDK Manager</code> を開きます。",
+      "translation": "从启动界面的菜单打开 <code>SDK Manager</code>。"
+    },
+    {
+      "source": "<code>SDK Tools</code> タブを開き、<code>Android SDK Command-line Tools (latest)</code> を探します。複数の版が表示される場合も、<code>(latest)</code> が付いた項目を確認します。",
+      "translation": "打开 <code>SDK Tools</code> 选项卡，找到 <code>Android SDK Command-line Tools (latest)</code>。即使显示多个版本，也请确认带有 <code>(latest)</code> 的项目。"
+    },
+    {
+      "source": "<code>Status</code> が <code>Not installed</code>（未導入）または <code>Update available</code>（更新あり）なら、チェックを入れます。既に最新のものが入っていれば、そのまま次の診断へ進みます。",
+      "translation": "如果 <code>Status</code> 为 <code>Not installed</code>（未安装）或 <code>Update available</code>（有可用更新），请勾选。如果已经安装最新版本，请直接继续进行下一次诊断。"
+    },
+    {
+      "source": "SDK ToolsタブでAndroid SDK Command-line Tools (latest)を選択する画面",
+      "translation": "在 SDK Tools 选项卡中选择 Android SDK Command-line Tools (latest) 的界面"
+    },
+    {
+      "source": "赤枠は <code>SDK Tools</code> タブと選択するチェック欄です。この画像には右側の <code>Status</code> 列と下部の <code>Apply</code> ボタンは写っていません。自分の画面で更新の有無を確認し、選択したら適用まで進めます。",
+      "translation": "红框标出的是 <code>SDK Tools</code> 选项卡和要勾选的复选框。这张图片没有显示右侧的 <code>Status</code> 列和底部的 <code>Apply</code> 按钮。请在自己的界面中确认是否有更新，选择后继续应用更改。"
+    },
+    {
+      "source": "インストールや更新を選んだ場合は、画面下部の <code>Apply</code> を押します。確認画面の内容を確かめて <code>OK</code> を押し、ライセンスが表示されたら内容を確認して同意します。取得とインストールが終わったら <code>Finish</code> を押します。チェックを入れただけでは、インストールや更新は完了しません。",
+      "translation": "如果选择了安装或更新，请点击界面底部的 <code>Apply</code>。确认提示界面的内容后点击 <code>OK</code>；如果显示许可证，请查看内容并同意。下载和安装完成后，点击 <code>Finish</code>。仅勾选复选框并不能完成安装或更新。"
+    },
+    {
+      "source": "Terminalで、次のコマンドをもう一度実行します。",
+      "translation": "在 Terminal 中再次运行以下命令。"
+    },
+    {
+      "source": "Terminal · Command-line Toolsの導入・更新後に診断",
+      "translation": "Terminal · 安装或更新 Command-line Tools 后进行诊断"
+    },
+    {
+      "source": "Android SDKのライセンスに関する警告が残っている場合は、次のコマンドを実行します。表示されるライセンスの内容を読み、同意する場合は <code>y</code> を入力します。",
+      "translation": "如果仍有 Android SDK 许可证相关警告，请运行以下命令。阅读显示的许可证内容，如果同意，请输入 <code>y</code>。"
+    },
+    {
+      "source": "Terminal · Android SDKのライセンスを確認",
+      "translation": "Terminal · 检查 Android SDK 的许可证"
+    },
+    {
+      "source": "<code>All SDK package licenses accepted.</code> と表示されたら、もう一度 <code>flutter doctor -v</code> を実行し、<code>Android toolchain</code> の警告が解消したかを確認します。別のエラーが出る、または同じ警告が残る場合は、その出力を先生に見せてください。対処の根拠は <a1>Flutter公式のAndroid環境のトラブル対処</a1>で確認できます。",
+      "translation": "显示 <code>All SDK package licenses accepted.</code> 后，再次运行 <code>flutter doctor -v</code>，确认 <code>Android toolchain</code> 的警告是否已消除。如果出现其他错误，或相同警告仍然存在，请把输出给老师看。可以在 <a1>Flutter 官方的 Android 环境故障排查说明</a1>中确认这些处理方法的依据。"
     },
     {
       "source": "Android側で時間のかかる取得を分けて考える",
