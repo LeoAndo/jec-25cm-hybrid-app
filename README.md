@@ -234,6 +234,14 @@ python3 scripts/package-student-materials.py
 
 ZIPにはGitで管理しているプロジェクトのファイルを収録し、IDE設定・ビルド出力・ローカルSDK設定を除外します。既存ファイルの編集内容も反映します。ファイルを新しく追加した場合は、配布対象であることを確認して、そのファイルを `git add` してから再生成してください。
 
+### Web版の教科書
+
+[Web版の入口](https://leoando.github.io/jec-25cm-hybrid-app/)から、教材の版・読む言語・単元を選べます。日本語と9言語を、MonacaのM01・M02、FlutterのF01・F02の順で掲載します。授業では先生がClassroomで案内した版のURLを使ってください。ZIPでの配布も継続します。
+
+公開済みの教材ZIPをもとにするため、Web版の本文・コード・画像は同じ版のZIPと共通です。Web版には教材の版と入口へのリンクを追加し、確認済みチェックは版・単元ごとにブラウザへ保存します。端末間の同期やオフライン閲覧は行いません。
+
+Web公開は `config/web-publication.json` の開始版 `materials-2026.12.02-efbaa5d39609` からです。それ以降の正式な公開版を `versions/<版>/` に保持し、過去版は自動削除しません。教員用資料・展開済み見本・プロジェクトZIP・PDFはWeb公開しません。容量の上限は800 MBで、超える場合は公開を停止します。
+
 ### GitHub Actionsでパッケージ化・リリースする（教員用）
 
 **main更新時に自動準備し、学生向けの公開は手動で行います。** 学生からのフィードバックは随時mainへ反映し、授業前や修正がまとまったタイミングで公開します。
@@ -244,8 +252,8 @@ ZIPにはGitで管理しているプロジェクトのファイルを収録し�
 | main向けのPR | テスト、教材ZIP生成、相対リンク確認。未翻訳はSummaryに表示 | しない |
 | 配布準備の翻訳PR | 配布対象の言語の差分翻訳、別AIによる照合（訳した文が50文以上のとき）、教材ZIPの確認 | しない |
 | Run workflow（publishオフ） | mainの教材とリリースノートを再生成 | しない |
-| Run workflow（publishオン） | mainの教材とリリースノートを再生成。配布対象の未翻訳が0文ならGitHub Releasesへ添付 | する |
-| Run workflow（publishオン・allow_untranslatedオン） | 緊急公開として未翻訳だけを許可。日本語で表示される件数をリリースノートに記録 | する |
+| Run workflow（publishオン） | mainの教材とリリースノートを再生成。配布対象の未翻訳が0文ならGitHub Releasesへ添付し、Web版も配信 | する |
+| Run workflow（publishオン・allow_untranslatedオン） | 緊急公開として未翻訳だけを許可。日本語で表示される件数をリリースノートに記録し、Web版も配信 | する |
 
 **CIでは、教材の整合性と完成アプリの静的エラーを検査します。** 教材・設定・配布物の整合性（`check-teaching-materials.py`）、スクリプト自身のテスト、対訳カタログ、配布ZIPの生成に加え、MonacaのJavaScriptに `node --check`、Flutterに3.47.5で `flutter pub get` と `flutter analyze --no-pub` を実行します。Git管理下のM系・F系プロジェクトから対象を選ぶため、教材登録前の完成見本も検査されます。Monacaのテンプレート原本と標準の `www/components/` は構文検査の対象外です。静的検査に失敗した場合は、配布物の生成へ進みません。
 
@@ -274,6 +282,24 @@ CIではアプリのビルドや画面の操作を行いません。アプリが
 手動実行の開始時点のmainをパッケージ化します。公開直前にもmainを確認し、実行中に更新されていた場合は公開を中止します。その場合は最新のmainで新しく実行してください。main以外を選ぶと、パッケージの検証のみ行い、ノート生成・公開は行いません。
 
 版名は `materials-日付-コミットID` です。日付はコミット日時の日本時間で、同じコミットは同じ版になります。公開済みの版は再実行しても上書きしません。
+
+#### Web版の初回設定と公開
+
+GitHubの **Settings → Pages → Build and deployment → Source** で **GitHub Actions** を選び、環境 `github-pages` の配信元を `main` に限定します。独自ドメインは使いません。設定とマージ後、**Actions → Web textbooks → Run workflow** で `main` を選ぶと、公開済み教材からWeb版だけを配信できます。
+
+以後は **Student materials** の正式な手動公開が成功すると、Web版も配信します。通常のpush・PR・`publish`がオフの実行ではWeb公開しません。Web配信だけが失敗しても教材Releaseと前回成功したWeb版は残るため、原因を解消して **Web textbooks** を手動実行します。教材Releaseの作り直しは不要です。
+
+各配信では開始版以降の正式Releaseを取得し、チェックサム・ZIP内の版情報・安全なパスとファイル種別・相対リンクを確認します。生成HTMLはGitへコミットせずPages artifactとして配信します。容量はActionsのSummaryに表示します。案内済みの版を再配信できるよう、保持対象のRelease・ZIP・チェックサムは削除・差し替えないでください。
+
+公開後は、版固定URLからM01とF01の目次・本文・コード・画像、共通資料からの戻り先、多言語切替、進捗保存を確認します。PCでのアプリ追加は任意です。実際のアプリ追加と学校のネットワークからの到達性は、公開後に利用する環境で確認します。
+
+ローカルの確認用サイトは次のコマンドで生成します。GitHub CLIの認証が必要です。これらのコマンドでは公開しません。ポート8000が使用中なら別のポートを使います。
+
+```sh
+python3 scripts/download-web-releases.py --repo LeoAndo/jec-25cm-hybrid-app
+python3 scripts/build-web-textbooks.py --input-manifest dist/web-releases/index.json --output dist/pages
+python3 -m http.server 8000 --directory dist/pages
+```
 
 #### リリースノートとフィードバックの扱い
 
