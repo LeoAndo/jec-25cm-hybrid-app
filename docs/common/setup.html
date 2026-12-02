@@ -122,7 +122,13 @@ flutter --version</code></pre>
     <p class="step-meta">STEP 6</p><h2>Visual Studio Codeを準備する</h2>
     <p>Visual Studio Codeは<strong>英語UI</strong>で使います。英語表示でなければ、<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>P</kbd> でコマンドの一覧を開き、<code>Configure Display Language</code> を探します。<code>English</code> を選び、案内に従って再起動します。詳しくは <a href="https://code.visualstudio.com/docs/configure/locales">公式の表示言語の変更手順</a>で確認できます。</p>
     <ol>
-      <li><a href="https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter">公式のFlutter拡張</a>を開き、<code>Install</code> からVisual Studio Codeに入れます。Flutter拡張を入れると、Dart拡張も入ります。</li>
+      <li>Visual Studio Codeの左側にある、四角が並んだ <code>Extensions</code> のアイコンを選びます。<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>X</kbd> でも開けます。</li>
+      <li>検索欄に <code>Flutter</code> と入力し、名前が <code>Flutter</code>、発行元が <code>Dart Code</code> の拡張機能を探します。</li>
+      <li>その拡張機能の <code>Install</code> を押し、インストールが終わるまで待ちます。Flutter拡張を入れると、Dart拡張も入ります。既に入っている場合は、次の確認へ進みます。</li>
+    </ol>
+    <figure><img src="images/vscode-flutter-extension.png" width="624" height="461" alt="Visual Studio CodeのExtensionsアイコン、Flutterを入力した検索欄、発行元Dart CodeのFlutter拡張のInstallボタン"><figcaption>赤枠の順に、左の <code>Extensions</code> → 検索欄 → <code>Install</code> と進みます。名前が似た拡張機能もあるので、発行元の <code>Dart Code</code> を確かめます。</figcaption></figure>
+    <p>選ぶ拡張機能は、<a href="https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter">公式のFlutter拡張のページ</a>でも確認できます。</p>
+    <ol start="4">
       <li>Visual Studio Code の <code>Extensions</code> で、<code>Flutter</code> と <code>Dart</code> が入っていることを確かめます。</li>
       <li><code>View → Command Palette…</code> を開き、<code>Flutter: Run Flutter Doctor</code> を実行します。<code>Output</code> に表示された結果で、Flutterが <code>3.47.5</code> になっていることを確かめます。</li>
     </ol>
@@ -143,6 +149,28 @@ flutter --version</code></pre>
     <pre tabindex="0"><code>flutter doctor -v</code></pre>
     <p><code>Flutter</code> と <code>Xcode</code> の項目を確認します。Xcodeでアプリを動かせていても、Flutterから利用するための設定が必要なことがあります。エラーや追加の設定が表示されたら、出力を先生に見せてください。ランタイムの追加が必要かどうかも、先生と原因を確認してから判断します。Android側の準備は、Androidを使う授業の案内に合わせます。設定項目は <a href="https://docs.flutter.dev/platform-integration/ios/setup">Flutter公式のiOS環境設定</a>でも確認できます。</p>
     <div class="note"><p class="box-title">Swiftの実行環境を使う</p><p>Flutterでも、iOS向けのビルドとシミュレータにはXcodeの環境を使います。iOSの授業で使っている環境を生かし、Flutter専用の資材を追加します。実際の起動とアプリの実行は、Flutterプロジェクトを作る授業で確認します。そのとき動かない場合も、すぐにランタイムを取得し直さず、先生と原因を確認します。</p></div>
+    <h3>Android toolchainにCommand-line Toolsやライセンスの警告が出たとき</h3>
+    <p><code>Android toolchain</code> の項目に <code>cmdline-tools component is missing</code> や <code>Android license status unknown</code> などが表示された場合は、次の手順で確認します。初回の実行先はiOSなので、Android側の警告だけで準備を止めず、対応するタイミングを先生と確認します。インストールや更新も授業内で行います。</p>
+    <p>Androidの授業で使っているAndroid SDKを、Flutterでも利用します。Android Studioで開発できていても、Flutterがライセンス確認などに使う <code>Android SDK Command-line Tools</code> が不足していたり、更新が必要だったりすることがあります。</p>
+    <ol>
+      <li>Android Studioを開きます。開始画面では <code>New Project</code>・<code>Open</code> の右にある <code>…</code>（<code>More Actions</code>）から <code>SDK Manager</code> を選びます。プロジェクトを開いている場合は、メニューの <code>Tools → SDK Manager</code> を選びます。</li>
+    </ol>
+    <figure><img src="images/android-sdk-manager-menu.png" width="223" height="222" alt="Android Studioの開始画面で、New ProjectとOpenの右のメニューからSDK Managerを選ぶ画面"><figcaption>開始画面のメニューから <code>SDK Manager</code> を開きます。</figcaption></figure>
+    <ol start="2">
+      <li><code>SDK Tools</code> タブを開き、<code>Android SDK Command-line Tools (latest)</code> を探します。複数の版が表示される場合も、<code>(latest)</code> が付いた項目を確認します。</li>
+      <li><code>Status</code> が <code>Not installed</code>（未導入）または <code>Update available</code>（更新あり）なら、チェックを入れます。既に最新のものが入っていれば、そのまま次の診断へ進みます。</li>
+    </ol>
+    <figure><img src="images/android-command-line-tools.png" width="399" height="270" alt="SDK ToolsタブでAndroid SDK Command-line Tools (latest)を選択する画面"><figcaption>赤枠は <code>SDK Tools</code> タブと選択するチェック欄です。この画像には右側の <code>Status</code> 列と下部の <code>Apply</code> ボタンは写っていません。自分の画面で更新の有無を確認し、選択したら適用まで進めます。</figcaption></figure>
+    <ol start="4">
+      <li>インストールや更新を選んだ場合は、画面下部の <code>Apply</code> を押します。確認画面の内容を確かめて <code>OK</code> を押し、ライセンスが表示されたら内容を確認して同意します。取得とインストールが終わったら <code>Finish</code> を押します。チェックを入れただけでは、インストールや更新は完了しません。</li>
+      <li>Terminalで、次のコマンドをもう一度実行します。</li>
+    </ol>
+    <div class="code-head">Terminal · Command-line Toolsの導入・更新後に診断</div>
+    <pre tabindex="0"><code>flutter doctor -v</code></pre>
+    <p>Android SDKのライセンスに関する警告が残っている場合は、次のコマンドを実行します。表示されるライセンスの内容を読み、同意する場合は <code>y</code> を入力します。</p>
+    <div class="code-head">Terminal · Android SDKのライセンスを確認</div>
+    <pre tabindex="0"><code>flutter doctor --android-licenses</code></pre>
+    <p><code>All SDK package licenses accepted.</code> と表示されたら、もう一度 <code>flutter doctor -v</code> を実行し、<code>Android toolchain</code> の警告が解消したかを確認します。別のエラーが出る、または同じ警告が残る場合は、その出力を先生に見せてください。対処の根拠は <a href="https://docs.flutter.dev/install/troubleshoot#android-license-status-unknown">Flutter公式のAndroid環境のトラブル対処</a>で確認できます。</p>
     <h3>Android側で時間のかかる取得を分けて考える</h3>
     <p>Androidでの実行とAPK作成は、後の授業で扱います。必要なものの取得や配布キャッシュの展開も、先生の案内に合わせて授業内で行います。</p>
     <table><thead><tr><th>取得するもの</th><th>この授業での準備</th></tr></thead><tbody>
