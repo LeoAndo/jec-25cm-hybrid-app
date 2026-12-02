@@ -70,22 +70,6 @@
 .web-portal .web-versions { list-style: none; margin: 0 0 32px; padding: 0; }
 .web-versions li { padding: 12px 0; margin: 0; border-bottom: 1px solid var(--web-line); }
 .web-versions a { font-size: 16px; }
-.web-language { border-top: 1px solid var(--web-line); margin-top: 32px; padding-top: 32px; }
-.web-languages { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 24px; }
-.web-languages a { padding: 6px 12px; border: 1px solid var(--web-line); border-radius: 4px; }
-.web-language-control { margin-block: 24px; }
-.web-language-control label { display: block; font-weight: 700; margin-bottom: 8px; }
-.web-language-control select {
-  font: inherit;
-  color: var(--web-ink);
-  background: #fff;
-  border: 1px solid #b8c9e3;
-  border-radius: 6px;
-  padding: 8px 12px;
-  width: 100%;
-  max-width: 360px;
-  min-height: 48px;
-}
 .web-portal .web-units { list-style: none; margin: 0; padding: 0; }
 .web-units li { margin: 0; border-bottom: 1px solid var(--web-line); }
 .web-portal .web-units a { display: flex; align-items: baseline; gap: 16px; padding-block: 16px; }
@@ -95,10 +79,6 @@
 .web-portal summary { cursor: pointer; font-weight: 650; }
 .web-portal details[open] > summary { margin-bottom: 16px; }
 .web-portal details p:last-child { margin-bottom: 0; }
-.web-portal [lang="zh-Hans"] { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif; }
-.web-portal [lang="zh-Hant-HK"] { font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "PingFang TC", sans-serif; }
-.web-portal [lang="my"] { font-family: "Myanmar Sangam MN", "Myanmar MN", sans-serif; }
-.web-portal [lang="mn"] { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
 .web-version-banner {
   box-sizing: border-box;
   padding: 10px 24px;
@@ -120,6 +100,5 @@
   .web-version-banner { padding-inline: 16px; }
 }
 @media print {
-  .web-language-control, .web-languages { display: none !important; }
   .web-version-banner { padding: 0; border: 0; background: none; font-size: 9pt; }
 }

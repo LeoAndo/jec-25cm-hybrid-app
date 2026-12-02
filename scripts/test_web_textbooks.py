@@ -89,13 +89,18 @@ class WebTextbooksTest(unittest.TestCase):
         self.assertIn(f'data-progress-key="web:{self.old}:jec-one-v1"', ja)
         self.assertIn(f'data-progress-key="web:{self.old}:jec-one-v1"', en)
         self.assertIn(f'data-progress-key="web:{self.new}:jec-one-v1"', (new / "docs/one/index.html").read_text())
+        self.assertIn('<nav class="language-nav">', ja)
+        self.assertIn('<nav class="language-nav">', en)
         entrance = (old / "index.html").read_text()
-        self.assertIn('lang="en">English</h2>', entrance)
-        self.assertIn('href="docs/en/one/index.html"', entrance)
+        self.assertIn('href="docs/one/index.html"', entrance)
+        self.assertNotIn('href="docs/en/one/index.html"', entrance)
+        self.assertNotIn("web-language-select", entrance)
         self.assertNotIn("日本語M01", entrance)
         root = (self.output / "index.html").read_text()
         self.assertIn(f'href="versions/{self.new}/index.html"', root)
         self.assertIn(f'href="versions/{self.old}/index.html"', root)
+        self.assertNotIn("github.com", root)
+        self.assertNotIn(".zip", root)
         self.assertTrue((self.output / "manifest.webmanifest").is_file())
 
     def test_publication_excludes_teacher_sources_pdf_and_archives_but_keeps_materials(self):
@@ -178,6 +183,7 @@ class WebTextbooksTest(unittest.TestCase):
         self.build([self.release()])
         book = (self.output / f"versions/{self.old}/docs/one/index.html").read_text()
         self.assertNotIn("entrance.js", book)
+        self.assertFalse((self.output / "assets/entrance.js").exists())
         self.assertEqual((self.output / "manifest.webmanifest").read_bytes(), (self.assets / "manifest.webmanifest").read_bytes())
         for name in web.FONTS:
             self.assertEqual((self.output / "assets/fonts" / name).read_bytes(), (self.fonts / name).read_bytes())

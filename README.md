@@ -29,15 +29,15 @@ JEC（25CM）の「ハイブリッドアプリ開発技法」で使う教材で�
 
 ### 学生への配布
 
-学生には [最新の教材リリース](https://github.com/LeoAndo/jec-25cm-hybrid-app/releases/latest) の Assets にあるZIPを案内します（初回公開後から利用可能）。ファイル名には `hybrid-app-student-materials-2026-09-23.zip` のように版の日付が入り、展開してできるフォルダも同じ名前になります。ダウンロードフォルダでどの版か分かり、日付の違う版を同じ場所に展開しても混ざりません。
+学生には、教員がGitHub ReleasesのAssetsから取得した教材ZIPを、従来どおりGoogle Drive・Google Classroomで配布します。GitHub Releasesは教員が配布原本を管理する場所とし、学生へリリースURLは案内しません。ファイル名には `hybrid-app-student-materials-2026-09-23.zip` のように版の日付が入り、展開してできるフォルダも同じ名前になります。ダウンロードフォルダでどの版か分かり、日付の違う版を同じ場所に展開しても混ざりません。
 
 **同じ日に2回公開すると、ファイル名も展開先のフォルダ名も同じになります。** 版タグ（`materials-日付-コミットID`）は別でも、学生が見る名前は日付までしか入らないためです。同じ日に出し直すときは、Google Classroomの投稿に「古いほうのフォルダを消してから展開してください」と添えてください。
 
 展開後、はじめて授業を受ける学生は [共通資料：授業を始めるまでの準備](docs/common/setup.html) をブラウザで開き、第1コマにSTEP 1〜3、第7コマにSTEP 4〜7を進めます（同梱の `はじめに.txt` でも、単元一覧より前に案内しています）。準備が済んだら、その日の単元の教科書をブラウザで開きます。
 
-学生用ZIPには `docs` 一式と、開き方・版情報を収録します。**いまは日本語・英語（`en`）・中国語（簡体）（`zh-Hans`）・広東語（繁体・香港）（`zh-Hant-HK`）・台湾華語（`zh-Hant-TW`）・韓国語（`ko`）・スペイン語（`es`）・ミャンマー語（`my`）・アラビア語（`ar`）・モンゴル語（キリル文字）（`mn`）の全10言語（日本語＋9言語）で配布します。** 展開してできたフォルダには `docs` / `samples` / `はじめに.txt` / `VERSION.json` があります。現在の登録単元は `M01OshiList`・`M02OshiSave`・`F01StampBoard`・`F02StampRelease` で、`samples/` に各完成見本を展開済みで収録します（各単元の `docs/<スラッグ>/downloads/` のZIPにも入っています）。ただし、教科書・共通資料・`はじめに.txt`・リリースノートからは案内しません（「授業用教科書の基本方針」13）。展開したフォルダは `~/Documents`（書類）の直下に置き（`~/Documents/hybrid-app-student-materials-日付`）、学生自身が作るプロジェクトは配布フォルダの外の `~/Documents/HybridApp` に置きます（2026-09-25 先生レビュー、#135）。フォルダの直下には言語を選ぶ入口の `index.html` があり、`はじめに.txt` にも各言語の案内が付きます。入口に並ぶのは、`config/i18n.json` で `distribute: true` の言語だけです（「多言語展開」）。全9言語の翻訳と照合が完了し、入口に全言語が揃っています。`teacher` フォルダとテンプレート原本（`MonacaTemplate`・`MonacaMinimumTemplate`）は収録しません。GitHubが自動で表示する **Source code (zip)** はリポジトリ全体のため、学生用ZIPには使いません。なお、このリポジトリ自体はPublicなので、教員用ファイルもGitHub上では閲覧できます。
+学生用ZIPには `docs` 一式と、開き方・版情報を収録します。**いまは日本語・英語（`en`）・中国語（簡体）（`zh-Hans`）・広東語（繁体・香港）（`zh-Hant-HK`）・台湾華語（`zh-Hant-TW`）・韓国語（`ko`）・スペイン語（`es`）・ミャンマー語（`my`）・アラビア語（`ar`）・モンゴル語（キリル文字）（`mn`）の全10言語（日本語＋9言語）で配布します。** 展開してできたフォルダには `docs` / `samples` / `はじめに.txt` / `VERSION.json` があります。現在の登録単元は `M01OshiList`・`M02OshiSave`・`F01StampBoard`・`F02StampRelease` で、`samples/` に各完成見本を展開済みで収録します（各単元の `docs/<スラッグ>/downloads/` のZIPにも入っています）。ただし、教科書・共通資料・`はじめに.txt`・リリースノートからは案内しません（「授業用教科書の基本方針」13）。展開したフォルダは `~/Documents`（書類）の直下に置き（`~/Documents/hybrid-app-student-materials-日付`）、学生自身が作るプロジェクトは配布フォルダの外の `~/Documents/HybridApp` に置きます（2026-09-25 先生レビュー、#135）。フォルダの直下には言語を選ぶ入口の `index.html` があり、`はじめに.txt` にも各言語の案内が付きます。入口に並ぶのは、`config/i18n.json` で `distribute: true` の言語だけです（「多言語展開」）。全9言語の翻訳と照合が完了し、入口に全言語が揃っています。`teacher` フォルダとテンプレート原本（`MonacaTemplate`・`MonacaMinimumTemplate`）は収録しません。GitHubが自動で表示する **Source code (zip)** はリポジトリ全体のため、学生用ZIPには使いません。リポジトリはprivateで運用し、学生へGitHubの閲覧権限は付与しません。Web版に公開した教科書はログインなしで閲覧できます。
 
-授業中は教員が指定した版を使います。授業ごとの案内には、内容が固定された個別リリースのURLを使ってください。更新版も `~/Documents` の直下に別フォルダとして展開し、学生自身のプロジェクト（`~/Documents/HybridApp`）は上書きしません。
+授業中は教員が指定した版を使います。授業ごとの案内には、Google Drive・Google Classroomの教材ZIPと、同じ版のWeb教科書URLを使ってください。更新版も `~/Documents` の直下に別フォルダとして展開し、学生自身のプロジェクト（`~/Documents/HybridApp`）は上書きしません。
 
 **完成プロジェクト（先生が作った見本）は、学生用ZIPに同梱しますが、学生には案内しません**（2026-10-06 オーナー決定、#168）。MonacaのM01・M02とFlutterのF01・F02、全4単元を `samples/` と各単元の `downloads/` のZIPに収録しています。それまでは共通資料「困ったとき」で開き方を案内していましたが、学生が自分で書かずに見本を開いて写してしまうので、案内をやめました（「授業用教科書の基本方針」13）。
 
@@ -236,7 +236,7 @@ ZIPにはGitで管理しているプロジェクトのファイルを収録し�
 
 ### Web版の教科書
 
-[Web版の入口](https://leoando.github.io/jec-25cm-hybrid-app/)から、教材の版・読む言語・単元を選べます。日本語と9言語を、MonacaのM01・M02、FlutterのF01・F02の順で掲載します。授業では先生がClassroomで案内した版のURLを使ってください。ZIPでの配布も継続します。
+[Web版の入口](https://leoando.github.io/jec-25cm-hybrid-app/)から教材の版を選び、日本語の単元一覧を開けます。入口には言語選択を置かず、MonacaのM01・M02、FlutterのF01・F02の順で並べます。教科書を開いたあと、日本語と9言語を切り替えられます。授業では先生がClassroomで案内した版のURLを使ってください。教材ZIPは従来どおりGoogle Drive・Google Classroomで配布し、Web版にはZIPダウンロードやGitHubの変更履歴へのリンクを載せません。
 
 公開済みの教材ZIPをもとにするため、Web版の本文・コード・画像は同じ版のZIPと共通です。Web版には教材の版と入口へのリンクを追加し、確認済みチェックは版・単元ごとにブラウザへ保存します。端末間の同期やオフライン閲覧は行いません。
 
@@ -244,15 +244,15 @@ Web公開は `config/web-publication.json` の開始版 `materials-2026.12.02-ef
 
 ### GitHub Actionsでパッケージ化・リリースする（教員用）
 
-**main更新時に自動準備し、学生向けの公開は手動で行います。** 学生からのフィードバックは随時mainへ反映し、授業前や修正がまとまったタイミングで公開します。
+**main更新時に自動準備し、教材原本のRelease作成とWeb公開は手動で行います。** Releaseの教材ZIPは教員が取得し、Google Drive・Google Classroomで学生へ配布します。学生からのフィードバックは随時mainへ反映し、授業前や修正がまとまったタイミングで公開します。
 
-| 操作 | 自動で行う処理 | 学生向け公開 |
+| 操作 | 自動で行う処理 | Web公開 |
 | --- | --- | --- |
 | mainへのpush・PRマージ | テスト、完成版ZIPの再生成、教材ZIP生成、HTMLの相対リンク確認、リリースノート生成。未翻訳はSummaryに表示 | しない |
 | main向けのPR | テスト、教材ZIP生成、相対リンク確認。未翻訳はSummaryに表示 | しない |
 | 配布準備の翻訳PR | 配布対象の言語の差分翻訳、別AIによる照合（訳した文が50文以上のとき）、教材ZIPの確認 | しない |
 | Run workflow（publishオフ） | mainの教材とリリースノートを再生成 | しない |
-| Run workflow（publishオン） | mainの教材とリリースノートを再生成。配布対象の未翻訳が0文ならGitHub Releasesへ添付し、Web版も配信 | する |
+| Run workflow（publishオン） | mainの教材とリリースノートを再生成。配布対象の未翻訳が0文ならprivateリポジトリのGitHub Releasesへ原本を添付し、Web版も配信 | する |
 | Run workflow（publishオン・allow_untranslatedオン） | 緊急公開として未翻訳だけを許可。日本語で表示される件数をリリースノートに記録し、Web版も配信 | する |
 
 **CIでは、教材の整合性と完成アプリの静的エラーを検査します。** 教材・設定・配布物の整合性（`check-teaching-materials.py`）、スクリプト自身のテスト、対訳カタログ、配布ZIPの生成に加え、MonacaのJavaScriptに `node --check`、Flutterに3.47.5で `flutter pub get` と `flutter analyze --no-pub` を実行します。Git管理下のM系・F系プロジェクトから対象を選ぶため、教材登録前の完成見本も検査されます。Monacaのテンプレート原本と標準の `www/components/` は構文検査の対象外です。静的検査に失敗した場合は、配布物の生成へ進みません。
@@ -275,7 +275,7 @@ CIではアプリのビルドや画面の操作を行いません。アプリが
 3. **Actions → Student materials → Run workflow** を開きます。ブランチに **main** を選び、**publish** にチェックを入れます。**allow_untranslated** はオフのままにします。
 4. **student_notes** に学生向けの案内を日本語で入力します。
 5. **Run workflow** を押します。配布対象の言語に未翻訳があると公開前に失敗し、Summaryに言語・ページ別の件数が出ます。差分翻訳を反映してから新しく実行してください。成功すると、Releasesに教材ZIP・チェックサム・リリースノートが掲載されます。
-6. 公開された個別リリースURLを授業で案内します。ここで `docs/` を触るPRのマージを再開します。
+6. Releaseから取得した教材ZIPをGoogle Drive・Google Classroomで配布し、同じ版のWeb教科書URLを案内します。GitHubの個別リリースURLは学生へ案内しません。ここで `docs/` を触るPRのマージを再開します。
 
 授業を進められない不具合などの緊急修正に限り、**publish** と **allow_untranslated** の両方にチェックを入れて公開できます。未翻訳の文は日本語で表示され、公開ゲートを解除したことと未翻訳の件数がリリースノートに残ります。HTMLや対訳カタログの不正、ZIPの破損、mainの更新は解除できません。
 
@@ -285,7 +285,7 @@ CIではアプリのビルドや画面の操作を行いません。アプリが
 
 #### Web版の初回設定と公開
 
-GitHubの **Settings → Pages → Build and deployment → Source** で **GitHub Actions** を選び、環境 `github-pages` の配信元を `main` に限定します。独自ドメインは使いません。設定とマージ後、**Actions → Web textbooks → Run workflow** で `main` を選ぶと、公開済み教材からWeb版だけを配信できます。
+GitHub Proのprivateリポジトリから、Web教科書を一般公開する運用です。リポジトリをprivateにしてもPagesの閲覧制限にはなりません。GitHubの **Settings → Pages → Build and deployment → Source** で **GitHub Actions** を選び、環境 `github-pages` の配信元を `main` に限定します。独自ドメインは使いません。設定とマージ後、**Actions → Web textbooks → Run workflow** で `main` を選ぶと、公開済み教材からWeb版だけを配信できます。
 
 以後は **Student materials** の正式な手動公開が成功すると、Web版も配信します。通常のpush・PR・`publish`がオフの実行ではWeb公開しません。Web配信だけが失敗しても教材Releaseと前回成功したWeb版は残るため、原因を解消して **Web textbooks** を手動実行します。教材Releaseの作り直しは不要です。
 
@@ -303,10 +303,10 @@ python3 -m http.server 8000 --directory dist/pages
 
 #### リリースノートとフィードバックの扱い
 
-- GitHubの自動生成ノートに、前回公開した教材からのPR一覧を載せます。初回は過去の変更を含みます。直接mainへコミットした変更も、折りたたみのコミット一覧で確認できます。
+- GitHubの自動生成ノートは教員向けの変更記録として管理し、前回公開した教材からのPR一覧を載せます。初回は過去の変更を含みます。直接mainへコミットした変更も、折りたたみのコミット一覧で確認できます。
 - PRタイトルは学生が読んで分かる日本語にします。
 - PRに `enhancement` を付けると「教材の追加」、`bug` は「誤記・不具合の修正」、それ以外は「その他の更新」に分類されます。`skip-release-notes` はPR一覧から除外しますが、コミット一覧には残ります。
-- 自動生成はPRタイトルなどをまとめる機能です。修正内容をAIが解釈して学生への影響ややり直しの要否を書く機能ではないため、その案内は公開時の `student_notes` に記入します。
+- 自動生成はPRタイトルなどをまとめる機能です。修正内容をAIが解釈して学生への影響ややり直しの要否を書く機能ではないため、その案内は公開時の `student_notes` に記入し、必要な内容をGoogle Classroomにも掲載します。
 - フィードバックは「教材の版・単元/STEP・起きたこと」で集めます。授業を進められない不具合は修正後すぐに手動公開し、誤字や説明の補足はまとめて公開する運用がおすすめです。
 
 #### ローカルで配布ZIPを確認する
