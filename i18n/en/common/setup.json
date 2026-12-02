@@ -323,8 +323,28 @@
       "translation": "Use Visual Studio Code with the <strong>English UI</strong>. If it is not in English, press <kbd>⌘</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd> to open the command list and look for <code>Configure Display Language</code>. Choose <code>English</code> and restart as prompted. For details, see <a1>the official instructions for changing the display language</a1>."
     },
     {
-      "source": "<a1>公式のFlutter拡張</a1>を開き、<code>Install</code> からVisual Studio Codeに入れます。Flutter拡張を入れると、Dart拡張も入ります。",
-      "translation": "Open <a1>the official Flutter extension</a1> and install it into Visual Studio Code from <code>Install</code>. Installing the Flutter extension also installs the Dart extension."
+      "source": "Visual Studio Codeの左側にある、四角が並んだ <code>Extensions</code> のアイコンを選びます。<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>X</kbd> でも開けます。",
+      "translation": "Select the <code>Extensions</code> icon, made up of squares, on the left side of Visual Studio Code. You can also open it with <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>."
+    },
+    {
+      "source": "検索欄に <code>Flutter</code> と入力し、名前が <code>Flutter</code>、発行元が <code>Dart Code</code> の拡張機能を探します。",
+      "translation": "Enter <code>Flutter</code> in the search field and find the extension named <code>Flutter</code> whose publisher is <code>Dart Code</code>."
+    },
+    {
+      "source": "その拡張機能の <code>Install</code> を押し、インストールが終わるまで待ちます。Flutter拡張を入れると、Dart拡張も入ります。既に入っている場合は、次の確認へ進みます。",
+      "translation": "Click <code>Install</code> for that extension and wait for installation to finish. Installing the Flutter extension also installs the Dart extension. If it is already installed, continue to the next check."
+    },
+    {
+      "source": "Visual Studio CodeのExtensionsアイコン、Flutterを入力した検索欄、発行元Dart CodeのFlutter拡張のInstallボタン",
+      "translation": "The Extensions icon in Visual Studio Code, the search field containing Flutter, and the Install button for the Flutter extension published by Dart Code"
+    },
+    {
+      "source": "赤枠の順に、左の <code>Extensions</code> → 検索欄 → <code>Install</code> と進みます。名前が似た拡張機能もあるので、発行元の <code>Dart Code</code> を確かめます。",
+      "translation": "Follow the red boxes in order: <code>Extensions</code> on the left → search field → <code>Install</code>. Other extensions have similar names, so check that the publisher is <code>Dart Code</code>."
+    },
+    {
+      "source": "選ぶ拡張機能は、<a1>公式のFlutter拡張のページ</a1>でも確認できます。",
+      "translation": "You can also check which extension to choose on the <a1>official Flutter extension page</a1>."
     },
     {
       "source": "Visual Studio Code の <code>Extensions</code> で、<code>Flutter</code> と <code>Dart</code> が入っていることを確かめます。",
@@ -385,6 +405,70 @@
     {
       "source": "Flutterでも、iOS向けのビルドとシミュレータにはXcodeの環境を使います。iOSの授業で使っている環境を生かし、Flutter専用の資材を追加します。実際の起動とアプリの実行は、Flutterプロジェクトを作る授業で確認します。そのとき動かない場合も、すぐにランタイムを取得し直さず、先生と原因を確認します。",
       "translation": "Flutter also uses the Xcode environment for iOS builds and the simulator. You reuse the environment from your iOS class and add the files used only by Flutter. You will check the actual launch and app run in the class where you create a Flutter project. If it does not work then, do not immediately download the runtime again; find the cause with your teacher."
+    },
+    {
+      "source": "Android toolchainにCommand-line Toolsやライセンスの警告が出たとき",
+      "translation": "When Android toolchain shows Command-line Tools or license warnings"
+    },
+    {
+      "source": "<code>Android toolchain</code> の項目に <code>cmdline-tools component is missing</code> や <code>Android license status unknown</code> などが表示された場合は、次の手順で確認します。初回の実行先はiOSなので、Android側の警告だけで準備を止めず、対応するタイミングを先生と確認します。インストールや更新も授業内で行います。",
+      "translation": "If the <code>Android toolchain</code> item shows messages such as <code>cmdline-tools component is missing</code> or <code>Android license status unknown</code>, follow the steps below to check it. The first run uses iOS, so do not stop the setup just because of Android warnings. Check with your teacher when to address them. Installation and updates are also done during class."
+    },
+    {
+      "source": "Androidの授業で使っているAndroid SDKを、Flutterでも利用します。Android Studioで開発できていても、Flutterがライセンス確認などに使う <code>Android SDK Command-line Tools</code> が不足していたり、更新が必要だったりすることがあります。",
+      "translation": "Flutter also uses the Android SDK you use in your Android class. Even if you can develop in Android Studio, the <code>Android SDK Command-line Tools</code> that Flutter uses for license checks and other tasks may be missing or need an update."
+    },
+    {
+      "source": "Android Studioを開きます。開始画面では <code>New Project</code>・<code>Open</code> の右にある <code>…</code>（<code>More Actions</code>）から <code>SDK Manager</code> を選びます。プロジェクトを開いている場合は、メニューの <code>Tools → SDK Manager</code> を選びます。",
+      "translation": "Open Android Studio. On the welcome screen, choose <code>SDK Manager</code> from <code>…</code> (<code>More Actions</code>) to the right of <code>New Project</code> and <code>Open</code>. If a project is open, choose <code>Tools → SDK Manager</code> from the menu."
+    },
+    {
+      "source": "Android Studioの開始画面で、New ProjectとOpenの右のメニューからSDK Managerを選ぶ画面",
+      "translation": "Choosing SDK Manager from the menu to the right of New Project and Open on the Android Studio welcome screen"
+    },
+    {
+      "source": "開始画面のメニューから <code>SDK Manager</code> を開きます。",
+      "translation": "Open <code>SDK Manager</code> from the menu on the welcome screen."
+    },
+    {
+      "source": "<code>SDK Tools</code> タブを開き、<code>Android SDK Command-line Tools (latest)</code> を探します。複数の版が表示される場合も、<code>(latest)</code> が付いた項目を確認します。",
+      "translation": "Open the <code>SDK Tools</code> tab and find <code>Android SDK Command-line Tools (latest)</code>. Even if several versions are listed, check the item marked <code>(latest)</code>."
+    },
+    {
+      "source": "<code>Status</code> が <code>Not installed</code>（未導入）または <code>Update available</code>（更新あり）なら、チェックを入れます。既に最新のものが入っていれば、そのまま次の診断へ進みます。",
+      "translation": "If <code>Status</code> is <code>Not installed</code> or <code>Update available</code>, select the check box. If the latest version is already installed, continue to the next diagnostic check."
+    },
+    {
+      "source": "SDK ToolsタブでAndroid SDK Command-line Tools (latest)を選択する画面",
+      "translation": "Selecting Android SDK Command-line Tools (latest) on the SDK Tools tab"
+    },
+    {
+      "source": "赤枠は <code>SDK Tools</code> タブと選択するチェック欄です。この画像には右側の <code>Status</code> 列と下部の <code>Apply</code> ボタンは写っていません。自分の画面で更新の有無を確認し、選択したら適用まで進めます。",
+      "translation": "The red boxes mark the <code>SDK Tools</code> tab and the check box to select. This image does not show the <code>Status</code> column on the right or the <code>Apply</code> button at the bottom. Check your own screen for available updates, make your selection, and continue until you apply it."
+    },
+    {
+      "source": "インストールや更新を選んだ場合は、画面下部の <code>Apply</code> を押します。確認画面の内容を確かめて <code>OK</code> を押し、ライセンスが表示されたら内容を確認して同意します。取得とインストールが終わったら <code>Finish</code> を押します。チェックを入れただけでは、インストールや更新は完了しません。",
+      "translation": "If you selected an installation or update, click <code>Apply</code> at the bottom of the screen. Check the confirmation screen and click <code>OK</code>. If a license is displayed, read it and accept it. When downloading and installation are finished, click <code>Finish</code>. Selecting the check box alone does not complete the installation or update."
+    },
+    {
+      "source": "Terminalで、次のコマンドをもう一度実行します。",
+      "translation": "Run the following command again in Terminal."
+    },
+    {
+      "source": "Terminal · Command-line Toolsの導入・更新後に診断",
+      "translation": "Terminal · Run diagnostics after installing or updating Command-line Tools"
+    },
+    {
+      "source": "Android SDKのライセンスに関する警告が残っている場合は、次のコマンドを実行します。表示されるライセンスの内容を読み、同意する場合は <code>y</code> を入力します。",
+      "translation": "If warnings about Android SDK licenses remain, run the following command. Read the licenses shown and enter <code>y</code> if you agree."
+    },
+    {
+      "source": "Terminal · Android SDKのライセンスを確認",
+      "translation": "Terminal · Check the Android SDK licenses"
+    },
+    {
+      "source": "<code>All SDK package licenses accepted.</code> と表示されたら、もう一度 <code>flutter doctor -v</code> を実行し、<code>Android toolchain</code> の警告が解消したかを確認します。別のエラーが出る、または同じ警告が残る場合は、その出力を先生に見せてください。対処の根拠は <a1>Flutter公式のAndroid環境のトラブル対処</a1>で確認できます。",
+      "translation": "When <code>All SDK package licenses accepted.</code> is displayed, run <code>flutter doctor -v</code> again and check whether the <code>Android toolchain</code> warnings are resolved. If another error appears or the same warnings remain, show the output to your teacher. The basis for these steps is described in <a1>Flutter's official Android setup troubleshooting guide</a1>."
     },
     {
       "source": "Android側で時間のかかる取得を分けて考える",
