@@ -128,13 +128,13 @@ description: Add a new teaching unit to this hybrid app course repository - a Mo
    cd F01HelloFlutter && flutter pub get && flutter analyze
    ```
 
-   `flutter analyze` が何も出さない（`No issues found!`）ことを確かめてから、Flutterプロジェクトを開いた Visual Studio Code の `Flutter: Launch Emulator` でiOSシミュレータかAndroidエミュレータを起動する。エージェントは Visual Studio Code を起動せず、AGENTS.md §7の「オーナーの作業を止めない」のコマンドで起動する（すでに動いている端末は、使う前にオーナーに確かめる）。`flutter devices` で起動した端末のIDを一覧から確認し、`flutter run -d <端末ID>` で実行する。初回はiOSシミュレータのほうが軽い。Androidでビルドするときは、worktreeに `android/local.properties` が無いので環境変数で通す。
+   `flutter analyze` が何も出さない（`No issues found!`）ことを確かめてから、学生はFlutterプロジェクトを開いたVisual Studio Codeの右下から実行先を選ぶ。iOSでは `Start iOS Simulator`（起動済みならiPhone名）を選び、右下の端末名を確認して `Run > Start Debugging` で実行する。エージェントによるコマンドでの検証は、AGENTS.md §7の「オーナーの作業を止めない」のコマンドで起動する（すでに動いている端末は、使う前にオーナーに確かめる）。`flutter devices` で起動した端末のIDを一覧から確認し、`flutter run -d <端末ID>` で実行する。初回はiOSシミュレータのほうが軽い。Androidでビルドするときは、worktreeに `android/local.properties` が無いので環境変数で通す。
 
    ```sh
    cd F01HelloFlutter && ANDROID_HOME="$HOME/Library/Android/sdk" GRADLE_OPTS="-Dorg.gradle.daemon=false" flutter build apk --debug
    ```
 
-   教科書のスクリーンショットは、シミュレータ／エミュレータで撮る。動かせなかったときは、PR本文に「未確認」と書く。
+   教科書のアプリ画面はシミュレータ／エミュレータで、エディタの操作画面は英語表示のVisual Studio Codeで撮る（AGENTS.md §7）。動かせなかったときは、PR本文に「未確認」と書く。
 
 ## 2. 学生用の教科書 `docs/<スラッグ>/`
 
@@ -142,7 +142,7 @@ description: Add a new teaching unit to this hybrid app course repository - a Mo
 - `docs/<スラッグ>/index.html`。HTMLの型は、`.skip` → `.topbar` → `.shell` → `.sidebar` → `main#main`、STEPは `<section id="step-N">`。CSSとJavaScriptは `../assets/textbook.css` と `../assets/textbook.js` を読む。このリポジトリに最初の教科書がまだ無いときは、同じ型で書いてある [jec-25cm-kotlin の docs/hello-kotlin/index.html](https://github.com/LeoAndo/jec-25cm-kotlin/blob/main/docs/hello-kotlin/index.html) を手本にしてよい（型だけを借りる。Kotlin・IntelliJ IDEA・Android Studio の記述は持ち込まない）。
 - `<body data-progress-key="jec-hybrid-<スラッグ>-v1">` を書く（`jec-hybrid-hello-monaca-v1`）。ページごとに別の値にする。
 - サイドバーの `.progress` の `max` と `data-progress-label` の総数を、STEP数に合わせる。複数コマにまたがる単元は、目次をコマごとの見出し（`<p class="eyebrow">1コマ目 · STEP 00〜06</p>`）で区切る。
-- **どちらの道具を開くかを、先に書く**（README）。冒頭（`.hero` の `.tags` など）に、Monaca系は「Monaca クラウド IDE / Google Chrome」、Flutter系は「Flutter / Visual Studio Code」のように書く。Visual Studio Code は英語UIを使い、画面の項目名は `Open Folder…` などの実際の英語表記で書く。
+- **どちらの道具を開くかを、先に書く**（README）。冒頭（`.hero` の `.tags` など）に、Monaca系は「Monaca クラウド IDE / Google Chrome」、Flutter系は「Flutter / Visual Studio Code」のように書く。Visual Studio Codeの操作画面は英語表示で撮る。メニュー名は実際の英語表記を使い、初出に日本語名を添える。学生には表示言語の切り替えを求めない。
 - **本文に単元名（`M01HelloMonaca` のような `projects[].name`）の表記を必ず入れる。** `scripts/check-teaching-materials.py` がこれを探す。
 - **各STEPに、既知の技術との比較を置く。** 相手は Web基礎（HTML / CSS / JavaScript）、Java / Android、Swift / iOS のどれか（複数でもよい）。比較のないSTEPは未完成とみなす。比較ブロックは次の形で、この単元で書く言語を先頭（左端）に置く。
 
@@ -165,7 +165,7 @@ description: Add a new teaching unit to this hybrid app course repository - a Mo
 
   ZIPはGitで管理しているファイルから作るので、新しいファイルは先に `git add` する。
 - **教科書から完成プロジェクトへは案内しない**（READMEの「授業用教科書の基本方針」13、2026-10-06 #168）。「完成プロジェクトを開く」の節（`#sample-project`）は作らず、配布フォルダの `samples/` の開き方、完成版ZIPへのリンク、教員が公開したMonacaの取り込み用URL（`import_url`）も書かない。「完成プロジェクト」「samples」の語、`archive` へのリンク、configの `import_url` は `scripts/check-teaching-materials.py` が落とす。「先生が作った見本」のような言い換えも書かない。学生の提出に使う、学生自身の作品の取り込み用公開URLの説明は対象外。
-- `docs/<スラッグ>/images/` は、**その教科書で実際に使うスクリーンショットがあるときだけ**作る。Monaca系はMonaca クラウド IDEのプレビュー、Flutter系はシミュレータ／エミュレータで撮る。「ここに画像を入れる」のようなプレースホルダは置かない。`<img>` には実寸の `width` と `height` を書く。
+- `docs/<スラッグ>/images/` は、**その教科書で実際に使うスクリーンショットがあるときだけ**作る。Monaca系はMonaca クラウド IDEのプレビュー、Flutter系はアプリの結果をシミュレータ／エミュレータで、エディタの操作を英語表示のVisual Studio Codeで撮る。複数の単元に載せる同じ操作の画像は `docs/common/images/` で共有する。「ここに画像を入れる」のようなプレースホルダは置かない。`<img>` には実寸の `width` と `height` を書く。
 - **コードは、前のSTEPのコードからの変更箇所だけを見せる**（READMEの「授業用教科書の基本方針」14、#172）。**すでにあるファイルを直すSTEPは、差分ブロックにする**（#189）。「このSTEPの全コード（照合・合流用）」のような全文の折りたたみは置かない。
   - 差分ブロックは `<pre id="diff-…" class="diff">` で、足す行を `<ins>`、消す行を `<del>` で、行ごと（改行までタグの中に入れて）囲む。印のない行は、すでにファイルにある行で、学生は入力しない。あいだの変えない行は `<span class="diff-gap">⋮</span>` で省く。行頭に `+`・`-` の記号は付けない。見出しは `<div class="code-head diff-head">` で、ファイルのパスと、その枠に出てくる行の種類の凡例（足す行・消す行・すでにある行）を出す。
   - **枠は手で書かない。** configの `diffs` に登録してから、`--print-diff` で、隣り合うSTEPの照合コード（`teacher/<スラッグ>/code/NN-…`）から作る（下の「4. `config/teaching-materials.json`」）。
