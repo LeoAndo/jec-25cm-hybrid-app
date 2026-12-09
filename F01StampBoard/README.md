@@ -52,20 +52,25 @@ Flutter 3.47.5 / Dart 3.13.4で、習慣のカードとスタンプを作るコ�
 
 ## ビルドと実行
 
-Flutter 3.47.5を使い、授業期間中は `flutter upgrade` しません。
+Flutter 3.47.5を使い、授業期間中は `flutter upgrade` しません。Visual Studio Codeの `File > Open Folder…`（ファイル → フォルダーを開く…）でこのフォルダを開き、ターミナルで準備します。
 
 ```sh
 flutter pub get
 flutter analyze
+```
+
+Visual Studio Code右下のデバイス表示から `Start iOS Simulator` を選びます。すでに起動していればiPhone名を選びます。右下にiPhone名が出たら `Run > Start Debugging`（実行 → デバッグの開始）でアプリを起動します。別科目で使っているiOSランタイムを利用できます。
+
+教員がコマンドで検証するときは、起動済みの端末IDを指定します。
+
+```sh
 flutter devices
 flutter run -d <起動済みシミュレータのID>
 ```
 
-Visual Studio Codeの `File > Open Folder…` でこのフォルダを開き、`Flutter: Launch Emulator` から既存のiOSシミュレータを起動・選択できます。別科目のランタイムを再利用できる場合、追加ダウンロードは不要です。
-
 配布用のため、生成時に入った個人のiOS署名チーム指定3行は除いています。iOSシミュレータの実行に署名チームの設定は不要です。
 
-AndroidのGradle配布物は公式9.3.1の `bin.zip` にしています。Androidで実行する場合も起動済みエミュレータのIDを指定します。APKの作成・提出は後続単元の教材内で扱います。
+AndroidのGradle配布物は公式9.3.1の `bin.zip` にしています。教員がAndroidでコマンドから検証する場合も、起動済みエミュレータのIDを指定します。APKの作成・提出は後続単元の教材内で扱います。
 
 ```sh
 flutter run -d <起動済みAndroidエミュレータのID>

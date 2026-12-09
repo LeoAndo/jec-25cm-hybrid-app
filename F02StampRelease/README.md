@@ -60,16 +60,23 @@ Android用とiOS用の実装は、`pubspec.yaml`に版を書いて固定して�
 
 ## ビルドと実行
 
-Visual Studio Codeの`File > Open Folder…`でこのフォルダを開き、`Terminal > New Terminal`で実行します。授業期間中は`flutter upgrade`しません。
+Visual Studio Codeの `File > Open Folder…`（ファイル → フォルダーを開く…）でこのフォルダを開き、`Terminal > New Terminal`（ターミナル → 新しいターミナル）で準備します。授業期間中は `flutter upgrade` しません。
 
 ```sh
 flutter pub get
 flutter analyze
+```
+
+Visual Studio Code右下のデバイス表示から `Start iOS Simulator` を選びます。すでに起動していればiPhone名を選びます。右下にiPhone名が出たら `Run > Start Debugging`（実行 → デバッグの開始）でアプリを起動します。Androidで開発中のアプリを実行するときは、右下でAndroidエミュレータを選び、同じメニューから実行します。
+
+教員がコマンドで検証するときは、起動済みの端末IDを指定します。
+
+```sh
 flutter devices
 flutter run -d <起動済み端末のID>
 ```
 
-`Flutter: Launch Emulator`で既存のiOSシミュレータ、またはAndroidエミュレータを起動・選択します。既存のiOSランタイムを使える場合、追加取得は不要です。配布見本では生成時に入った個人のiOS署名チーム指定3行だけを除き、学生に署名作業は求めません。AndroidのGradleは公式9.3.1の`bin.zip`です。
+既存のiOSランタイムを使える場合、追加取得は不要です。配布見本では生成時に入った個人のiOS署名チーム指定3行だけを除き、学生に署名作業は求めません。AndroidのGradleは公式9.3.1の`bin.zip`です。
 
 提出用の通常APKは次のコマンドで作ります。既定はreleaseで、生成された設定のdebug鍵を使います。ストア配布は扱いません。
 

@@ -120,22 +120,22 @@ flutter --version</code></pre>
 
   <section id="step-6">
     <p class="step-meta">STEP 6</p><h2>Visual Studio Codeを準備する</h2>
-    <p>Visual Studio Codeは<strong>英語UI</strong>で使います。英語表示でなければ、<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>P</kbd> でコマンドの一覧を開き、<code>Configure Display Language</code> を探します。<code>English</code> を選び、案内に従って再起動します。詳しくは <a href="https://code.visualstudio.com/docs/configure/locales">公式の表示言語の変更手順</a>で確認できます。</p>
+    <p>Visual Studio Codeは、今使っている表示言語のまま進めます。教科書の写真とメニュー名は英語でそろえ、初めて使うメニューには日本語名も添えます。</p>
     <ol>
-      <li>Visual Studio Codeの左側にある、四角が並んだ <code>Extensions</code> のアイコンを選びます。<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>X</kbd> でも開けます。</li>
+      <li>Visual Studio Codeの左側にある、四角が並んだ <code>Extensions</code>（拡張機能）のアイコンを選びます。<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>X</kbd> でも開けます。</li>
       <li>検索欄に <code>Flutter</code> と入力し、名前が <code>Flutter</code>、発行元が <code>Dart Code</code> の拡張機能を探します。</li>
-      <li>その拡張機能の <code>Install</code> を押し、インストールが終わるまで待ちます。Flutter拡張を入れると、Dart拡張も入ります。既に入っている場合は、次の確認へ進みます。</li>
+      <li>その拡張機能の <code>Install</code>（インストール）を押し、インストールが終わるまで待ちます。Flutter拡張を入れると、Dart拡張も入ります。既に入っている場合は、次の確認へ進みます。</li>
     </ol>
     <figure><img src="images/vscode-flutter-extension.png" width="624" height="461" alt="Visual Studio CodeのExtensionsアイコン、Flutterを入力した検索欄、発行元Dart CodeのFlutter拡張のInstallボタン"><figcaption>赤枠の順に、左の <code>Extensions</code> → 検索欄 → <code>Install</code> と進みます。名前が似た拡張機能もあるので、発行元の <code>Dart Code</code> を確かめます。</figcaption></figure>
     <p>選ぶ拡張機能は、<a href="https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter">公式のFlutter拡張のページ</a>でも確認できます。</p>
     <ol start="4">
       <li>Visual Studio Code の <code>Extensions</code> で、<code>Flutter</code> と <code>Dart</code> が入っていることを確かめます。</li>
-      <li><code>View → Command Palette…</code> を開き、<code>Flutter: Run Flutter Doctor</code> を実行します。<code>Output</code> に表示された結果で、Flutterが <code>3.47.5</code> になっていることを確かめます。</li>
+      <li><code>View → Command Palette…</code>（表示 → コマンド パレット…）を開き、<code>Flutter: Run Flutter Doctor</code> を実行します。<code>Output</code>（出力）に表示された結果で、Flutterが <code>3.47.5</code> になっていることを確かめます。</li>
     </ol>
     <div class="note"><p class="box-title">Android Studio・Xcodeとの比較</p><p>Android StudioやXcodeでは、その言語の補完や実行機能がIDEに入っています。Visual Studio Codeでは、Flutter拡張がDartの補完やFlutterの操作を担当します。Terminalで選ばれるSDKと、拡張が使うSDKの版が同じかも確かめます。</p></div>
     <p>Terminalでは3.47.5なのにVisual Studio Codeでは違う版になる場合は、Visual Studio Codeを完全に終了して開き直します。それでも違う場合は、以前のSDK設定が残っていることがあるので、両方の結果を先生に見せます。</p>
     <p>デバイス選択は、Flutterプロジェクトを開くと表示されます。ここではまだ新しいプロジェクトを作らず、デバイス選択の項目も探しません。実際の選択と起動は、その日の教科書でプロジェクトを開いてから行います。</p>
-    <div class="check"><label><input type="checkbox" data-check="flutter-editor"><span>英語UIでFlutter・Dart拡張を使え、Visual Studio Code側もFlutter 3.47.5になった。</span></label></div>
+    <div class="check"><label><input type="checkbox" data-check="flutter-editor"><span>Flutter・Dart拡張を使え、Visual Studio Code側もFlutter 3.47.5になった。</span></label></div>
   </section>
 
   <section id="step-7">

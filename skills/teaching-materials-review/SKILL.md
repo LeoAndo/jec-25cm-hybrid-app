@@ -150,8 +150,8 @@ PY
 - `pubspec.yaml` の `name` が `package_name` と、`android/app/build.gradle.kts` の `namespace` と `applicationId` が `application_id` と一致すること。
 - プラットフォームのディレクトリが `ios/` と `android/` だけで、`web/`・`macos/`・`linux/`・`windows/` が無いこと。`test/` が無いこと。
 - `lib/` と `pubspec.yaml` の外を変えていないこと。例外は、通信を扱う単元の `android/app/src/main/AndroidManifest.xml` への `INTERNET` 追記と、`gradle-wrapper.properties` の `-bin.zip` 書き換えの2つが全単元に共通する例外（AGENTS.md §11）。通信を扱う単元で `INTERNET` の追記STEPが教科書に無ければ、releaseのAPKで通信が失敗するので「対応が必要」とする。 **これに加えて、F01・F02の配布見本では、生成時に入った作成者個人の `ios/Runner.xcodeproj/project.pbxproj` の `DEVELOPMENT_TEAM` 指定3行も除く（2026-09-24のオーナーへの確認と続行指示による例外）。** ほかの署名設定は変更せず、学生に署名作業は求めない。
-- 画面の確認は、iOSシミュレータかAndroidエミュレータで行う。READMEの「開発環境」に書いた基準のFlutter SDKと違う版で撮ったスクリーンショットは指摘する。レビュワーが動かせない場合は「未確認項目」として残す。
-- 教科書にXcodeのアプリ名（`Simulator`・`DeviceHub`）での起動手順が書かれていたら指摘する。シミュレータの選択・起動は、FlutterプロジェクトをVisual Studio Codeで開いてから、デバイス選択または `Flutter: Launch Emulator` で行う（AGENTS.md §0-B）。`flutter devices` は起動済み・接続済みの端末を一覧表示するコマンドで、シミュレータを起動しない。共通の準備資料はSDK・拡張・iOS実行環境の取得と `flutter doctor` までにし、プロジェクトを開く前に起動用の項目を探させない。Visual Studio Code は英語UIを使い、操作名が `Open Folder…` など実際の表示に合っていることを確認する。
+- アプリ画面の確認はiOSシミュレータかAndroidエミュレータ、エディタ操作の確認は英語表示のVisual Studio Codeで行う。READMEの「開発環境」に書いた基準のFlutter SDKと違う版で撮ったスクリーンショットは指摘する。レビュワーが動かせない場合は「未確認項目」として残す。
+- 教科書にXcodeのアプリ名（`Simulator`・`DeviceHub`）での起動手順が書かれていたら指摘する。学生がiOSでアプリを実行する手順は、FlutterプロジェクトをVisual Studio Codeで開き、右下で実行先を選び、iPhone名を確認して `Run > Start Debugging` とする（AGENTS.md §0-B）。`flutter devices` は起動済み・接続済みの端末を一覧表示するコマンドで、シミュレータを起動しない。共通の準備資料はSDK・拡張・iOS実行環境の取得と `flutter doctor` までにし、プロジェクトを開く前に起動用の項目を探させない。Visual Studio Codeの操作画像を英語表示で撮り、メニューの初出に実際の英語名と日本語名を併記しているかを確認する。
 - 完成プロジェクトの `README.md` が、画面の構成の表 → 使用しているAPI（または画像・素材）→ ソースコードの構成の表 → 処理の流れ → 実装のポイント → 主なパッケージ → ビルドと実行、の順になっていること。
 
 ## 完成コードの判断基準

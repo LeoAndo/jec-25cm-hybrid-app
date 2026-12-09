@@ -18,7 +18,7 @@ description: Translate the Japanese student textbooks (docs/**/*.html) into the 
 | 道具 | 使う単元 | 表示言語 | 訳文での扱い |
 | --- | --- | --- | --- |
 | Monaca クラウド IDE・ダッシュボード（Google Chrome 上） | Monaca系（M01〜） | **日本語** | 日本語のまま残し、訳をかっこで添える |
-| Visual Studio Code | Flutter系（F01〜） | **英語** | 英語のまま残す |
+| Visual Studio Code | Flutter系（F01〜） | 学生は英語または日本語。教材の画像は英語 | 英語名と、初出に併記した日本語のメニュー名を残す |
 | Xcode・Android Studio・iOSシミュレータ・Androidエミュレータ | Flutter系 | 英語 | 英語のまま残す |
 | macOS（Finder など）・Google Chrome のメニュー | 全単元 | 学生ごとに違う | 原文の日本語を残し、訳をかっこで添える |
 
@@ -137,7 +137,7 @@ description: Translate the Japanese student textbooks (docs/**/*.html) into the 
   ```
 
   原文が画面の言葉を `<code>` で囲んでいる（AGENTS.md §12）ときは検査で守られるので、閉じタグのうしろにかっこ書きを添える（`<code>プロジェクト → 公開…</code> (Project → Publish…)`）。`<strong>` で囲んでいるときは検査で守られないので、中の日本語を訳してしまわないように気を付ける。かっこの訳は、用語集の「Monacaの画面に出る言葉」の表にそろえる。Monacaを英語表示にしたときの文字と同じとは限らない。学生が見るのは日本語の画面なので、意味が伝わればよい。
-- **Visual Studio Code・Xcode・Android Studio・シミュレータ／エミュレータの画面に出る言葉。** どれも英語表示なので、原文が英語で書いているもの（**Open Folder…**、**Explorer**、**Command Palette**、**Run and Debug**、**Debug Console**）は、どの言語でも英語のまま残す。訳が要るときは、うしろにかっこで添える。原文がこれらの英語の画面名を日本語で書いていたら（「フォルダーを開く」など）、推測で英語に戻さずに訳し、PR本文に挙げる。
+- **Visual Studio Code・Xcode・Android Studio・シミュレータ／エミュレータの画面に出る言葉。** 教材の画面名は英語にそろえ、Visual Studio Codeのメニューは初出に日本語名も添える。原文が英語で書いているもの（**Open Folder…**、**Explorer**、**Command Palette**、**Run and Debug**、**Debug Console**）は、どの言語でも英語のまま残す。訳が要るときは、うしろにかっこで添える。Visual Studio Codeのメニューに併記された日本語名（「フォルダーを開く」など）は、日本語表示の学生が探せるように残す。英語名が必要な箇所に日本語だけがあれば、推測で英語に戻さず、PR本文に挙げる。
 - **macOSとGoogle Chromeの画面に出る言葉。** 原文が日本語で書いているメニュー名やフォルダ名（**移動 → ホーム**、**書類**、**デベロッパーツール**）は、日本語のまま残し、その言語での名前をかっこで添える。学生のMacの表示言語は学生ごとに違い、ChromeのメニューもmacOSの表示言語に従うためである。
 
   ```text
