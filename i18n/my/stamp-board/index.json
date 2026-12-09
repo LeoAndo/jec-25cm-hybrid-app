@@ -195,28 +195,60 @@
       "translation": "အလွတ် app ကို စတင် run ရန်"
     },
     {
-      "source": "Visual Studio Codeの<code>File &gt; Open Folder…</code>で<code>F01StampBoard</code>を選びます。<code>pubspec.yaml</code>が直接見えるフォルダです。",
-      "translation": "Visual Studio Code ၏ <code>File &gt; Open Folder…</code> တွင် <code>F01StampBoard</code> ကို ရွေးချယ်ပါ။ ၎င်းသည် <code>pubspec.yaml</code> ကို တိုက်ရိုက်တွေ့မြင်နိုင်သော folder ဖြစ်ပါသည်။"
+      "source": "Visual Studio Codeの<code>File &gt; Open Folder…</code>（ファイル → フォルダーを開く…）で、<code>書類 → HybridApp → F01StampBoard</code>を選びます。左側のファイル一覧に<code>pubspec.yaml</code>が見えたら、<code>Terminal &gt; New Terminal</code>（ターミナル → 新しいターミナル）で<code>flutter pub get</code>を実行します。",
+      "translation": "Visual Studio Code တွင် <code>File &gt; Open Folder…</code>（ファイル → フォルダーを開く…）မှ <code>書類 → HybridApp → F01StampBoard</code> (Documents → HybridApp → F01StampBoard) ကို ရွေးပါ။ ဘယ်ဘက်ရှိ ဖိုင်စာရင်းတွင် <code>pubspec.yaml</code> ကို တွေ့ရလျှင် <code>Terminal &gt; New Terminal</code>（ターミナル → 新しいターミナル）ကို ဖွင့်ပြီး <code>flutter pub get</code> ကို run ပါ။"
     },
     {
-      "source": "<code>Terminal &gt; New Terminal</code>を開き、<code>flutter pub get</code>を実行します。",
-      "translation": "<code>Terminal &gt; New Terminal</code> ကို ဖွင့်ပြီး <code>flutter pub get</code> ကို run ပါ။"
+      "source": "左側のファイル一覧で<code>lib</code>を開き、<code>main.dart</code>を選びます。Xcodeと同じように、実行先のiPhoneを選んでからアプリを実行します。",
+      "translation": "ဘယ်ဘက်ရှိ ဖိုင်စာရင်းတွင် <code>lib</code> ကို ဖွင့်ပြီး <code>main.dart</code> ကို ရွေးပါ။ Xcode သုံးသကဲ့သို့ app ကို run မလုပ်မီ အသုံးပြုမည့် iPhone ကို အရင်ရွေးပါ။"
     },
     {
-      "source": "<code>Command Palette</code>を開き、<code>Flutter: Launch Emulator</code>から既存のiOSシミュレータを選びます。",
-      "translation": "<code>Command Palette</code> ကို ဖွင့်ပြီး <code>Flutter: Launch Emulator</code> မှ လက်ရှိ iOS simulator ကို ရွေးချယ်ပါ။"
+      "source": "Visual Studio Codeのウィンドウと、右下にある実行先の表示",
+      "translation": "Visual Studio Code ဝင်းဒိုးနှင့် ညာဘက်အောက်ထောင့်တွင် ပြထားသည့် app ကို run မည့်စက်"
     },
     {
-      "source": "<code>flutter devices</code>に表示されたiOS端末のIDを使って<code>flutter run -d 端末ID</code>を実行します。端末IDという文字のまま実行しません。",
-      "translation": "<code>flutter devices</code> တွင် ပြသထားသော iOS စက်၏ ID ကို အသုံးပြု၍ <code>flutter run -d 端末ID</code> ကို run ပါ။ 端末ID (device ID) ဟူသော စာသားအတိုင်း မ run ပါနှင့်။"
+      "source": "① <strong>実行先の一覧を開く。</strong> 右下に表示された端末名をクリックします。<code>No Device</code>と表示されている場合も、同じ場所をクリックします。",
+      "translation": "① <strong>App ကို run နိုင်သည့် စက်စာရင်းကို ဖွင့်ပါ။</strong> ညာဘက်အောက်ထောင့်ရှိ စက်အမည်ကို နှိပ်ပါ။ <code>No Device</code> ဟု ပြနေလျှင်လည်း ထိုနေရာကိုပင် နှိပ်ပါ။"
     },
     {
-      "source": "<code>flutter devices</code>は一覧表示で、端末を起動するコマンドではありません。実行が完了すると白い画面の中央にHello World!が出ます。ビルドの取得待ちは先生へ状況を伝え、同じコマンドを重ねて実行しません。",
-      "translation": "<code>flutter devices</code> သည် စာရင်းပြသခြင်းသာ ဖြစ်ပြီး စက်ကို စတင် run သည့် command မဟုတ်ပါ။ Run ခြင်း ပြီးဆုံးပါက အဖြူရောင် screen ၏ အလယ်တွင် Hello World! ပေါ်လာမည် ဖြစ်ပါသည်။ Build ဒေါင်းလုဒ်စောင့်ဆိုင်းနေရပါက ဆရာ့ထံ အခြေအနေကို အသိပေးပါ၊ ထို command ကို ထပ်ခါတလဲလဲ မ run ပါနှင့်။"
+      "source": "実行先の一覧にあるStart iOS Simulatorの項目",
+      "translation": "စက်စာရင်းထဲရှိ Start iOS Simulator ကို ရွေးနိုင်သည့်နေရာ"
     },
     {
-      "source": "<code>lib/main.dart</code>のコードは、このSTEPでは変えません。<code>flutter create</code>が作ったままのコードを読みます。",
-      "translation": "ဤ STEP တွင် <code>lib/main.dart</code> ၏ code ကို မပြောင်းလဲပါ။ <code>flutter create</code> က ဖန်တီးပေးထားသည့်အတိုင်း code ကို ဖတ်ရှုပါ။"
+      "source": "② <strong>iPhoneを起動する。</strong> 一覧から<code>Start iOS Simulator</code>を選びます。項目が多ければ上の入力欄で絞り込めます。端末の一覧が別のウィンドウに開いたら、授業で使っているiPhoneを起動してVisual Studio Codeに戻ります。",
+      "translation": "② <strong>iPhone ကို ဖွင့်ပါ။</strong> စာရင်းထဲမှ <code>Start iOS Simulator</code> ကို ရွေးပါ။ ရွေးချယ်စရာများလျှင် အပေါ်ဘက်ရှိ စာရိုက်ကွက်တွင် ရိုက်ထည့်ပြီး စာရင်းကို စစ်ထုတ်နိုင်ပါသည်။ စက်စာရင်းကို သီးခြားဝင်းဒိုးတွင် ဖွင့်ပေးပါက အတန်းတွင် သုံးနေသည့် iPhone ကို ဖွင့်ပြီး Visual Studio Code သို့ ပြန်သွားပါ။"
+    },
+    {
+      "source": "起動済みのiPhone 17の行にCurrent Deviceと表示されている",
+      "translation": "ဖွင့်ထားပြီးသော iPhone 17 ၏ အတန်းတွင် Current Device ဟု ပြထားသည်"
+    },
+    {
+      "source": "すでに起動している場合は、一覧から手元のiPhone名を選びます。<code>Current Device</code>は現在の実行先です。",
+      "translation": "iPhone ကို ဖွင့်ထားပြီးသားဆိုလျှင် စာရင်းထဲမှ မိမိသုံးနေသည့် iPhone အမည်ကို ရွေးပါ။ <code>Current Device</code> သည် လက်ရှိ app ကို run ရန် ရွေးထားသည့် စက်ဖြစ်ပါသည်။"
+    },
+    {
+      "source": "英語のコマンドパレットでDebug: Start Debuggingが選ばれた状態",
+      "translation": "အင်္ဂလိပ်လို ပြထားသော command palette တွင် Debug: Start Debugging ကို ရွေးထားပုံ"
+    },
+    {
+      "source": "③ <strong>アプリを実行する。</strong> 右下がiPhone名になったら、画面上部の<code>Run &gt; Start Debugging</code>（実行 → デバッグの開始）を選びます。写真のようにコマンドパレット（<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>P</kbd>）で<code>Debug: Start Debugging</code>を検索しても、同じ操作ができます。",
+      "translation": "③ <strong>App ကို run ပါ။</strong> ညာဘက်အောက်ထောင့်တွင် iPhone အမည် ပေါ်လာလျှင် မျက်နှာပြင် အပေါ်ဘက်မှ <code>Run &gt; Start Debugging</code>（実行 → デバッグの開始）ကို ရွေးပါ။ ပုံတွင် ပြထားသကဲ့သို့ command palette (<kbd>⌘</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>) တွင် <code>Debug: Start Debugging</code> ကို ရှာဖွေရွေးချယ်၍လည်း အလားတူ run နိုင်ပါသည်။"
+    },
+    {
+      "source": "起動したiPhoneの画面中央にHello World!と表示されている",
+      "translation": "ဖွင့်ထားသော iPhone မျက်နှာပြင်အလယ်တွင် Hello World! ဟု ပေါ်နေသည်"
+    },
+    {
+      "source": "④ <strong>起動を確かめる。</strong> iPhoneの画面中央に<code>Hello World!</code>が出たら成功です。",
+      "translation": "④ <strong>App ပွင့်လာကြောင်း စစ်ဆေးပါ။</strong> iPhone မျက်နှာပြင်အလယ်တွင် <code>Hello World!</code> ဟု ပေါ်လာလျှင် အောင်မြင်ပါပြီ။"
+    },
+    {
+      "source": "初回はビルドに時間がかかります。待っても画面が変わらないときは、Visual Studio Codeの表示を先生に見せてください。",
+      "translation": "ပထမဆုံးအကြိမ် build လုပ်သည့်အခါ အချိန်ကြာတတ်ပါသည်။ စောင့်ပြီးသော်လည်း မျက်နှာပြင် မပြောင်းလဲပါက Visual Studio Code တွင် ပြနေသည်ကို ဆရာ့အား ပြပါ။"
+    },
+    {
+      "source": "このSTEPでは、<code>flutter create</code>が作ったままの<code>lib/main.dart</code>を読みます。",
+      "translation": "ဤ STEP တွင် <code>flutter create</code> က ဖန်တီးပေးထားသည့် <code>lib/main.dart</code> ကို မပြင်ရသေးသည့်အတိုင်း ဖတ်ပါမည်။"
     },
     {
       "source": "<code>lib/main.dart</code>が画面の入口です。<code>main</code>から<code>runApp</code>へ<code>MainApp</code>を渡し、<code>MainApp</code>の<code>build</code>が<code>MaterialApp</code>と<code>Scaffold</code>を返します。<code>android/</code>と<code>ios/</code>は起動の土台で、この単元では直接編集しません。",
@@ -295,20 +327,60 @@
       "translation": "သိမ်းဆည်းပြီး hot reload ပြုလုပ်ရန်"
     },
     {
-      "source": "コードは変えません。STEP 02で書いたコードの文字と大きさを自分で変えて、ホットリロードを試します。",
-      "translation": "Code ကို မပြောင်းလဲပါ။ STEP 02 တွင် ရေးခဲ့သော code ၏ စာသားနှင့် အရွယ်အစားကို မိမိကိုယ်တိုင် ပြောင်းလဲပြီး hot reload ကို စမ်းကြည့်ပါ။"
+      "source": "アプリを実行したまま、<code>lib/main.dart</code>の<code>Text</code>に書いた「今日の小さな一歩」を自分の一言に変えます。Visual Studio Code上部のデバッグツールバーで、写真の<strong>① 稲妻</strong>をクリックします。ファイルが保存され、iPhone中央の文字が変わります。保存時にすでに反映された場合は、そのまま次へ進みます。",
+      "translation": "App ကို ဆက်လက် run ထားပြီး <code>lib/main.dart</code> ထဲရှိ <code>Text</code> တွင် ရေးထားသော 「今日の小さな一歩」(ဒီနေ့ရဲ့ ခြေလှမ်းလေး) ကို မိမိစိတ်ကြိုက် စာတိုတစ်ကြောင်းဖြင့် အစားထိုးပါ။ Visual Studio Code အပေါ်ဘက်ရှိ debug toolbar တွင် ပုံထဲက <strong>① မိုးကြိုးပုံ</strong> ကို နှိပ်ပါ။ ဖိုင်ကို သိမ်းပေးပြီး iPhone အလယ်ရှိ စာသား ပြောင်းသွားပါမည်။ သိမ်းလိုက်စဉ်ကတည်းက စာသား ပြောင်းပြီးပါက နောက်တစ်ဆင့်သို့ ဆက်သွားပါ။"
     },
     {
-      "source": "実行中のまま<code>Text</code>の文字を1か所変え、保存します。ターミナルから<code>flutter run</code>している場合は、その実行中のターミナルで<code>r</code>を押すとホットリロードします。Visual Studio Codeの実行機能を使っている場合は<code>Flutter: Hot Reload</code>を選べます。",
-      "translation": "Run နေဆဲအချိန်မှာပင် <code>Text</code> ၏ စာသားကို တစ်နေရာ ပြောင်းလဲပြီး သိမ်းဆည်းပါ။ Terminal မှ <code>flutter run</code> ဖြင့် run ထားပါက ထို run နေသော terminal တွင် <code>r</code> ကို နှိပ်ခြင်းဖြင့် hot reload ပြုလုပ်နိုင်ပါသည်။ Visual Studio Code ၏ run လုပ်ဆောင်ချက်ကို အသုံးပြုနေပါက <code>Flutter: Hot Reload</code> ကို ရွေးချယ်နိုင်ပါသည်။"
+      "source": "アプリ実行中のVisual Studio Codeのデバッグツールバーに並ぶ、稲妻、円形の矢印、四角のボタン",
+      "translation": "App ကို run နေစဉ် Visual Studio Code ၏ debug toolbar ပေါ်ရှိ မိုးကြိုးပုံ၊ စက်ဝိုင်းပုံမြှားနှင့် လေးထောင့်ပုံ ခလုတ်များ"
     },
     {
-      "source": "ホットリロードはコードの変更を反映し、現在の状態をできるだけ保ちます。<code>R</code>によるホットリスタートはDart側を起動し直します。いまは状態を持たない画面ですが、後の回数の操作で違いが見えます。<code>main</code>や状態の初期値を変えた場合にはホットリスタートを使います。",
-      "translation": "Hot reload သည် code အပြောင်းအလဲများကို ထင်ဟပ်စေပြီး လက်ရှိ state ကို တတ်နိုင်သမျှ ထိန်းသိမ်းပေးပါသည်။ <code>R</code> ဖြင့် hot restart ပြုလုပ်ခြင်းသည် Dart ဘက်ခြမ်းကို အစမှ ပြန်လည်စတင်စေပါသည်။ ယခုအခါ screen တွင် state မရှိသေးသော်လည်း နောက်ပိုင်း အကြိမ်အရေအတွက် လုပ်ဆောင်ချက်များတွင် ကွာခြားချက်ကို တွေ့မြင်ရပါမည်။ <code>main</code> သို့မဟုတ် state ၏ ကနဦးတန်ဖိုးများကို ပြောင်းလဲသည့်အခါ hot restart ကို အသုံးပြုပါ။"
+      "source": "実行中のデバッグツールバーで使うボタンです。",
+      "translation": "App ကို run နေစဉ် debug toolbar တွင် အောက်ပါခလုတ်များကို သုံးနိုင်ပါသည်။"
     },
     {
-      "source": "<code>style</code>の<code>fontSize</code>を28から別の値へ変え、1回ごとの変化を確認します。エラーが出たらターミナルか<code>Problems</code>の最初のエラーを読み、閉じ括弧・カンマを確認します。実行を終了する場合は実行中のターミナルで<code>q</code>を押します。",
-      "translation": "<code>style</code> ၏ <code>fontSize</code> ကို 28 မှ အခြားတန်ဖိုးတစ်ခုသို့ ပြောင်းလဲပြီး အကြိမ်တိုင်း ပြောင်းလဲမှုကို စစ်ဆေးပါ။ Error ပေါ်လာပါက terminal သို့မဟုတ် <code>Problems</code> ရှိ ပထမဆုံး error ကို ဖတ်ရှုပြီး ပိတ်လက်သည်းကွင်းများနှင့် ကော်မာများကို စစ်ဆေးပါ။ Run နေခြင်းကို ရပ်တန့်လိုပါက run နေသော terminal တွင် <code>q</code> ကို နှိပ်ပါ။"
+      "source": "<strong>① 稲妻</strong>（<code>Save and Hot Reload</code>）でホットリロード。実行中の状態をできるだけ保って変更を反映します。",
+      "translation": "<strong>① မိုးကြိုးပုံ</strong> (<code>Save and Hot Reload</code>) ဖြင့် hot reload လုပ်ပါ။ လက်ရှိ အခြေအနေကို တတ်နိုင်သမျှ ထိန်းထားပြီး ပြင်ဆင်ချက်များကို သက်ရောက်စေပါသည်။"
+    },
+    {
+      "source": "<strong>② 円形の矢印</strong>（<code>Restart</code>）でホットリスタート。保存したコードを先頭から実行し、画面の状態を初期値に戻します。",
+      "translation": "<strong>② စက်ဝိုင်းပုံမြှား</strong> (<code>Restart</code>) ဖြင့် hot restart လုပ်ပါ။ သိမ်းထားသော code ကို အစမှ ပြန်လည် run ပြီး မျက်နှာပြင်၏ အခြေအနေကို မူလတန်ဖိုးသို့ ပြန်ထားပါသည်။"
+    },
+    {
+      "source": "<strong>③ 四角</strong>（<code>Stop</code>）でアプリの実行を終了します。",
+      "translation": "<strong>③ လေးထောင့်ပုံ</strong> (<code>Stop</code>) ကို နှိပ်၍ app ကို ရပ်ပါ။"
+    },
+    {
+      "source": "iPhone中央の表示は「今日の小さな一歩」",
+      "translation": "iPhone အလယ်တွင် 「今日の小さな一歩」(ဒီနေ့ရဲ့ ခြေလှမ်းလေး) ဟု ပြထားသည်"
+    },
+    {
+      "source": "変更前のiPhone画面の中央です。",
+      "translation": "မပြင်မီ iPhone မျက်နှာပြင် အလယ်ပိုင်းကို ပြထားပါသည်။"
+    },
+    {
+      "source": "同じ場所に「自分の小さな一歩」と表示されている",
+      "translation": "အလားတူနေရာတွင် 「自分の小さな一歩」(ကိုယ့်ရဲ့ ခြေလှမ်းလေး) ဟု ပြထားသည်"
+    },
+    {
+      "source": "変更後の例です。手元に自分の一言が出たら、ホットリロードで反映できています。",
+      "translation": "ပြင်ဆင်ပြီးနောက် ဥပမာပုံ ဖြစ်ပါသည်။ သင့် iPhone တွင် မိမိရေးထားသော စာတို ပေါ်လာပါက hot reload ဖြင့် ပြင်ဆင်ချက် သက်ရောက်ပြီးဖြစ်ပါသည်။"
+    },
+    {
+      "source": "今度は<code>fontSize</code>を28から30に変え、もう一度①をクリックして文字が大きくなることを確かめます。",
+      "translation": "ယခု <code>fontSize</code> ကို 28 မှ 30 သို့ ပြောင်းပြီး ① ကို ထပ်နှိပ်ပါ။ စာလုံးများ ပိုကြီးလာကြောင်း စစ်ဆေးပါ။"
+    },
+    {
+      "source": "後のSTEPで<code>main</code>や状態の初期値を変えたときは、保存してから円形の矢印をクリックします。",
+      "translation": "နောက်ပိုင်း STEP များတွင် <code>main</code> သို့မဟုတ် state ၏ ကနဦးတန်ဖိုးကို ပြောင်းသည့်အခါ ဖိုင်ကို သိမ်းပြီးမှ စက်ဝိုင်းပုံမြှားကို နှိပ်ပါ။"
+    },
+    {
+      "source": "アプリの実行中にツールバーが見当たらないときは、<code>View &gt; Command Palette…</code>（表示 → コマンド パレット…）を開き、更新なら<code>Flutter: Hot Reload</code>、初期値に戻すなら<code>Flutter: Hot Restart</code>、終了なら<code>Debug: Stop</code>を選びます。",
+      "translation": "App ကို run နေစဉ် toolbar ကို ရှာမတွေ့လျှင် <code>View &gt; Command Palette…</code>（表示 → コマンド パレット…）ကို ဖွင့်ပါ။ ပြင်ဆင်ချက် သက်ရောက်စေရန် <code>Flutter: Hot Reload</code>၊ မူလတန်ဖိုးသို့ ပြန်ထားရန် <code>Flutter: Hot Restart</code>၊ ရပ်ရန် <code>Debug: Stop</code> ကို ရွေးပါ။"
+    },
+    {
+      "source": "エラーが出たら<code>View &gt; Problems</code>（表示 → 問題）で最初のエラーを開き、閉じ括弧とカンマを確かめます。STEP 04へ続くので、アプリは実行したままにします。",
+      "translation": "Error ပေါ်ပါက <code>View &gt; Problems</code>（表示 → 問題）တွင် ပထမဆုံး error ကို ဖွင့်ပြီး အပိတ်ကွင်းများနှင့် ကော်မာများကို စစ်ဆေးပါ။ STEP 04 သို့ ဆက်သွားမည်ဖြစ်၍ app ကို ဆက်လက် run ထားပါ။"
     },
     {
       "source": "変更する文字とサイズはSwiftのラベル設定と同じ目的です。FlutterではWidgetを記述し直して再表示します。ホットリロードは保存したコードを実行中のアプリへ反映する機能で、ソースを端末内へ永続保存する機能ではありません。",
@@ -379,8 +451,8 @@
       "translation": "အလေ့အထကို card တစ်ခု ပြုလုပ်ရန်"
     },
     {
-      "source": "Visual Studio Codeで同じ<code>F01StampBoard</code>を開き、iOSで実行します。今日の開始状態は中央に1つの<code>Text</code>がある画面です。このSTEPでは<code>Center</code>の<code>child</code>を<code>Card</code>へ替え、習慣名・マーク・回数を1枚にまとめます。",
-      "translation": "Visual Studio Code တွင် တူညီသော <code>F01StampBoard</code> ကို ဖွင့်ပြီး iOS တွင် run ပါ။ ယနေ့ စတင်သည့် အခြေအနေမှာ အလယ်တွင် <code>Text</code> တစ်ခုတည်းသာ ရှိသော screen ဖြစ်ပါသည်။ ဤ STEP တွင် <code>Center</code> ၏ <code>child</code> ကို <code>Card</code> သို့ ပြောင်းလဲပြီး အလေ့အထအမည်၊ mark နှင့် အကြိမ်အရေအတွက်တို့ကို card တစ်ခုတည်းတွင် စုစည်းပါမည်။"
+      "source": "Visual Studio Codeで同じ<code>F01StampBoard</code>を開き、<a1>STEP 01の写真</a1>の順にiPhoneを選んで実行します。今日の開始状態は中央に1つの<code>Text</code>がある画面です。このSTEPでは<code>Center</code>の<code>child</code>を<code>Card</code>へ替え、習慣名・マーク・回数を1枚にまとめます。",
+      "translation": "Visual Studio Code တွင် ယခင် <code>F01StampBoard</code> ကို ဖွင့်ပြီး <a1>STEP 01 ရှိ ပုံများ</a1> အတိုင်း iPhone ကို ရွေး၍ run ပါ။ ယနေ့ အစတွင် မျက်နှာပြင်အလယ်၌ <code>Text</code> တစ်ခုတည်း ရှိပါသည်။ ဤ STEP တွင် <code>Center</code> ၏ <code>child</code> ကို <code>Card</code> ဖြင့် အစားထိုးပြီး အလေ့အထအမည်၊ အမှတ်အသားနှင့် အကြိမ်အရေအတွက်တို့ကို card တစ်ခုတည်းတွင် စုစည်းပါမည်။"
     },
     {
       "source": "<code>lib/main.dart</code>で、<code>child: Center(</code>の下にある、<code>child: Text(</code>で始まる1行（赤い行）を消し、同じ場所に緑の行を足します。赤い行は、STEP 04で文字や大きさを変えた行です。枠の中の文字と違っていても、その1行を消します。",
@@ -455,8 +527,8 @@
       "translation": "lib/main.dart · ဖိုင်တစ်ခုလုံး အစားထိုးရန်"
     },
     {
-      "source": "保存したら、ホットリロードではなくホットリスタートします。<code>main</code>の中で<code>runApp</code>に渡すクラスが変わったので、ホットリロードでは画面がSTEP 06のカードのまま変わりません。",
-      "translation": "သိမ်းဆည်းပြီးပါက hot reload မဟုတ်ဘဲ hot restart ပြုလုပ်ပါ။ <code>main</code> အတွင်း၌ <code>runApp</code> သို့ ပေးပို့သော class ပြောင်းလဲသွားသောကြောင့် hot reload ဖြင့်ဆိုလျှင် screen သည် STEP 06 ၏ card အတိုင်းသာ ရှိနေပြီး ပြောင်းလဲမည် မဟုတ်ပါ။"
+      "source": "保存したら、デバッグツールバーの円形の矢印（<code>Restart</code>）をクリックしてホットリスタートします。<code>main</code>の中で<code>runApp</code>に渡すクラスが変わったので、ホットリロードでは画面がSTEP 06のカードのまま変わりません。",
+      "translation": "သိမ်းပြီးလျှင် debug toolbar ရှိ စက်ဝိုင်းပုံမြှား (<code>Restart</code>) ကို နှိပ်၍ hot restart လုပ်ပါ။ <code>main</code> ထဲတွင် <code>runApp</code> သို့ ပေးပို့သော class ပြောင်းသွားသောကြောင့် hot reload သာ လုပ်ပါက မျက်နှာပြင်သည် STEP 06 ရှိ card အတိုင်း ကျန်နေပါမည်။"
     },
     {
       "source": "<code>Habit({required this.name, required this.reason, this.count = 0})</code>は名前付き引数を持つコンストラクタです。<code>required</code>は必須、<code>this.name</code>は受け取った値を同名フィールドへ代入する省略形、<code>count = 0</code>は省略時の初期値です。<code>name</code>・<code>reason</code>は<code>final</code>で一度代入した参照を再代入せず、回数<code>count</code>は<code>int</code>として後で変更します。",
@@ -571,8 +643,8 @@
       "translation": "အကြိမ်အရေအတွက်နှင့် screen ၏ ဆက်စပ်မှုကို နားလည်ရန်"
     },
     {
-      "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、3件の静的な一覧から再開します。今日は「現在の回数から表示する」という宣言的UIの使い方を操作で確かめます。",
-      "translation": "Visual Studio Code တွင် <code>F01StampBoard</code> ကို ဖွင့်ပြီး 3 ခုပါဝင်သော static စာရင်းမှ ပြန်လည်စတင်ပါ။ ယနေ့တွင် “လက်ရှိ အကြိမ်အရေအတွက်မှ ပြသခြင်း” ဟူသော declarative UI ၏ အသုံးပြုပုံကို လက်တွေ့လုပ်ဆောင်မှုဖြင့် စစ်ဆေးပါမည်။"
+      "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、<a1>STEP 01の写真</a1>と同じ手順で実行します。今日の開始画面は3件の静的な一覧です。今日は「現在の回数から表示する」という宣言的UIの使い方を操作で確かめます。",
+      "translation": "Visual Studio Code တွင် <code>F01StampBoard</code> ကို ဖွင့်ပြီး <a1>STEP 01 ရှိ ပုံများ</a1> အတိုင်း run ပါ။ ယနေ့ စဖွင့်သည့် မျက်နှာပြင်တွင် မပြောင်းလဲသေးသော အချက် 3 ခုပါ စာရင်းတစ်ခု ရှိပါသည်။ လက်ရှိ အကြိမ်အရေအတွက်ပေါ် မူတည်၍ ပြသသည့် declarative UI ၏ အလုပ်လုပ်ပုံကို ကိုယ်တိုင် စမ်းကြည့်ပါမည်။"
     },
     {
       "source": "このSTEPでは、コードは変えません。STEP 09までのコードで、回数がどの表示につながっているかを読みます。",
@@ -767,8 +839,8 @@
       "translation": "အသေးစိတ်သို့ ပေးပို့မည့် တန်ဖိုးကို သတ်မှတ်ရန်"
     },
     {
-      "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、スタンプを増減できる一覧から再開します。今日は「続けたい理由」を別の画面で読めるようにします。",
-      "translation": "Visual Studio Code တွင် <code>F01StampBoard</code> ကို ဖွင့်ပြီး stamp တိုး/လျှော့ ပြုလုပ်နိုင်သော စာရင်းမှ ပြန်လည်စတင်ပါ။ ယနေ့တွင် 「続けたい理由」 (the reason you want to keep going) ကို အခြား screen တစ်ခုတွင် ဖတ်ရှုနိုင်အောင် ပြုလုပ်ပါမည်။"
+      "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、<a1>STEP 01の写真</a1>と同じ手順で実行します。今日の開始画面はスタンプを増減できる一覧です。今日は「続けたい理由」を別の画面で読めるようにします。",
+      "translation": "Visual Studio Code တွင် <code>F01StampBoard</code> ကို ဖွင့်ပြီး <a1>STEP 01 ရှိ ပုံများ</a1> အတိုင်း run ပါ။ ယနေ့ စဖွင့်သည့် မျက်နှာပြင်တွင် stamp အရေအတွက် တိုး/လျှော့နိုင်သော စာရင်း ရှိပါသည်။ ယနေ့တွင် 「続けたい理由」(ဆက်လုပ်ချင်သည့် အကြောင်းရင်း) ကို သီးခြားမျက်နှာပြင်တစ်ခုတွင် ဖတ်နိုင်အောင် ပြုလုပ်ပါမည်။"
     },
     {
       "source": "このSTEPでは、コードは変えません。詳細へ渡す<code>Habit</code>の項目を、STEP 14までのコードで確かめます。",
@@ -915,8 +987,8 @@
       "translation": "Hot restart ဖြင့် ကနဦးအခြေအနေသို့ ပြန်လည်ရောက်ရှိသွားသည်ကို စစ်ဆေးပါ။"
     },
     {
-      "source": "<code>flutter analyze</code>をプロジェクトのターミナルで実行し、指摘があれば最初の行から直します。実行中の<code>flutter run</code>とは別のターミナルを開いて構いません。解析は画面操作の確認を代わりに行うものではありません。",
-      "translation": "Project ၏ terminal တွင် <code>flutter analyze</code> ကို run ပြီး သတိပေးချက်များ ရှိပါက ပထမဆုံး စာကြောင်းမှ စတင်၍ ပြင်ဆင်ပါ။ Run နေသော <code>flutter run</code> နှင့် မတူသည့် သီးခြား terminal တစ်ခုကို ဖွင့်နိုင်ပါသည်။ Analysis လုပ်ဆောင်ချက်သည် screen လုပ်ဆောင်ချက်များကို စစ်ဆေးခြင်းအတွက် အစားထိုး မဟုတ်ပါ။"
+      "source": "Visual Studio Codeの<code>Terminal &gt; New Terminal</code>を開き、アプリを実行したまま<code>flutter analyze</code>を実行します。指摘があれば最初の行から直します。解析は画面操作の確認を代わりに行うものではありません。",
+      "translation": "Visual Studio Code တွင် <code>Terminal &gt; New Terminal</code> ကို ဖွင့်ပြီး app ကို ဆက်လက် run ထားစဉ် <code>flutter analyze</code> ကို run ပါ။ ထောက်ပြချက်များရှိလျှင် ပထမဆုံးစာကြောင်းမှ စပြင်ပါ။ မျက်နှာပြင်ပေါ်တွင် လက်တွေ့စမ်းသပ်ခြင်းကိုလည်း သီးခြား ပြုလုပ်ရန် လိုပါသည်။"
     },
     {
       "source": "範囲を守る条件はJavaと同じです。Flutterの画面が正しく見えていても、データ・上限・遷移が合うかは操作して確かめます。構文や型の静的解析と、画面の確認を分けます。",
@@ -999,24 +1071,24 @@
       "translation": "<code>pubspec.yaml</code> ကို ရှာမတွေ့ပါ"
     },
     {
-      "source": "<code>File &gt; Open Folder…</code>で<code>F01StampBoard</code>そのものを開く。親の<code>HybridApp</code>ではない。",
-      "translation": "<code>File &gt; Open Folder…</code> တွင် <code>F01StampBoard</code> ကိုယ်တိုင်ကို ဖွင့်ပါ။ မိဘ folder ဖြစ်သော <code>HybridApp</code> မဟုတ်ပါ။"
+      "source": "<code>File &gt; Open Folder…</code>で、<code>書類 → HybridApp</code>の中の<code>F01StampBoard</code>を開く。",
+      "translation": "<code>File &gt; Open Folder…</code> မှ <code>書類 → HybridApp</code> (Documents → HybridApp) အတွင်းရှိ <code>F01StampBoard</code> ကို ဖွင့်ပါ။"
     },
     {
       "source": "端末が表示されない",
       "translation": "စက် ပေါ်မလာပါ"
     },
     {
-      "source": "<code>Flutter: Launch Emulator</code>で既存のiOS端末を起動し、<code>flutter devices</code>でIDを確認。",
-      "translation": "<code>Flutter: Launch Emulator</code> ဖြင့် လက်ရှိ iOS စက်ကို စတင် run ပြီး <code>flutter devices</code> ဖြင့် ID ကို စစ်ဆေးပါ။"
+      "source": "<a1>STEP 01の写真</a1>で右下の実行先を確かめ、<code>Start iOS Simulator</code>か起動中のiPhone名を選ぶ。一覧にどちらもないときは、一覧を開いたまま先生に見せる。",
+      "translation": "<a1>STEP 01 ရှိ ပုံများ</a1> အတိုင်း ညာဘက်အောက်ထောင့်ရှိ စက်ကို စစ်ဆေးပြီး <code>Start iOS Simulator</code> သို့မဟုတ် ဖွင့်ထားသော iPhone ၏ အမည်ကို ရွေးပါ။ နှစ်ခုစလုံး မတွေ့ပါက စာရင်းကို ဖွင့်ထားပြီး ဆရာ့အား ပြပါ။"
     },
     {
       "source": "画面が変わらない",
       "translation": "Screen ပြောင်းလဲခြင်း မရှိပါ"
     },
     {
-      "source": "保存、実行中のプロジェクト、ホットリロードの結果を確認。初期値の変更はホットリスタート。",
-      "translation": "သိမ်းဆည်းမှု၊ run နေသော project နှင့် hot reload ၏ ရလဒ်ကို စစ်ဆေးပါ။ ကနဦးတန်ဖိုးများ ပြောင်းလဲခြင်းအတွက် hot restart ကို အသုံးပြုပါ။"
+      "source": "実行中のプロジェクトと保存した文字を確かめ、<a1>STEP 03の写真</a1>の稲妻でホットリロードする。初期値を変えたときは円形の矢印でホットリスタートする。",
+      "translation": "Run နေသော project နှင့် သိမ်းထားသော စာသားကို စစ်ဆေးပြီး <a1>STEP 03 ရှိ ပုံ</a1> တွင် ပြထားသော မိုးကြိုးပုံဖြင့် hot reload လုပ်ပါ။ ကနဦးတန်ဖိုးကို ပြောင်းထားပါက စက်ဝိုင်းပုံမြှားဖြင့် hot restart လုပ်ပါ။"
     },
     {
       "source": "括弧のエラーが出た",

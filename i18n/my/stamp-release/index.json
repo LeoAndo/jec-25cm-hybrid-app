@@ -163,8 +163,8 @@
       "translation": "စာရင်းနှင့် အသေးစိတ်မှ ပြန်လည်စတင်ရန်"
     },
     {
-      "source": "Visual Studio Codeで、自分のスタンプ帳のフォルダを開きます。既に<code>F01StampBoard</code>として作っている場合は名前を変えず、その1本を育てて構いません。まだ無い場合はTerminalで次を実行し、生成した<code>F02StampRelease</code>を<code>File &gt; Open Folder…</code>で開きます。同名フォルダへ上書きしません。",
-      "translation": "Visual Studio Code တွင် မိမိ၏ Stamp board folder ကို ဖွင့်ပါ။ <code>F01StampBoard</code> အဖြစ် ပြုလုပ်ထားပြီးဖြစ်ပါက အမည်မပြောင်းလဲဘဲ ထို project ကို ဆက်လက်တည်ဆောက်နိုင်ပါသည်။ မရှိသေးပါက Terminal တွင် အောက်ပါတို့ကို run လုပ်ပြီး ထွက်ပေါ်လာသော <code>F02StampRelease</code> ကို <code>File &gt; Open Folder…</code> ဖြင့် ဖွင့်ပါ။ အမည်တူ folder ပေါ်သို့ overwrite မလုပ်ပါနှင့်။"
+      "source": "Visual Studio Codeで、自分のスタンプ帳のフォルダを開きます。既に<code>F01StampBoard</code>として作っている場合は名前を変えず、その1本を育てて構いません。まだ無い場合はTerminalで次を実行し、生成した<code>F02StampRelease</code>を<code>File &gt; Open Folder…</code>（ファイル → フォルダーを開く…）で開きます。同名フォルダへ上書きしません。",
+      "translation": "Visual Studio Code တွင် မိမိ၏ stamp board folder ကို ဖွင့်ပါ။ <code>F01StampBoard</code> အဖြစ် ပြုလုပ်ထားပြီးဖြစ်ပါက အမည်မပြောင်းဘဲ ထို project ကို ဆက်လက်တည်ဆောက်နိုင်ပါသည်။ မရှိသေးပါက Terminal တွင် အောက်ပါ command ကို run ပြီး ထွက်ပေါ်လာသော <code>F02StampRelease</code> ကို <code>File &gt; Open Folder…</code>（ファイル → フォルダーを開く…）ဖြင့် ဖွင့်ပါ။ အမည်တူ folder ကို ထပ်ရေးမိခြင်းမှ ရှောင်ပါ။"
     },
     {
       "source": "SDKはFlutter 3.47.5 / Dart 3.13.4です。不足分は<a1>共通の準備資料</a1>を授業中に確認します。既存のiOSランタイムを使い、<code>flutter upgrade</code>はしません。",
@@ -183,12 +183,84 @@
       "translation": "lib/main.dart · ဖိုင်တစ်ခုလုံး အစားထိုးရန်"
     },
     {
-      "source": "<code>Terminal &gt; New Terminal</code>で<code>flutter pub get</code>を実行し、<code>Flutter: Launch Emulator</code>で既存のiOSシミュレータを起動します。<code>flutter devices</code>でIDを読み、<code>flutter run -d 端末ID</code>で実行します。端末IDは表示された値へ置き換えます。",
-      "translation": "<code>Terminal &gt; New Terminal</code> တွင် <code>flutter pub get</code> ကို run လုပ်ပြီး <code>Flutter: Launch Emulator</code> ဖြင့် ရှိပြီးသား iOS simulator ကို စတင်ဖွင့်ပါ။ <code>flutter devices</code> ဖြင့် ID ကို ဖတ်ပြီး <code>flutter run -d 端末ID</code> ဖြင့် run လုပ်ပါ။ 端末ID (device ID) ကို ပြသထားသော တန်ဖိုးဖြင့် အစားထိုးပါ။"
+      "source": "<code>Terminal &gt; New Terminal</code>（ターミナル → 新しいターミナル）を開き、<code>flutter pub get</code>を実行します。",
+      "translation": "<code>Terminal &gt; New Terminal</code>（ターミナル → 新しいターミナル）ကို ဖွင့်ပြီး <code>flutter pub get</code> ကို run ပါ။"
     },
     {
-      "source": "コードを保存したら、<code>flutter run</code>が動いているターミナルで小文字の<code>r</code>を押すとホットリロードし、現在の<code>State</code>を保って画面を更新します。初期値や<code>initState</code>からやり直す場合は、大文字の<code>R</code>（<code>Shift + R</code>）でホットリスタートします。<code>q</code>は実行の終了です。以後、再起動による確認では<code>R</code>を使い、保存が未実装の段階では入力した習慣や回数が消えることも確かめます。",
-      "translation": "Code ကို သိမ်းဆည်းပြီးနောက် <code>flutter run</code> လုပ်ဆောင်နေသော terminal တွင် စာလုံးအသေး <code>r</code> ကို နှိပ်ပါက hot reload ပြုလုပ်ပြီး လက်ရှိ <code>State</code> ကို ထိန်းသိမ်းထားရင်း screen ကို update လုပ်ပါမည်။ မူလတန်ဖိုးများ သို့မဟုတ် <code>initState</code> မှ ပြန်လည်စတင်လိုပါက စာလုံးအကြီး <code>R</code> (<code>Shift + R</code>) ဖြင့် hot restart ပြုလုပ်ပါ။ <code>q</code> မှာ run လုပ်ခြင်းကို ရပ်တန့်ခြင်း ဖြစ်ပါသည်။ နောက်ပိုင်းတွင် ပြန်လည်စတင်ပြီး စစ်ဆေးရာ၌ <code>R</code> ကို အသုံးပြုပြီး သိမ်းဆည်းခြင်းကို မထည့်သွင်းရသေးသည့် အဆင့်တွင် ထည့်သွင်းထားသော အလေ့အထများနှင့် အကြိမ်အရေအတွက်များ ပျောက်ကွယ်သွားသည်ကိုလည်း စစ်ဆေးပါ။"
+      "source": "Visual Studio Code右下のデバイス表示をクリックします。",
+      "translation": "Visual Studio Code ၏ ညာဘက်အောက်ထောင့်တွင် ပြထားသည့် စက်အမည်နေရာကို နှိပ်ပါ။"
+    },
+    {
+      "source": "<code>Start iOS Simulator</code> を選びます。iPhoneがすでに起動しているときは、一覧にあるそのiPhone名を選びます。",
+      "translation": "<code>Start iOS Simulator</code> ကို ရွေးပါ။ iPhone ကို ဖွင့်ထားပြီးသားဆိုလျှင် စာရင်းထဲမှ ထို iPhone ၏ အမည်ကို ရွေးပါ။"
+    },
+    {
+      "source": "Visual Studio Codeの端末一覧でiOSシミュレータを起動する項目",
+      "translation": "Visual Studio Code ၏ စက်စာရင်းထဲတွင် iOS simulator ကို ဖွင့်နိုင်သည့်နေရာ"
+    },
+    {
+      "source": "端末の一覧が別のウィンドウに開いたら、授業で使っているiPhoneを起動してVisual Studio Codeに戻ります。",
+      "translation": "စက်စာရင်းကို သီးခြားဝင်းဒိုးတွင် ဖွင့်ပေးပါက အတန်းတွင် သုံးနေသည့် iPhone ကို ဖွင့်ပြီး Visual Studio Code သို့ ပြန်သွားပါ။"
+    },
+    {
+      "source": "起動済みのiPhone 17の行にCurrent Deviceと表示されている",
+      "translation": "ဖွင့်ထားပြီးသော iPhone 17 ၏ အတန်းတွင် Current Device ဟု ပြထားသည်"
+    },
+    {
+      "source": "すでに起動している場合は、一覧から手元のiPhone名を選びます。<code>Current Device</code>は現在の実行先です。",
+      "translation": "iPhone ကို ဖွင့်ထားပြီးသားဆိုလျှင် စာရင်းထဲမှ မိမိသုံးနေသည့် iPhone အမည်ကို ရွေးပါ။ <code>Current Device</code> သည် လက်ရှိ app ကို run ရန် ရွေးထားသည့် စက်ဖြစ်ပါသည်။"
+    },
+    {
+      "source": "右下の実行先がiPhone名になったら、<code>Run &gt; Start Debugging</code>（実行 → デバッグの開始）を選びます。",
+      "translation": "ညာဘက်အောက်ထောင့်တွင် run မည့်စက်အဖြစ် iPhone အမည် ပေါ်လာလျှင် <code>Run &gt; Start Debugging</code>（実行 → デバッグの開始）ကို ရွေးပါ။"
+    },
+    {
+      "source": "英語のコマンドパレットでDebug: Start Debuggingが選ばれた状態",
+      "translation": "အင်္ဂလိပ်လို ပြထားသော command palette တွင် Debug: Start Debugging ကို ရွေးထားပုံ"
+    },
+    {
+      "source": "写真は同じ操作をコマンドパレット（<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>P</kbd>）から選ぶ場合です。<code>Debug: Start Debugging</code>を選ぶと、選んだiPhoneでアプリのビルドと起動が始まります。",
+      "translation": "ပုံတွင် တူညီသော command ကို command palette (<kbd>⌘</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>) မှ ရွေးပြထားပါသည်။ <code>Debug: Start Debugging</code> ကို ရွေးလျှင် app ကို build လုပ်ပြီး ရွေးထားသော iPhone တွင် စဖွင့်ပါမည်။"
+    },
+    {
+      "source": "iPhoneにスタンプ帳の一覧が出たら、どれか1件の「詳しく見る」を開き、一覧へ戻ります。",
+      "translation": "iPhone တွင် stamp board စာရင်း ပေါ်လာလျှင် အချက်တစ်ခုခု၏ 「詳しく見る」(အသေးစိတ်ကြည့်ရန်) ကို ဖွင့်ပြီး စာရင်းသို့ ပြန်သွားပါ။"
+    },
+    {
+      "source": "iPhoneにスタンプ帳の一覧が表示され、習慣のカードに「詳しく見る」がある",
+      "translation": "iPhone တွင် stamp board စာရင်း ပေါ်နေပြီး အလေ့အထ card ပေါ်တွင် 「詳しく見る」(အသေးစိတ်ကြည့်ရန်) ရှိသည်"
+    },
+    {
+      "source": "開始コードを実行した直後は「集めたスタンプ」が0個です。",
+      "translation": "အစပြု code ကို run ပြီးပြီးချင်း 「集めたスタンプ」(စုဆောင်းထားသော stamp များ) အရေအတွက်သည် 0 ဖြစ်ပါသည်။"
+    },
+    {
+      "source": "実行中のスタンプ帳にコードの変更を反映するときは、Visual Studio Codeのデバッグツールバーを使います。",
+      "translation": "Run နေသော stamp board တွင် code ပြင်ဆင်ချက်များကို သက်ရောက်စေရန် Visual Studio Code ၏ debug toolbar ကို သုံးပါ။"
+    },
+    {
+      "source": "実行中のデバッグツールバー。左から①稲妻で更新、②円形の矢印で再起動、③四角で停止する",
+      "translation": "Run နေစဉ် ပေါ်သော debug toolbar။ ဘယ်မှညာသို့ ① မိုးကြိုးပုံဖြင့် ပြင်ဆင်ချက် သက်ရောက်စေသည်၊ ② စက်ဝိုင်းပုံမြှားဖြင့် ပြန်စသည်၊ ③ လေးထောင့်ပုံဖြင့် ရပ်သည်"
+    },
+    {
+      "source": "実行中はVisual Studio Code上部にデバッグツールバーが表示されます。ボタンにポインターを合わせると、操作名を確認できます。",
+      "translation": "Run နေစဉ် Visual Studio Code အပေါ်ဘက်တွင် debug toolbar ပေါ်နေပါသည်။ ခလုတ်ပေါ်သို့ pointer ကို တင်ကြည့်လျှင် ထိုလုပ်ဆောင်ချက်၏ အမည်ကို တွေ့နိုင်ပါသည်။"
+    },
+    {
+      "source": "<strong>① 稲妻</strong> <code>Save and Hot Reload</code> で保存し、現在の<code>State</code>を保ったまま画面を更新します。",
+      "translation": "<strong>① မိုးကြိုးပုံ</strong> <code>Save and Hot Reload</code> ဖြင့် ဖိုင်ကို သိမ်းပြီး လက်ရှိ <code>State</code> ကို ထိန်းထားလျက် မျက်နှာပြင်ကို update လုပ်ပါ။"
+    },
+    {
+      "source": "<strong>② 円形の矢印</strong> <code>Restart</code> でDartの処理を最初から実行します。コードを保存してから押します。",
+      "translation": "<strong>② စက်ဝိုင်းပုံမြှား</strong> <code>Restart</code> ဖြင့် Dart code ကို အစမှ ပြန်လည် run ပါ။ Code ကို သိမ်းပြီးမှ နှိပ်ပါ။"
+    },
+    {
+      "source": "<strong>③ 四角</strong> <code>Stop</code> でデバッグ実行を終了します。再び起動するときは <code>Run &gt; Start Debugging</code> を選びます。",
+      "translation": "<strong>③ လေးထောင့်ပုံ</strong> <code>Stop</code> ဖြင့် debug run ကို ရပ်ပါ။ ပြန်ဖွင့်လိုလျှင် <code>Run &gt; Start Debugging</code> ကို ရွေးပါ။"
+    },
+    {
+      "source": "ホットリロードでは押した回数が残ります。ホットリスタートすると、習慣と回数の保存を実装するまでは初期の3件・0回に戻ります。",
+      "translation": "Hot reload လုပ်ပါက နှိပ်ထားသည့် အကြိမ်အရေအတွက် ကျန်ရှိပါသည်။ အလေ့အထများနှင့် အကြိမ်အရေအတွက်ကို သိမ်းနိုင်အောင် မရေးရသေးမီ hot restart လုပ်လျှင် မူလအလေ့အထ 3 ခုသို့ ပြန်သွားပြီး တစ်ခုစီ၏ အကြိမ်အရေအတွက်သည် 0 ဖြစ်သွားပါသည်။"
     },
     {
       "source": "開始コード",
@@ -463,8 +535,8 @@
       "translation": "ပြီးစီးမှုကို စောင့်ဆိုင်းသည့် code ကို ဖတ်ရှုရန်"
     },
     {
-      "source": "Visual Studio Codeで同じスタンプ帳を開きます。開始状態は「入力で追加できるが、再起動で消える」です。今日は記録を端末へ残します。",
-      "translation": "Visual Studio Code တွင် တူညီသော Stamp board ကို ဖွင့်ပါ။ စတင်သည့် အခြေအနေမှာ “ထည့်သွင်း၍ ထပ်ပေါင်းနိုင်သော်လည်း restart ပြုလုပ်ချိန်တွင် ပျောက်ကွယ်သွားသည်” ဖြစ်ပါသည်။ ယနေ့တွင် မှတ်တမ်းများကို စက်ထဲသို့ သိမ်းဆည်းထားပါမည်။"
+      "source": "Visual Studio Codeで同じスタンプ帳を開き、<a1>STEP 00の写真</a1>と同じ手順でiPhoneに表示します。開始状態は「入力で追加できるが、再起動で消える」です。今日は記録を端末へ残します。",
+      "translation": "Visual Studio Code တွင် ယခင် stamp board ကို ဖွင့်ပြီး <a1>STEP 00 ရှိ ပုံများ</a1> အတိုင်း iPhone တွင် ပြသပါ။ ယခုအဆင့်တွင် စာရိုက်ထည့်၍ အသစ်ထည့်နိုင်သော်လည်း app ကို ပြန်ဖွင့်လျှင် ပျောက်သွားပါသည်။ ယနေ့တွင် မှတ်တမ်းများကို စက်ထဲတွင် သိမ်းထားပါမည်။"
     },
     {
       "source": "このSTEPでは、コードは変えません。保存の処理を書く前に、完了を待つ処理の流れを読みます。",
@@ -507,12 +579,12 @@
       "translation": "<code>shared_preferences</code> သည် လုပ်ဆောင်ချက်များကို အကောင်အထည်ဖော်ရန် Android အတွက် <code>shared_preferences_android</code> နှင့် iOS အတွက် <code>shared_preferences_foundation</code> ဟူသော သီးခြား package များကို အသုံးပြုပါသည်။ ဒုတိယနှင့် တတိယစာကြောင်းတို့သည် ထိုအကောင်အထည်ဖော်မှုများ၏ version ကို ဤအတန်းအတွက် စစ်ဆေးထားသော version များအဖြစ် သတ်မှတ်ပေးပါသည်။ ထိုစာကြောင်းများကို မရေးပါက <code>flutter pub get</code> ကို run လုပ်သည့်နေ့တွင် နောက်ဆုံးထွက်ရှိသော version များကို ထည့်သွင်းမည်ဖြစ်ပြီး အတန်းအတွက် စစ်ဆေးထားသော version များနှင့် ကွာခြားနိုင်ပါသည်။ Android ၏ Gradle တွင် library ၏ version ကို နံပါတ်ဖြင့် သတ်မှတ်သည့် အတွေးအခေါ်နှင့် အတူတူပင် ဖြစ်ပါသည်။"
     },
     {
-      "source": "実行中のアプリを<code>q</code>で終了し、<code>flutter pub get</code>を実行します。新しいネイティブプラグインを加えたのでホットリロードだけで済ませず、下の<code>lib/main.dart</code>の書き換えを終えてから、<code>flutter run -d 端末ID</code>で起動し直します。",
-      "translation": "Run နေသော app ကို <code>q</code> ဖြင့် ရပ်တန့်ပြီး <code>flutter pub get</code> ကို run လုပ်ပါ။ Native plugin အသစ်ကို ထည့်သွင်းထားသောကြောင့် hot reload ဖြင့်သာ မပြီးဆုံးစေဘဲ အောက်ပါ <code>lib/main.dart</code> ပြင်ရေးခြင်းကို ပြီးအောင်လုပ်ပြီးမှ <code>flutter run -d 端末ID</code> (端末ID = device ID) ဖြင့် ပြန်လည်စတင်ပါ။"
+      "source": "デバッグツールバーの四角 <code>Stop</code> で実行を終了し、ターミナルで<code>flutter pub get</code>を実行します。下の<code>lib/main.dart</code>を書き換えて保存したら、右下のiPhone名を確認し、<code>Run &gt; Start Debugging</code>でビルドし直します。これで新しいネイティブプラグインがアプリに組み込まれます。",
+      "translation": "Debug toolbar ရှိ လေးထောင့်ပုံ <code>Stop</code> ဖြင့် app ကို ရပ်ပြီး terminal တွင် <code>flutter pub get</code> ကို run ပါ။ အောက်ပါအတိုင်း <code>lib/main.dart</code> ကို ပြင်ပြီး သိမ်းပါ။ ညာဘက်အောက်ထောင့်ရှိ iPhone အမည်ကို စစ်ဆေးပြီး <code>Run &gt; Start Debugging</code> ဖြင့် ပြန်၍ build လုပ်ပါ။ ဤနည်းဖြင့် native plugin အသစ်သည် app ထဲတွင် ပါဝင်လာပါမည်။"
     },
     {
-      "source": "起動し直さずに<code>r</code>で反映すると、ターミナルにはエラーが出ませんが、スタンプを押しても習慣を追加しても「保存できませんでした。」で始まる文が出るだけで、保存できません。続けて<code>R</code>を押すと、画面全体が赤くなり<code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code>と出ます。<code>r</code>と<code>R</code>はDartのコードを入れ替えるだけで、アプリのビルドをやり直しません。新しいプラグインは、ビルドし直したアプリにだけ組み込まれます。そのときは<code>q</code>で終了し、<code>flutter run -d 端末ID</code>で起動し直します。",
-      "translation": "ပြန်လည်မစတင်ဘဲ <code>r</code> ဖြင့် update လုပ်ပါက terminal တွင် error မပြသသော်လည်း stamp နှိပ်ခြင်း သို့မဟုတ် အလေ့အထ ထည့်သွင်းခြင်း ပြုလုပ်သည့်အခါ 「保存できませんでした。」 (Could not save.) ဖြင့် စတင်သော စာကြောင်းသာ ပေါ်လာပြီး မည်သည့်အရာမျှ သိမ်းဆည်း၍ မရပါ။ ဆက်လက်၍ <code>R</code> ကို နှိပ်ပါက screen တစ်ခုလုံး နီသွားပြီး <code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code> ဟု ပေါ်လာပါမည်။ <code>r</code> နှင့် <code>R</code> သည် Dart code ကိုသာ အစားထိုးခြင်းဖြစ်ပြီး app ကို rebuild မလုပ်ပါ။ Plugin အသစ်သည် rebuild ပြုလုပ်ထားသော app တွင်သာ ပါဝင်နိုင်ပါသည်။ ထိုအခါတွင် <code>q</code> ဖြင့် ရပ်တန့်ပြီး <code>flutter run -d 端末ID</code> (端末ID = device ID) ဖြင့် ပြန်လည်စတင်ပါ။"
+      "source": "ホットリロードとホットリスタートは、どちらもDartのコードを反映する操作です。プラグイン追加後にこの操作だけを行うと、スタンプを押したときに「保存できませんでした。」と表示されたり、赤い画面に<code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code>と出たりします。そのときは、上の手順でアプリを止めてビルドし直します。",
+      "translation": "Hot reload နှင့် hot restart နှစ်မျိုးစလုံးသည် Dart code ၏ ပြင်ဆင်ချက်များကို သက်ရောက်စေပါသည်။ Plugin ထည့်ပြီးနောက် ထိုလုပ်ဆောင်ချက်များဖြင့်သာ update လုပ်ပါက stamp နှိပ်သောအခါ 「保存できませんでした。」(သိမ်း၍ မရပါ) ဟု ပေါ်နိုင်သလို အနီရောင်မျက်နှာပြင်တွင် <code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code> ဟုလည်း ပေါ်နိုင်ပါသည်။ ထိုအခါ အထက်ပါအဆင့်များအတိုင်း app ကို ရပ်ပြီး ပြန်၍ build လုပ်ပါ။"
     },
     {
       "source": "<code>import</code>でパッケージを読み込み、<code>State</code>に<code>SharedPreferencesAsync</code>を1つ持ちます。保存キー<code>storageKey</code>も1か所です。このAPIだけを使い、旧APIやキャッシュ付きAPIを混ぜません。",
@@ -663,8 +735,8 @@
       "translation": "အလေ့အထအသစ်တစ်ခု ထည့်သွင်းပြီး stamp ကို အကြိမ်အနည်းငယ် နှိပ်ပါ။"
     },
     {
-      "source": "アプリを終了して再起動するか、開発中はホットリスタートします。",
-      "translation": "App ကို ပိတ်၍ ပြန်ဖွင့်ပါ သို့မဟုတ် development ပြုလုပ်နေစဉ် hot restart ပြုလုပ်ပါ။"
+      "source": "デバッグツールバーの円形の矢印 <code>Restart</code> でホットリスタートし、起動時の読み込みをもう一度実行します。アプリを終了してから試すときは、四角 <code>Stop</code> を押し、<code>Run &gt; Start Debugging</code> で再び起動します。",
+      "translation": "Debug toolbar ရှိ စက်ဝိုင်းပုံမြှား <code>Restart</code> ဖြင့် hot restart လုပ်ပြီး app ဖွင့်ချိန်တွင် ဒေတာဖတ်ယူမှုကို ပြန်လည် run ပါ။ App ကို လုံးဝရပ်ပြီးမှ စမ်းလိုပါက လေးထောင့်ပုံ <code>Stop</code> ကို နှိပ်ပြီး <code>Run &gt; Start Debugging</code> ဖြင့် ပြန်ဖွင့်ပါ။"
     },
     {
       "source": "「保存した記録を読み込みました。」、追加した習慣、回数、詳細の理由を確認します。",
@@ -803,8 +875,8 @@
       "translation": "Android Studio ၏ <code>Tools &gt; Device Manager</code> တွင် အခြားဘာသာရပ်၌ အသုံးပြုနေသော arm64 emulator ရှိပါက ၎င်းကို အသုံးပြုပါ။ မရှိသေးပါက ဆရာနှင့်အတူ စက်နှင့် system image ကို ရွေးချယ်ပြီး အတန်းချိန်အတွင်း download ရယူပါ။"
     },
     {
-      "source": "Visual Studio Codeでプロジェクトを開いた状態から<code>Flutter: Launch Emulator</code>でAndroid端末を起動し、<code>flutter devices</code>でIDを読みます。",
-      "translation": "Visual Studio Code တွင် project ကို ဖွင့်ထားသော အခြေအနေမှ <code>Flutter: Launch Emulator</code> ဖြင့် Android စက်ကို စတင်ဖွင့်ပြီး <code>flutter devices</code> ဖြင့် ID ကို ဖတ်ရှုပါ။"
+      "source": "iPhoneでデバッグ実行中なら、ツールバーの四角 <code>Stop</code> で終了します。Visual Studio Code右下のデバイス表示をクリックし、用意したAndroidエミュレータの起動項目を一覧から選びます。すでに起動している場合は、そのAndroid端末名を選びます。",
+      "translation": "iPhone တွင် debug run လုပ်နေပါက toolbar ရှိ လေးထောင့်ပုံ <code>Stop</code> ဖြင့် ရပ်ပါ။ Visual Studio Code ညာဘက်အောက်ထောင့်ရှိ စက်အမည်နေရာကို နှိပ်ပြီး ပြင်ဆင်ထားသော Android emulator ကို ဖွင့်သည့်အချက်ကို စာရင်းထဲမှ ရွေးပါ။ ဖွင့်ထားပြီးသားဆိုလျှင် ထို Android စက်၏ အမည်ကို ရွေးပါ။"
     },
     {
       "source": "<code>android/gradle/wrapper/gradle-wrapper.properties</code>の<code>distributionUrl</code>を確認します。今回の空テンプレートはGradle 9.3.1です。<code>all.zip</code>の場合は、版を変えず<code>bin.zip</code>へそろえます。<code>distributionUrl</code>の1行だけを、緑の行に直します。",
@@ -815,16 +887,16 @@
       "translation": "ဆရာထံမှ တူညီသော URL ဖြင့် ရယူထားသည့် Gradle cache ကို လက်ခံရရှိပါက ဖြန့်ဝေပေးထားသော <code>gradle-9.3.1-bin</code> folder ကို <code>~/.gradle/wrapper/dists/</code> အောက်တွင် ထားရှိပါ။ Hash အမည်ပါသော directory အဆင့်၊ ဖြည်ထားပြီးသော directory နှင့် <code>.zip.ok</code> ကို ထိန်းသိမ်းထားပြီး ရှိပြီးသား အခြား version အပေါ် overwrite မလုပ်ပါနှင့်။ အကယ်၍ တူညီသော folder ရှိနေပြီးဖြစ်ပါက ဆရာနှင့် စစ်ဆေးပါ။ <code>all.zip</code> ၏ cache နှင့် မျှဝေသုံးစွဲ၍ မရပါ။"
     },
     {
-      "source": "キャッシュを受け取ってもAndroid SDK・NDK・AGP等の取得が残る場合があります。<code>flutter run -d Android端末ID</code>を実行し、ターミナルの取得状況を見ます。待機時間はコードと提出前チェックの確認に使い、途中で同じビルドを重ねて始めません。",
-      "translation": "Cache ကို ရရှိသော်လည်း Android SDK၊ NDK၊ AGP စသည်တို့ကို download ရယူရန် ကျန်ရှိနေနိုင်ပါသည်။ <code>flutter run -d Android端末ID</code> (Android端末ID = Android device ID) ကို run လုပ်ပြီး terminal ရှိ download တိုးတက်မှု အခြေအနေကို ကြည့်ရှုပါ။ စောင့်ဆိုင်းချိန်ကို code နှင့် မတင်သွင်းမီ စစ်ဆေးချက်များ ပြန်လည်ကြည့်ရှုရန် အသုံးပြုပြီး အလယ်အလတ်တွင် တူညီသော build ကို ထပ်ခါထပ်ခါ မစတင်ပါနှင့်။"
+      "source": "キャッシュを受け取ってもAndroid SDK・NDK・AGP等の取得が残る場合があります。右下にAndroid端末名が表示されたら、<code>Run &gt; Start Debugging</code>を選び、<code>Debug Console</code>（デバッグ コンソール）でビルドの進み具合を見ます。待機時間はコードと提出前チェックの確認に使い、途中で同じビルドを重ねて始めません。",
+      "translation": "Cache ကို ရရှိသော်လည်း Android SDK၊ NDK၊ AGP စသည်တို့ကို download ရယူရန် ကျန်နေနိုင်ပါသည်။ ညာဘက်အောက်ထောင့်တွင် Android စက်အမည် ပေါ်လာလျှင် <code>Run &gt; Start Debugging</code> ကို ရွေးပြီး <code>Debug Console</code>（デバッグ コンソール）တွင် build ၏ တိုးတက်မှုကို စောင့်ကြည့်ပါ။ စောင့်နေစဉ် code နှင့် မတင်သွင်းမီ စစ်ဆေးရမည့်အချက်များကို ပြန်ကြည့်ပါ။ Build မပြီးမီ အလားတူ build ကို ထပ်မစပါနှင့်။"
     },
     {
       "source": "同じDartソースからiOS用とAndroid用をビルドしますが、ネイティブ側の道具と依存関係は別です。既に知っているAndroid StudioのSDK・エミュレータを使い、Flutterがビルドと起動をつなぎます。",
       "translation": "တူညီသော Dart source မှ iOS နှင့် Android အတွက် build လုပ်သော်လည်း native ဘက်ရှိ tools များနှင့် dependency များမှာ သီးခြားစီ ဖြစ်ပါသည်။ သင်သိရှိပြီးဖြစ်သော Android Studio ၏ SDK နှင့် emulator ကို အသုံးပြုပြီး Flutter က build နှင့် launch ပြုလုပ်ခြင်းကို ချိတ်ဆက်ပေးပါသည်။"
     },
     {
-      "source": "Androidの端末IDを確認し、初回実行の状況を先生へ伝えられる。",
-      "translation": "Android စက်၏ ID ကို စစ်ဆေးပြီး ပထမဆုံးအကြိမ် run လုပ်ခြင်း အခြေအနေကို ဆရာထံသို့ ပြောပြနိုင်ပါသည်။"
+      "source": "右下にAndroid端末名が表示され、初回実行の状況を先生へ伝えられる。",
+      "translation": "ညာဘက်အောက်ထောင့်တွင် Android စက်အမည် ပေါ်နေပြီး ပထမအကြိမ် run ခြင်း၏ အခြေအနေကို ဆရာ့အား ပြောပြနိုင်ပါသည်။"
     },
     {
       "source": "STEP 11 · コマ14",
@@ -839,8 +911,8 @@
       "translation": "Code ကို မပြောင်းလဲပါ။ STEP 09 အထိ code မှ တင်သွင်းမည့် APK ကို ပြုလုပ်ပါ။"
     },
     {
-      "source": "Androidで一覧・追加・保存・詳細を確認したら、通常の<code>release</code> APKを作ります。最初にソースを保存し、<code>flutter analyze</code>で指摘がないか確認します。",
-      "translation": "Android တွင် စာရင်း၊ အသစ်ထည့်ခြင်း၊ သိမ်းဆည်းခြင်းနှင့် အသေးစိတ်တို့ကို စစ်ဆေးပြီးနောက် ပုံမှန် <code>release</code> APK ကို ပြုလုပ်ပါ။ ပထမဦးစွာ source code ကို သိမ်းဆည်းပြီး <code>flutter analyze</code> တွင် အသိပေးချက် မရှိသည်ကို စစ်ဆေးပါ။"
+      "source": "Androidで一覧・追加・保存・詳細を確認したら、デバッグツールバーの四角 <code>Stop</code> で実行を終了します。提出用の<code>release</code> APKを作るため、ソースを保存し、<code>flutter analyze</code>で指摘がないか確認します。",
+      "translation": "Android တွင် စာရင်း၊ အသစ်ထည့်ခြင်း၊ သိမ်းဆည်းခြင်းနှင့် အသေးစိတ်တို့ကို စစ်ဆေးပြီးပါက debug toolbar ရှိ လေးထောင့်ပုံ <code>Stop</code> ဖြင့် app ကို ရပ်ပါ။ တင်သွင်းမည့် <code>release</code> APK ကို ပြုလုပ်ရန် source code ကို သိမ်းပြီး <code>flutter analyze</code> ဖြင့် ထောက်ပြချက်များ ရှိမရှိ စစ်ဆေးပါ။"
     },
     {
       "source": "<code>flutter build apk</code>は既定で<code>release</code>です。今回は<code>--debug</code>や<code>--split-per-abi</code>を付けません。端末用の通常APKを1ファイルで提出します。署名鍵の作成やストア公開は扱わず、空テンプレートの<code>debug</code>鍵による署名設定を使います。",
@@ -855,8 +927,8 @@
       "translation": "ဆရာ့ပတ်ဝန်းကျင်တွင် ဤသင်ခန်းစာစာအုပ်ပါအတိုင်း ပြုလုပ်ခဲ့စဉ်က တိုင်းတာရရှိသော အရွယ်အစားမှာ 48.7MB ခန့် ဖြစ်ပါသည်။ ဤတန်ဖိုးသည် ဆရာ့ပတ်ဝန်းကျင်ရှိ ရလဒ်ဖြစ်ပြီး ကျောင်းသား၏ asset များနှင့် ပြောင်းလဲမှုများ ပြုလုပ်ပြီးနောက် အရွယ်အစားကို အာမခံပေးသော တန်ဖိုးမဟုတ်ပါ။ APK ထွက်ပေါ်လာရုံဖြင့် မတင်သွင်းမီ လုပ်ဆောင်ချက် စစ်ဆေးခြင်း မပြီးဆုံးသေးပါ။"
     },
     {
-      "source": "DartソースとAPKは、Androidのソースとビルド成果物の関係と同じです。普段の<code>flutter run</code>は開発用の実行なので、提出する<code>release</code> APKそのものを次のSTEPで確認します。",
-      "translation": "Dart source code နှင့် APK သည် Android ၏ source code နှင့် build ရလဒ်ထွက်ကုန်တို့၏ ဆက်နွယ်မှုနှင့် အတူတူပင် ဖြစ်ပါသည်။ ပုံမှန် <code>flutter run</code> သည် development အတွက် run လုပ်ခြင်း ဖြစ်သောကြောင့် တင်သွင်းမည့် <code>release</code> APK ကိုယ်တိုင်ကို နောက်ထပ် STEP တွင် စစ်ဆေးပါမည်။"
+      "source": "DartソースとAPKは、Androidのソースとビルド成果物の関係と同じです。<code>Run &gt; Start Debugging</code>は開発用の実行なので、提出する<code>release</code> APKそのものを次のSTEPで確認します。",
+      "translation": "Dart source code နှင့် APK တို့၏ ဆက်နွှယ်မှုသည် Android source code နှင့် ၎င်း၏ build ရလဒ်တို့၏ ဆက်နွှယ်မှုနှင့် တူပါသည်။ <code>Run &gt; Start Debugging</code> သည် ဖန်တီးစဉ် စမ်းသပ်ရန် run ခြင်းဖြစ်၍ နောက် STEP တွင် တင်သွင်းမည့် <code>release</code> APK ကိုယ်တိုင်ကို စစ်ဆေးပါမည်။"
     },
     {
       "source": "<code>app-release.apk</code>の生成場所・容量・更新日時を確認できた。",
@@ -875,8 +947,8 @@
       "translation": "Code ကို မပြောင်းလဲပါ။ STEP 11 တွင် ပြုလုပ်ခဲ့သော APK ကို ထိုအတိုင်း အသုံးပြုပါ။"
     },
     {
-      "source": "生成したAPKをそのままAndroidエミュレータへ入れます。先に実行中の<code>flutter run</code>を<code>q</code>で終了し、<code>flutter devices</code>でAndroidのIDを確認します。下のAndroid端末IDは実際のIDに置き換えます。",
-      "translation": "ထုတ်လုပ်ထားသော APK ကို Android emulator ထဲသို့ ထိုအတိုင်း တိုက်ရိုက် ထည့်သွင်းပါ။ ပထမဦးစွာ run နေသော <code>flutter run</code> ကို <code>q</code> ဖြင့် ရပ်တန့်ပြီး <code>flutter devices</code> ဖြင့် Android ID ကို စစ်ဆေးပါ။ အောက်ပါ Android端末ID (Android device ID) ကို အမှန်တကယ် ID ဖြင့် အစားထိုးပါ။"
+      "source": "生成したAPKをそのままAndroidエミュレータへ入れます。まだデバッグ実行中なら、ツールバーの四角 <code>Stop</code> で終了します。ターミナルで<code>flutter devices</code>を実行し、APKを入れるAndroidエミュレータのIDを確認します。下のAndroid端末IDは実際のIDに置き換えます。",
+      "translation": "ထုတ်လုပ်ထားသော APK ကို Android emulator ထဲသို့ တိုက်ရိုက် ထည့်သွင်းပါ။ Debug run လုပ်နေဆဲဆိုလျှင် toolbar ရှိ လေးထောင့်ပုံ <code>Stop</code> ဖြင့် ရပ်ပါ။ Terminal တွင် <code>flutter devices</code> ကို run ပြီး APK ထည့်သွင်းမည့် Android emulator ၏ ID ကို စစ်ဆေးပါ။ အောက်ရှိ Android端末ID (Android စက် ID) နေရာတွင် အမှန်တကယ် ID ကို အစားထိုးပါ။"
     },
     {
       "source": "<code>use-application-binary</code>で指定したファイルを使うため、ここで別のソースを再ビルドする操作ではありません。<code>no-resident</code>は起動後にコマンドを終了する指定で、アプリは端末で操作できます。",
@@ -1079,8 +1151,8 @@
       "translation": "အသွင်အပြင်ကို ပြောင်းလဲပြီးနောက် ရှည်လျားသော အမည်နှင့် line break ပါသော အကြောင်းပြချက်တို့ဖြင့်လည်း စစ်ဆေးပါ။ ရည်မှန်းချက် အကြိမ်အရေအတွက်ကို လျှော့ချလိုပါက သိမ်းဆည်းထားပြီးဖြစ်သော အကြိမ်အရေအတွက်သည် ကန့်သတ်ချက်အသစ်ထက် ကျော်လွန်နေလျှင် ဖတ်ရှုစစ်ဆေးမှု မအောင်မြင်နိုင်ပါ။ လိုအပ်သော မှတ်တမ်းများကို သီးခြားမှတ်သားပြီး version အဟောင်းတွင် reset လုပ်ပါ သို့မဟုတ် ပြောင်းလဲပြီးနောက် screen တွင် မိမိကိုယ်တိုင် reset ကို ရွေးချယ်ပါ။"
     },
     {
-      "source": "読込の検査は起動時だけなので、<code>r</code>（ホットリロード）で反映したときは行われず、回数がそのまま残ります。3回のまま目標を2にすると「3 / 2 回 · あと-1回」と出て、スタンプを押すは無効になります。1つ戻すは押せる表示ですが、<code>changeStamp</code>は目標を超える次の回数を受け付けません。この例のように目標を1回だけ超えているときは、押すと目標の2回に戻ります。2回以上超えているときは、押しても変わりません。目標を超えた回数が残ったまま<code>R</code>を押すと読込の検査に通らないので、上のとおり、必要な記録を控えてから初期化を選びます。",
-      "translation": "ဖတ်ရှုစစ်ဆေးခြင်းသည် စတင်ချိန်တွင်သာ လုပ်ဆောင်သောကြောင့် <code>r</code> (hot reload) ဖြင့် update လုပ်သည့်အခါ မလုပ်ဆောင်ဘဲ အကြိမ်အရေအတွက်သည် ထိုအတိုင်း ကျန်ရှိနေပါမည်။ 3 ကြိမ် ဖြစ်နေစဉ် ရည်မှန်းချက်ကို 2 သို့ ပြောင်းလိုက်ပါက 「3 / 2 回 · あと-1回」 (3 / 2 times · -1 to go) ဟု ပေါ်လာပြီး 「スタンプを押す」 (Add a stamp) ကို disable ပြုလုပ်ပါမည်။ 「1つ戻す」 (Undo) သည် နှိပ်နိုင်သည့် ပုံစံဖြစ်သော်လည်း <code>changeStamp</code> သည် ရည်မှန်းချက်ထက် ကျော်လွန်သော နောက်ထပ် အကြိမ်အရေအတွက်ကို လက်မခံပါ။ ဤဥပမာကဲ့သို့ ရည်မှန်းချက်ထက် 1 ကြိမ်သာ ကျော်လွန်နေပါက နှိပ်လိုက်လျှင် ရည်မှန်းချက် 2 ကြိမ်သို့ ပြန်ရောက်သွားပါမည်။ 2 ကြိမ်နှင့်အထက် ကျော်လွန်နေပါက နှိပ်သော်လည်း မပြောင်းလဲပါ။ ရည်မှန်းချက်ထက် ကျော်လွန်သော အကြိမ်အရေအတွက် ကျန်ရှိနေစဉ် <code>R</code> ကို နှိပ်ပါက ဖတ်ရှုစစ်ဆေးမှု မအောင်မြင်နိုင်သောကြောင့် အထက်တွင် ဖော်ပြထားသည့်အတိုင်း လိုအပ်သော မှတ်တမ်းများကို သီးခြားမှတ်သားပြီး reset ကို ရွေးချယ်ပါ။"
+      "source": "読込の検査は起動時だけなので、開発中にホットリロードで反映したときは行われず、回数がそのまま残ります。3回のまま目標を2にすると「3 / 2 回 · あと-1回」と出て、スタンプを押すは無効になります。1つ戻すは押せる表示ですが、<code>changeStamp</code>は目標を超える次の回数を受け付けません。この例のように目標を1回だけ超えているときは、押すと目標の2回に戻ります。2回以上超えているときは、押しても変わりません。目標を超えた回数が残ったままホットリスタートすると読込の検査に通らないので、上のとおり、必要な記録を控えてから初期化を選びます。",
+      "translation": "ဒေတာဖတ်ယူစဉ် စစ်ဆေးမှုကို app စဖွင့်ချိန်တွင်သာ လုပ်ပါသည်။ ဖန်တီးနေစဉ် hot reload လုပ်လျှင် ထိုစစ်ဆေးမှု မလုပ်သဖြင့် အကြိမ်အရေအတွက်သည် ထိုအတိုင်း ကျန်ပါသည်။ 3 ကြိမ် ရှိနေစဉ် ရည်မှန်းချက်ကို 2 သို့ လျှော့လျှင် 「3 / 2 回 · あと-1回」(3 / 2 ကြိမ်၊ -1 ကြိမ် ကျန်) ဟု ပေါ်လာပြီး 「スタンプを押す」(stamp နှိပ်ရန်) ကို နှိပ်၍ မရတော့ပါ။ 「1つ戻す」(တစ်ကြိမ် နောက်ပြန်ဆုတ်ရန်) သည် နှိပ်၍ ရသည့်ပုံစံဖြစ်သော်လည်း <code>changeStamp</code> က ရည်မှန်းချက်ထက် ပိုများသော နောက်အကြိမ်အရေအတွက်ကို လက်မခံပါ။ ဤဥပမာကဲ့သို့ တစ်ကြိမ်သာ ကျော်နေပါက နှိပ်လိုက်လျှင် ရည်မှန်းချက်ဖြစ်သော 2 ကြိမ်သို့ ပြန်ရောက်ပါမည်။ 2 ကြိမ်နှင့်အထက် ကျော်နေပါက နှိပ်သော်လည်း မပြောင်းလဲပါ။ ရည်မှန်းချက်ထက် ပိုနေစဉ် hot restart လုပ်ပါက ဖတ်ယူချိန် စစ်ဆေးမှု မအောင်မြင်ပါ။ အထက်တွင် ဖော်ပြထားသည့်အတိုင်း လိုအပ်သော မှတ်တမ်းများကို သီးခြားမှတ်ထားပြီး မူလအခြေအနေသို့ ပြန်ထားရန် ရွေးပါ။"
     },
     {
       "source": "保存キー・3要素の並び・検証条件は、見た目のアレンジとは分けます。今回の提出前に新しい保存形式や機能を増やさず、学んだ範囲で仕上げます。",
@@ -1219,8 +1291,8 @@
       "translation": "Package ကို ရှာမတွေ့ပါ"
     },
     {
-      "source": "<code>pubspec.yaml</code>の<code>dependencies</code>へSTEP 06の3行を入れ、<code>flutter pub get</code>を実行。追加後はアプリを停止して再実行。",
-      "translation": "<code>pubspec.yaml</code> ၏ <code>dependencies</code> ထဲသို့ STEP 06 ရှိ စာကြောင်း 3 ကြောင်းကို ထည့်ပြီး <code>flutter pub get</code> ကို run လုပ်ပါ။ ထည့်သွင်းပြီးနောက် app ကို ရပ်တန့်၍ ပြန်လည် run လုပ်ပါ။"
+      "source": "<code>pubspec.yaml</code>の<code>dependencies</code>へSTEP 06の3行を入れ、<code>flutter pub get</code>を実行。追加後はツールバーの四角 <code>Stop</code> で実行を終了し、<code>Run &gt; Start Debugging</code> でビルドし直す。",
+      "translation": "<code>pubspec.yaml</code> ၏ <code>dependencies</code> ထဲသို့ STEP 06 မှ စာကြောင်း 3 ကြောင်းကို ထည့်ပြီး <code>flutter pub get</code> ကို run ပါ။ ထည့်ပြီးနောက် toolbar ရှိ လေးထောင့်ပုံ <code>Stop</code> ဖြင့် ရပ်ပြီး <code>Run &gt; Start Debugging</code> ဖြင့် ပြန်၍ build လုပ်ပါ။"
     },
     {
       "source": "<code>flutter pub get</code>がエラーで止まる",
@@ -1231,12 +1303,12 @@
       "translation": "<code>pubspec.yaml</code> ရှိ စာကြောင်း 3 ကြောင်း၏ package အမည်များ၊ version နံပါတ်များနှင့် indent ကို STEP 06 ရှိ ဘောင်နှင့် နှိုင်းယှဉ်စစ်ဆေးပါ။ Error message တွင် စာကြောင်းနံပါတ် ပါရှိပါက ထိုစာကြောင်းကို ကြည့်ပါ။"
     },
     {
-      "source": "パッケージを加えた後、「保存できませんでした。」と出る。<code>R</code>で画面全体が赤くなる",
-      "translation": "Package ထည့်သွင်းပြီးနောက် 「保存できませんでした。」 (Could not save.) ဟု ပေါ်လာသည်။ <code>R</code> ဖြင့် screen တစ်ခုလုံး နီသွားသည်။"
+      "source": "パッケージを加えた後、「保存できませんでした。」と出る。ホットリスタートで画面全体が赤くなる",
+      "translation": "Package ထည့်ပြီးနောက် 「保存できませんでした。」(သိမ်း၍ မရပါ) ဟု ပေါ်သည်။ Hot restart လုပ်လျှင် မျက်နှာပြင်တစ်ခုလုံး နီသွားသည်။"
     },
     {
-      "source": "起動し直さずに<code>r</code>・<code>R</code>で反映した。<code>q</code>で終了し、<code>flutter run -d 端末ID</code>で起動し直す。",
-      "translation": "ပြန်လည်မစတင်ဘဲ <code>r</code> သို့မဟုတ် <code>R</code> ဖြင့် update လုပ်ခဲ့သည်။ <code>q</code> ဖြင့် ရပ်တန့်ပြီး <code>flutter run -d 端末ID</code> (端末ID = device ID) ဖြင့် ပြန်လည်စတင်ပါ။"
+      "source": "プラグインを追加したら、ツールバーの四角 <code>Stop</code> で実行を終了し、<code>Run &gt; Start Debugging</code>でビルドし直す。",
+      "translation": "Plugin ထည့်ပြီးနောက် toolbar ရှိ လေးထောင့်ပုံ <code>Stop</code> ဖြင့် app ကို ရပ်ပြီး <code>Run &gt; Start Debugging</code> ဖြင့် ပြန်၍ build လုပ်ပါ။"
     },
     {
       "source": "保存しても起動後に消える",
@@ -1259,8 +1331,8 @@
       "translation": "ကျန်ရှိသော အကြိမ်အရေအတွက်သည် အနုတ်လက္ခဏာ ဖြစ်သွားသည် (ဥပမာ 「あと-1回」 (-1 to go))"
     },
     {
-      "source": "回数が目標を超えたまま<code>stampGoal</code>を減らし、<code>r</code>で反映した。1つ戻すが効くのは、目標を1回だけ超えているとき。<code>R</code>では読込エラーになるので、必要な記録を控えて初期化。",
-      "translation": "အကြိမ်အရေအတွက်သည် ရည်မှန်းချက်ထက် ကျော်လွန်နေစဉ် <code>stampGoal</code> ကို လျှော့ချပြီး <code>r</code> ဖြင့် update လုပ်ခဲ့သည်။ 「1つ戻す」 (Undo) အလုပ်လုပ်သည်မှာ ရည်မှန်းချက်ထက် 1 ကြိမ်သာ ကျော်လွန်နေချိန်တွင် ဖြစ်သည်။ <code>R</code> တွင် ဖတ်ရှုမှု error ဖြစ်မည်ဖြစ်သောကြောင့် လိုအပ်သော မှတ်တမ်းများကို သီးခြားမှတ်သားပြီး reset လုပ်ပါ။"
+      "source": "回数が目標を超えたまま<code>stampGoal</code>を減らし、ホットリロードで反映した。1つ戻すが効くのは、目標を1回だけ超えているとき。ホットリスタートでは読込エラーになるので、必要な記録を控えて初期化。",
+      "translation": "အကြိမ်အရေအတွက်သည် ရည်မှန်းချက်ထက် ပိုနေစဉ် <code>stampGoal</code> ကို လျှော့ပြီး hot reload လုပ်ထားသည်။ 「1つ戻す」(တစ်ကြိမ် နောက်ပြန်ဆုတ်ရန်) သည် ရည်မှန်းချက်ထက် တစ်ကြိမ်သာ ကျော်နေချိန်တွင်သာ အလုပ်လုပ်သည်။ Hot restart လုပ်လျှင် ဖတ်ယူမှု error ဖြစ်မည်ဖြစ်၍ လိုအပ်သော မှတ်တမ်းများကို သီးခြားမှတ်ထားပြီး မူလအခြေအနေသို့ ပြန်ထားပါ။"
     },
     {
       "source": "初期値を変えても出ない",

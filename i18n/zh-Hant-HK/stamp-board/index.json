@@ -195,28 +195,60 @@
       "translation": "啟動空白應用程式"
     },
     {
-      "source": "Visual Studio Codeの<code>File &gt; Open Folder…</code>で<code>F01StampBoard</code>を選びます。<code>pubspec.yaml</code>が直接見えるフォルダです。",
-      "translation": "在 Visual Studio Code 中，透過 <code>File &gt; Open Folder…</code> 選擇 <code>F01StampBoard</code>。這是能直接看到 <code>pubspec.yaml</code> 的資料夾。"
+      "source": "Visual Studio Codeの<code>File &gt; Open Folder…</code>（ファイル → フォルダーを開く…）で、<code>書類 → HybridApp → F01StampBoard</code>を選びます。左側のファイル一覧に<code>pubspec.yaml</code>が見えたら、<code>Terminal &gt; New Terminal</code>（ターミナル → 新しいターミナル）で<code>flutter pub get</code>を実行します。",
+      "translation": "在 Visual Studio Code 中選擇 <code>File &gt; Open Folder…</code>（ファイル → フォルダーを開く…），開啟 <code>書類 → HybridApp → F01StampBoard</code>（文件 → HybridApp → F01StampBoard）。當左側檔案清單中出現 <code>pubspec.yaml</code> 後，選擇 <code>Terminal &gt; New Terminal</code>（ターミナル → 新しいターミナル），執行 <code>flutter pub get</code>。"
     },
     {
-      "source": "<code>Terminal &gt; New Terminal</code>を開き、<code>flutter pub get</code>を実行します。",
-      "translation": "開啟 <code>Terminal &gt; New Terminal</code>，執行 <code>flutter pub get</code>。"
+      "source": "左側のファイル一覧で<code>lib</code>を開き、<code>main.dart</code>を選びます。Xcodeと同じように、実行先のiPhoneを選んでからアプリを実行します。",
+      "translation": "在左側檔案清單中展開 <code>lib</code>，選擇 <code>main.dart</code>。和在 Xcode 中一樣，先選擇要使用的 iPhone，再執行應用程式。"
     },
     {
-      "source": "<code>Command Palette</code>を開き、<code>Flutter: Launch Emulator</code>から既存のiOSシミュレータを選びます。",
-      "translation": "開啟 <code>Command Palette</code>，從 <code>Flutter: Launch Emulator</code> 中選擇現有的 iOS 模擬器。"
+      "source": "Visual Studio Codeのウィンドウと、右下にある実行先の表示",
+      "translation": "Visual Studio Code 視窗及其右下角顯示的目標裝置"
     },
     {
-      "source": "<code>flutter devices</code>に表示されたiOS端末のIDを使って<code>flutter run -d 端末ID</code>を実行します。端末IDという文字のまま実行しません。",
-      "translation": "使用 <code>flutter devices</code> 中顯示的 iOS 裝置 ID，執行 <code>flutter run -d 端末ID</code>。不要照「端末ID」（裝置 ID）這幾個字原樣執行。"
+      "source": "① <strong>実行先の一覧を開く。</strong> 右下に表示された端末名をクリックします。<code>No Device</code>と表示されている場合も、同じ場所をクリックします。",
+      "translation": "① <strong>開啟目標裝置清單。</strong>按一下右下角的裝置名稱。如果顯示 <code>No Device</code>，也按一下同一位置。"
     },
     {
-      "source": "<code>flutter devices</code>は一覧表示で、端末を起動するコマンドではありません。実行が完了すると白い画面の中央にHello World!が出ます。ビルドの取得待ちは先生へ状況を伝え、同じコマンドを重ねて実行しません。",
-      "translation": "<code>flutter devices</code> 只是列出裝置，不是啟動裝置的指令。執行完成後，白色畫面的中央會顯示 Hello World!。等待建置所需的下載時，把情況告訴老師，不要重複執行同一指令。"
+      "source": "実行先の一覧にあるStart iOS Simulatorの項目",
+      "translation": "目標裝置清單中的 Start iOS Simulator 選項"
     },
     {
-      "source": "<code>lib/main.dart</code>のコードは、このSTEPでは変えません。<code>flutter create</code>が作ったままのコードを読みます。",
-      "translation": "本 STEP 中 <code>lib/main.dart</code> 的程式碼不變。閱讀 <code>flutter create</code> 產生後未經改動的程式碼。"
+      "source": "② <strong>iPhoneを起動する。</strong> 一覧から<code>Start iOS Simulator</code>を選びます。項目が多ければ上の入力欄で絞り込めます。端末の一覧が別のウィンドウに開いたら、授業で使っているiPhoneを起動してVisual Studio Codeに戻ります。",
+      "translation": "② <strong>啟動 iPhone。</strong>在清單中選擇 <code>Start iOS Simulator</code>。如果選項較多，可以在頂部輸入欄中輸入文字進行篩選。如果裝置清單在另一個視窗中開啟，請啟動上課時使用的 iPhone，再回到 Visual Studio Code。"
+    },
+    {
+      "source": "起動済みのiPhone 17の行にCurrent Deviceと表示されている",
+      "translation": "已啟動的 iPhone 17 所在的那一行顯示 Current Device"
+    },
+    {
+      "source": "すでに起動している場合は、一覧から手元のiPhone名を選びます。<code>Current Device</code>は現在の実行先です。",
+      "translation": "如果 iPhone 已經啟動，請在清單中選擇該 iPhone 的名稱。<code>Current Device</code> 表示目前的目標裝置。"
+    },
+    {
+      "source": "英語のコマンドパレットでDebug: Start Debuggingが選ばれた状態",
+      "translation": "英文命令選擇區中已選取 Debug: Start Debugging"
+    },
+    {
+      "source": "③ <strong>アプリを実行する。</strong> 右下がiPhone名になったら、画面上部の<code>Run &gt; Start Debugging</code>（実行 → デバッグの開始）を選びます。写真のようにコマンドパレット（<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>P</kbd>）で<code>Debug: Start Debugging</code>を検索しても、同じ操作ができます。",
+      "translation": "③ <strong>執行應用程式。</strong>右下角顯示 iPhone 名稱後，選擇螢幕頂部的 <code>Run &gt; Start Debugging</code>（実行 → デバッグの開始）。也可以像螢幕截圖那樣開啟命令選擇區（<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>P</kbd>），搜尋 <code>Debug: Start Debugging</code>，完成相同的操作。"
+    },
+    {
+      "source": "起動したiPhoneの画面中央にHello World!と表示されている",
+      "translation": "啟動後的 iPhone 螢幕中央顯示 Hello World!"
+    },
+    {
+      "source": "④ <strong>起動を確かめる。</strong> iPhoneの画面中央に<code>Hello World!</code>が出たら成功です。",
+      "translation": "④ <strong>確認啟動成功。</strong>如果 iPhone 螢幕中央顯示 <code>Hello World!</code>，就表示啟動成功。"
+    },
+    {
+      "source": "初回はビルドに時間がかかります。待っても画面が変わらないときは、Visual Studio Codeの表示を先生に見せてください。",
+      "translation": "首次建置需要一些時間。如果等了一會畫面仍沒有變化，請把 Visual Studio Code 的畫面給老師看。"
+    },
+    {
+      "source": "このSTEPでは、<code>flutter create</code>が作ったままの<code>lib/main.dart</code>を読みます。",
+      "translation": "本 STEP 閱讀由 <code>flutter create</code> 產生、尚未修改的 <code>lib/main.dart</code>。"
     },
     {
       "source": "<code>lib/main.dart</code>が画面の入口です。<code>main</code>から<code>runApp</code>へ<code>MainApp</code>を渡し、<code>MainApp</code>の<code>build</code>が<code>MaterialApp</code>と<code>Scaffold</code>を返します。<code>android/</code>と<code>ios/</code>は起動の土台で、この単元では直接編集しません。",
@@ -295,20 +327,60 @@
       "translation": "儲存並熱重載"
     },
     {
-      "source": "コードは変えません。STEP 02で書いたコードの文字と大きさを自分で変えて、ホットリロードを試します。",
-      "translation": "程式碼不變。自己動手改變 STEP 02 所寫程式碼中的文字與大小，試一試熱重載。"
+      "source": "アプリを実行したまま、<code>lib/main.dart</code>の<code>Text</code>に書いた「今日の小さな一歩」を自分の一言に変えます。Visual Studio Code上部のデバッグツールバーで、写真の<strong>① 稲妻</strong>をクリックします。ファイルが保存され、iPhone中央の文字が変わります。保存時にすでに反映された場合は、そのまま次へ進みます。",
+      "translation": "讓應用程式保持執行，把 <code>lib/main.dart</code> 中 <code>Text</code> 裏的「今日の小さな一歩」（今天的一小步）改成自己的一句話。在 Visual Studio Code 頂部的除錯工具列中，按一下螢幕截圖所示的<strong>① 閃電圖示</strong>。檔案隨即儲存，iPhone 螢幕中央的文字也會更新。如果儲存時文字已經更新，請直接繼續下一步。"
     },
     {
-      "source": "実行中のまま<code>Text</code>の文字を1か所変え、保存します。ターミナルから<code>flutter run</code>している場合は、その実行中のターミナルで<code>r</code>を押すとホットリロードします。Visual Studio Codeの実行機能を使っている場合は<code>Flutter: Hot Reload</code>を選べます。",
-      "translation": "保持執行狀態，改動 <code>Text</code> 文字中的1處並儲存。如果是從終端機執行 <code>flutter run</code>，在該執行中的終端機裏按 <code>r</code> 就會熱重載。如果使用的是 Visual Studio Code 的執行功能，可以選擇 <code>Flutter: Hot Reload</code>。"
+      "source": "アプリ実行中のVisual Studio Codeのデバッグツールバーに並ぶ、稲妻、円形の矢印、四角のボタン",
+      "translation": "應用程式執行時，Visual Studio Code 除錯工具列上的閃電、環形箭頭和方形按鈕"
     },
     {
-      "source": "ホットリロードはコードの変更を反映し、現在の状態をできるだけ保ちます。<code>R</code>によるホットリスタートはDart側を起動し直します。いまは状態を持たない画面ですが、後の回数の操作で違いが見えます。<code>main</code>や状態の初期値を変えた場合にはホットリスタートを使います。",
-      "translation": "熱重載會反映程式碼的改動，並盡量保持目前的狀態。用 <code>R</code> 進行的熱重啟會重新啟動 Dart 一側。現在的畫面還沒有狀態，之後操作次數時就能看出分別。修改了 <code>main</code> 或狀態的初始值時，請使用熱重啟。"
+      "source": "実行中のデバッグツールバーで使うボタンです。",
+      "translation": "應用程式執行時，可以使用除錯工具列上的這些按鈕。"
     },
     {
-      "source": "<code>style</code>の<code>fontSize</code>を28から別の値へ変え、1回ごとの変化を確認します。エラーが出たらターミナルか<code>Problems</code>の最初のエラーを読み、閉じ括弧・カンマを確認します。実行を終了する場合は実行中のターミナルで<code>q</code>を押します。",
-      "translation": "把 <code>style</code> 的 <code>fontSize</code> 從28改為其他數值，確認每一次的變化。出現錯誤時，閱讀終端機或 <code>Problems</code> 中的第一個錯誤，檢查右括弧與逗號。要結束執行時，在執行中的終端機裏按 <code>q</code>。"
+      "source": "<strong>① 稲妻</strong>（<code>Save and Hot Reload</code>）でホットリロード。実行中の状態をできるだけ保って変更を反映します。",
+      "translation": "按一下<strong>① 閃電圖示</strong>（<code>Save and Hot Reload</code>）進行熱重載。這樣可以在盡可能保留目前執行狀態的同時套用變更。"
+    },
+    {
+      "source": "<strong>② 円形の矢印</strong>（<code>Restart</code>）でホットリスタート。保存したコードを先頭から実行し、画面の状態を初期値に戻します。",
+      "translation": "按一下<strong>② 環形箭頭</strong>（<code>Restart</code>）進行熱重啟。這會從頭執行已儲存的程式碼，使畫面狀態還原為初始值。"
+    },
+    {
+      "source": "<strong>③ 四角</strong>（<code>Stop</code>）でアプリの実行を終了します。",
+      "translation": "按一下<strong>③ 方形按鈕</strong>（<code>Stop</code>）結束應用程式的執行。"
+    },
+    {
+      "source": "iPhone中央の表示は「今日の小さな一歩」",
+      "translation": "iPhone 螢幕中央顯示「今日の小さな一歩」（今天的一小步）"
+    },
+    {
+      "source": "変更前のiPhone画面の中央です。",
+      "translation": "這是修改前 iPhone 螢幕中央的內容。"
+    },
+    {
+      "source": "同じ場所に「自分の小さな一歩」と表示されている",
+      "translation": "同一位置顯示「自分の小さな一歩」（自己的一小步）"
+    },
+    {
+      "source": "変更後の例です。手元に自分の一言が出たら、ホットリロードで反映できています。",
+      "translation": "這是修改後的範例。如果看到自己寫的那句話，就表示熱重載已讓更改生效。"
+    },
+    {
+      "source": "今度は<code>fontSize</code>を28から30に変え、もう一度①をクリックして文字が大きくなることを確かめます。",
+      "translation": "現在把 <code>fontSize</code> 從 28 改為 30，再按一次①，確認文字變大了。"
+    },
+    {
+      "source": "後のSTEPで<code>main</code>や状態の初期値を変えたときは、保存してから円形の矢印をクリックします。",
+      "translation": "在後面的 STEP 中，如果修改了 <code>main</code> 或狀態的初始值，先儲存，再按一下環形箭頭。"
+    },
+    {
+      "source": "アプリの実行中にツールバーが見当たらないときは、<code>View &gt; Command Palette…</code>（表示 → コマンド パレット…）を開き、更新なら<code>Flutter: Hot Reload</code>、初期値に戻すなら<code>Flutter: Hot Restart</code>、終了なら<code>Debug: Stop</code>を選びます。",
+      "translation": "如果應用程式正在執行，卻找不到工具列，請開啟 <code>View &gt; Command Palette…</code>（表示 → コマンド パレット…）。要更新畫面，選擇 <code>Flutter: Hot Reload</code>；要還原初始值，選擇 <code>Flutter: Hot Restart</code>；要結束執行，選擇 <code>Debug: Stop</code>。"
+    },
+    {
+      "source": "エラーが出たら<code>View &gt; Problems</code>（表示 → 問題）で最初のエラーを開き、閉じ括弧とカンマを確かめます。STEP 04へ続くので、アプリは実行したままにします。",
+      "translation": "如果出現錯誤，請選擇 <code>View &gt; Problems</code>（表示 → 問題），開啟第一個錯誤，檢查右括號和逗號。接下來繼續 STEP 04，請讓應用程式保持執行。"
     },
     {
       "source": "変更する文字とサイズはSwiftのラベル設定と同じ目的です。FlutterではWidgetを記述し直して再表示します。ホットリロードは保存したコードを実行中のアプリへ反映する機能で、ソースを端末内へ永続保存する機能ではありません。",
@@ -379,8 +451,8 @@
       "translation": "把習慣做成1張卡片"
     },
     {
-      "source": "Visual Studio Codeで同じ<code>F01StampBoard</code>を開き、iOSで実行します。今日の開始状態は中央に1つの<code>Text</code>がある画面です。このSTEPでは<code>Center</code>の<code>child</code>を<code>Card</code>へ替え、習慣名・マーク・回数を1枚にまとめます。",
-      "translation": "在 Visual Studio Code 中開啟同一個 <code>F01StampBoard</code>，在 iOS 上執行。今天的起始狀態是中央有1個 <code>Text</code> 的畫面。本 STEP 把 <code>Center</code> 的 <code>child</code> 換成 <code>Card</code>，把習慣名稱、標記和次數彙整到1張卡片上。"
+      "source": "Visual Studio Codeで同じ<code>F01StampBoard</code>を開き、<a1>STEP 01の写真</a1>の順にiPhoneを選んで実行します。今日の開始状態は中央に1つの<code>Text</code>がある画面です。このSTEPでは<code>Center</code>の<code>child</code>を<code>Card</code>へ替え、習慣名・マーク・回数を1枚にまとめます。",
+      "translation": "在 Visual Studio Code 中開啟同一個 <code>F01StampBoard</code>，按照 <a1>STEP 01 的螢幕截圖</a1>選擇 iPhone 並執行應用程式。今天的起始畫面中央只有一個 <code>Text</code>。本 STEP 把 <code>Center</code> 的 <code>child</code> 換成 <code>Card</code>，把習慣名稱、標記和次數放在一張卡片上。"
     },
     {
       "source": "<code>lib/main.dart</code>で、<code>child: Center(</code>の下にある、<code>child: Text(</code>で始まる1行（赤い行）を消し、同じ場所に緑の行を足します。赤い行は、STEP 04で文字や大きさを変えた行です。枠の中の文字と違っていても、その1行を消します。",
@@ -455,8 +527,8 @@
       "translation": "lib/main.dart · 替換整個檔案"
     },
     {
-      "source": "保存したら、ホットリロードではなくホットリスタートします。<code>main</code>の中で<code>runApp</code>に渡すクラスが変わったので、ホットリロードでは画面がSTEP 06のカードのまま変わりません。",
-      "translation": "儲存後，請進行熱重啟，而不是熱重載。因為在 <code>main</code> 中傳給 <code>runApp</code> 的類別改變了，用熱重載的話，畫面會停留在 STEP 06 的卡片，不會改變。"
+      "source": "保存したら、デバッグツールバーの円形の矢印（<code>Restart</code>）をクリックしてホットリスタートします。<code>main</code>の中で<code>runApp</code>に渡すクラスが変わったので、ホットリロードでは画面がSTEP 06のカードのまま変わりません。",
+      "translation": "儲存後，按一下除錯工具列中的環形箭頭（<code>Restart</code>）進行熱重啟。因為在 <code>main</code> 中傳給 <code>runApp</code> 的類別變了，如果使用熱重載，畫面仍會顯示 STEP 06 的卡片。"
     },
     {
       "source": "<code>Habit({required this.name, required this.reason, this.count = 0})</code>は名前付き引数を持つコンストラクタです。<code>required</code>は必須、<code>this.name</code>は受け取った値を同名フィールドへ代入する省略形、<code>count = 0</code>は省略時の初期値です。<code>name</code>・<code>reason</code>は<code>final</code>で一度代入した参照を再代入せず、回数<code>count</code>は<code>int</code>として後で変更します。",
@@ -571,8 +643,8 @@
       "translation": "讀懂次數與畫面的關係"
     },
     {
-      "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、3件の静的な一覧から再開します。今日は「現在の回数から表示する」という宣言的UIの使い方を操作で確かめます。",
-      "translation": "在 Visual Studio Code 中開啟 <code>F01StampBoard</code>，從3個習慣的靜態清單繼續。今天透過操作來確認「根據目前次數來顯示」這種宣告式 UI 的用法。"
+      "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、<a1>STEP 01の写真</a1>と同じ手順で実行します。今日の開始画面は3件の静的な一覧です。今日は「現在の回数から表示する」という宣言的UIの使い方を操作で確かめます。",
+      "translation": "在 Visual Studio Code 中開啟 <code>F01StampBoard</code>，按照 <a1>STEP 01 的螢幕截圖</a1>執行應用程式。今天從包含 3 筆記錄的靜態清單開始。透過操作來確認宣告式 UI 如何根據目前次數顯示內容。"
     },
     {
       "source": "このSTEPでは、コードは変えません。STEP 09までのコードで、回数がどの表示につながっているかを読みます。",
@@ -767,8 +839,8 @@
       "translation": "決定傳遞給詳情的值"
     },
     {
-      "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、スタンプを増減できる一覧から再開します。今日は「続けたい理由」を別の画面で読めるようにします。",
-      "translation": "在 Visual Studio Code 中開啟 <code>F01StampBoard</code>，從可以增減印章的清單繼續。今天要讓「続けたい理由」（想堅持的理由）能在另一個畫面中閱讀。"
+      "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、<a1>STEP 01の写真</a1>と同じ手順で実行します。今日の開始画面はスタンプを増減できる一覧です。今日は「続けたい理由」を別の画面で読めるようにします。",
+      "translation": "在 Visual Studio Code 中開啟 <code>F01StampBoard</code>，按照 <a1>STEP 01 的螢幕截圖</a1>執行應用程式。今天從可以增減印章的清單開始。接下來要讓「続けたい理由」（想堅持的理由）能在另一個畫面中閱讀。"
     },
     {
       "source": "このSTEPでは、コードは変えません。詳細へ渡す<code>Habit</code>の項目を、STEP 14までのコードで確かめます。",
@@ -915,8 +987,8 @@
       "translation": "確認熱重啟後恢復為初始狀態。"
     },
     {
-      "source": "<code>flutter analyze</code>をプロジェクトのターミナルで実行し、指摘があれば最初の行から直します。実行中の<code>flutter run</code>とは別のターミナルを開いて構いません。解析は画面操作の確認を代わりに行うものではありません。",
-      "translation": "在專案的終端機中執行 <code>flutter analyze</code>，如有提示就從第一行開始修正。可以另開一個終端機，與執行中的 <code>flutter run</code> 分開。分析並不能代替畫面操作的確認。"
+      "source": "Visual Studio Codeの<code>Terminal &gt; New Terminal</code>を開き、アプリを実行したまま<code>flutter analyze</code>を実行します。指摘があれば最初の行から直します。解析は画面操作の確認を代わりに行うものではありません。",
+      "translation": "在 Visual Studio Code 中開啟 <code>Terminal &gt; New Terminal</code>，讓應用程式保持執行，並執行 <code>flutter analyze</code>。如果發現問題，請從第一行開始修改。程式碼分析不能代替實際操作畫面來檢查功能。"
     },
     {
       "source": "範囲を守る条件はJavaと同じです。Flutterの画面が正しく見えていても、データ・上限・遷移が合うかは操作して確かめます。構文や型の静的解析と、画面の確認を分けます。",
@@ -999,24 +1071,24 @@
       "translation": "找不到 <code>pubspec.yaml</code>"
     },
     {
-      "source": "<code>File &gt; Open Folder…</code>で<code>F01StampBoard</code>そのものを開く。親の<code>HybridApp</code>ではない。",
-      "translation": "用 <code>File &gt; Open Folder…</code> 開啟 <code>F01StampBoard</code> 本身，而不是上一層的 <code>HybridApp</code>。"
+      "source": "<code>File &gt; Open Folder…</code>で、<code>書類 → HybridApp</code>の中の<code>F01StampBoard</code>を開く。",
+      "translation": "選擇 <code>File &gt; Open Folder…</code>，開啟 <code>書類 → HybridApp</code>（文件 → HybridApp）中的 <code>F01StampBoard</code>。"
     },
     {
       "source": "端末が表示されない",
       "translation": "沒有顯示裝置"
     },
     {
-      "source": "<code>Flutter: Launch Emulator</code>で既存のiOS端末を起動し、<code>flutter devices</code>でIDを確認。",
-      "translation": "用 <code>Flutter: Launch Emulator</code> 啟動現有的 iOS 裝置，再用 <code>flutter devices</code> 確認 ID。"
+      "source": "<a1>STEP 01の写真</a1>で右下の実行先を確かめ、<code>Start iOS Simulator</code>か起動中のiPhone名を選ぶ。一覧にどちらもないときは、一覧を開いたまま先生に見せる。",
+      "translation": "對照 <a1>STEP 01 的螢幕截圖</a1>查看右下角的目標裝置，選擇 <code>Start iOS Simulator</code> 或已啟動的 iPhone 名稱。如果清單中兩者都沒有，請保持清單開啟，讓老師查看。"
     },
     {
       "source": "画面が変わらない",
       "translation": "畫面沒有變化"
     },
     {
-      "source": "保存、実行中のプロジェクト、ホットリロードの結果を確認。初期値の変更はホットリスタート。",
-      "translation": "檢查是否已儲存、正在執行的是哪個專案，以及熱重載的結果。修改了初始值要熱重啟。"
+      "source": "実行中のプロジェクトと保存した文字を確かめ、<a1>STEP 03の写真</a1>の稲妻でホットリロードする。初期値を変えたときは円形の矢印でホットリスタートする。",
+      "translation": "確認正在執行的專案和已儲存的文字，然後按一下 <a1>STEP 03 螢幕截圖</a1>中的閃電圖示進行熱重載。如果更動了初始值，請按一下環形箭頭進行熱重啟。"
     },
     {
       "source": "括弧のエラーが出た",
