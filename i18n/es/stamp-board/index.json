@@ -644,7 +644,7 @@
     },
     {
       "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、<a1>STEP 01の写真</a1>と同じ手順で実行します。今日の開始画面は3件の静的な一覧です。今日は「現在の回数から表示する」という宣言的UIの使い方を操作で確かめます。",
-      "translation": "Abre <code>F01StampBoard</code> en Visual Studio Code y ejecuta la aplicación siguiendo las <a1>capturas del STEP 01</a1>. La pantalla inicial de hoy es una lista estática de tres elementos. Hoy vas a interactuar con la aplicación para comprobar cómo la UI declarativa muestra en pantalla el conteo actual."
+      "translation": "Abre <code>F01StampBoard</code> en Visual Studio Code y ejecuta la aplicación siguiendo las <a1>capturas del STEP 01</a1>. La pantalla inicial de hoy es una lista estática de tres elementos. Hoy vas a interactuar con la aplicación para comprobar cómo la UI declarativa determina qué mostrar a partir del conteo actual."
     },
     {
       "source": "このSTEPでは、コードは変えません。STEP 09までのコードで、回数がどの表示につながっているかを読みます。",

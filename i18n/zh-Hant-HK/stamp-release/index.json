@@ -536,7 +536,7 @@
     },
     {
       "source": "Visual Studio Codeで同じスタンプ帳を開き、<a1>STEP 00の写真</a1>と同じ手順でiPhoneに表示します。開始状態は「入力で追加できるが、再起動で消える」です。今日は記録を端末へ残します。",
-      "translation": "在 Visual Studio Code 中開啟同一個印章簿，按照 <a1>STEP 00 的螢幕截圖</a1>在 iPhone 上執行。現在可以輸入資料便可新增記錄，但重新啟動後記錄會消失。今天要把記錄儲存在裝置上。"
+      "translation": "在 Visual Studio Code 中開啟同一個印章簿，按照 <a1>STEP 00 的螢幕截圖</a1>在 iPhone 上執行。目前輸入資料就能新增記錄，但重新啟動應用程式後，記錄會消失。今天要把記錄儲存在裝置上。"
     },
     {
       "source": "このSTEPでは、コードは変えません。保存の処理を書く前に、完了を待つ処理の流れを読みます。",
@@ -876,7 +876,7 @@
     },
     {
       "source": "iPhoneでデバッグ実行中なら、ツールバーの四角 <code>Stop</code> で終了します。Visual Studio Code右下のデバイス表示をクリックし、用意したAndroidエミュレータの起動項目を一覧から選びます。すでに起動している場合は、そのAndroid端末名を選びます。",
-      "translation": "如果正在 iPhone 上除錯，請按一下工具列中的方形按鈕 <code>Stop</code> 結束執行。按一下 Visual Studio Code 右下角的裝置名稱，在清單中選擇已準備好的 Android 模擬器的啟動選項。如果模擬器已經啟動，請選擇該 Android 裝置的名稱。"
+      "translation": "如果正在 iPhone 上除錯，請按一下工具列中的方形按鈕 <code>Stop</code> 結束執行。按一下 Visual Studio Code 右下角顯示裝置的位置，在清單中選擇已準備好的 Android 模擬器的啟動選項。如果模擬器已經啟動，請選擇該 Android 裝置的名稱。"
     },
     {
       "source": "<code>android/gradle/wrapper/gradle-wrapper.properties</code>の<code>distributionUrl</code>を確認します。今回の空テンプレートはGradle 9.3.1です。<code>all.zip</code>の場合は、版を変えず<code>bin.zip</code>へそろえます。<code>distributionUrl</code>の1行だけを、緑の行に直します。",

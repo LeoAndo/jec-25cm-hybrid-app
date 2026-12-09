@@ -988,7 +988,7 @@
     },
     {
       "source": "Visual Studio Codeの<code>Terminal &gt; New Terminal</code>を開き、アプリを実行したまま<code>flutter analyze</code>を実行します。指摘があれば最初の行から直します。解析は画面操作の確認を代わりに行うものではありません。",
-      "translation": "在 Visual Studio Code 中開啟 <code>Terminal &gt; New Terminal</code>，讓應用程式保持執行，並執行 <code>flutter analyze</code>。如果發現問題，請從第一行開始修改。程式碼分析不能代替實際操作畫面來檢查功能。"
+      "translation": "在 Visual Studio Code 中開啟 <code>Terminal &gt; New Terminal</code>，讓應用程式保持執行，並執行 <code>flutter analyze</code>。如果發現問題，請先修正分析結果中列出的第一個問題。程式碼分析不能代替實際操作畫面來檢查功能。"
     },
     {
       "source": "範囲を守る条件はJavaと同じです。Flutterの画面が正しく見えていても、データ・上限・遷移が合うかは操作して確かめます。構文や型の静的解析と、画面の確認を分けます。",

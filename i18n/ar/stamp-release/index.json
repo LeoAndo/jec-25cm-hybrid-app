@@ -163,8 +163,8 @@
       "translation": "الاستئناف من القائمة والتفاصيل"
     },
     {
-      "source": "Visual Studio Codeで、自分のスタンプ帳のフォルダを開きます。既に<code>F01StampBoard</code>として作っている場合は名前を変えず、その1本を育てて構いません。まだ無い場合はTerminalで次を実行し、生成した<code>F02StampRelease</code>を<code>File &gt; Open Folder…</code>で開きます。同名フォルダへ上書きしません。",
-      "translation": "افتح مجلد دفتر الطوابع الخاص بك في Visual Studio Code. إذا كنت قد أنشأته بالفعل كـ <code>F01StampBoard</code>، فلا تغيّر اسمه ويمكنك مواصلة تطوير هذا المشروع نفسه. وإذا لم يكن لديك بعد، فنفّذ ما يلي في Terminal، ثم افتح <code>F02StampRelease</code> المُنشأ من <code>File &gt; Open Folder…</code>. ولا تستبدل مجلدًا يحمل الاسم نفسه."
+      "source": "Visual Studio Codeで、自分のスタンプ帳のフォルダを開きます。既に<code>F01StampBoard</code>として作っている場合は名前を変えず、その1本を育てて構いません。まだ無い場合はTerminalで次を実行し、生成した<code>F02StampRelease</code>を<code>File &gt; Open Folder…</code>（ファイル → フォルダーを開く…）で開きます。同名フォルダへ上書きしません。",
+      "translation": "افتح مجلد دفتر الطوابع الخاص بك في Visual Studio Code. إذا كنت قد أنشأته بالفعل باسم <code>F01StampBoard</code>، فيمكنك مواصلة تطوير المشروع نفسه باسمه الحالي. وإذا لم يكن لديك بعد، فنفّذ ما يلي في Terminal، ثم افتح مجلد <code>F02StampRelease</code> الذي أُنشئ من خلال <code>File &gt; Open Folder…</code> (ファイル → フォルダーを開く…&lrm;). تجنّب الكتابة فوق مجلد يحمل الاسم نفسه."
     },
     {
       "source": "SDKはFlutter 3.47.5 / Dart 3.13.4です。不足分は<a1>共通の準備資料</a1>を授業中に確認します。既存のiOSランタイムを使い、<code>flutter upgrade</code>はしません。",
@@ -183,12 +183,84 @@
       "translation": "lib/main.dart · استبدال الملف بالكامل"
     },
     {
-      "source": "<code>Terminal &gt; New Terminal</code>で<code>flutter pub get</code>を実行し、<code>Flutter: Launch Emulator</code>で既存のiOSシミュレータを起動します。<code>flutter devices</code>でIDを読み、<code>flutter run -d 端末ID</code>で実行します。端末IDは表示された値へ置き換えます。",
-      "translation": "نفّذ <code>flutter pub get</code> من <code>Terminal &gt; New Terminal</code>، وشغّل محاكي iOS الموجود لديك باستخدام <code>Flutter: Launch Emulator</code>. اقرأ المعرّف باستخدام <code>flutter devices</code>، ثم شغّل التطبيق باستخدام <code>flutter run -d 端末ID</code> (معرّف الجهاز = 端末ID). استبدل 端末ID بالقيمة المعروضة."
+      "source": "<code>Terminal &gt; New Terminal</code>（ターミナル → 新しいターミナル）を開き、<code>flutter pub get</code>を実行します。",
+      "translation": "افتح <code>Terminal &gt; New Terminal</code> (ターミナル → 新しいターミナル) ونفّذ <code>flutter pub get</code>."
     },
     {
-      "source": "コードを保存したら、<code>flutter run</code>が動いているターミナルで小文字の<code>r</code>を押すとホットリロードし、現在の<code>State</code>を保って画面を更新します。初期値や<code>initState</code>からやり直す場合は、大文字の<code>R</code>（<code>Shift + R</code>）でホットリスタートします。<code>q</code>は実行の終了です。以後、再起動による確認では<code>R</code>を使い、保存が未実装の段階では入力した習慣や回数が消えることも確かめます。",
-      "translation": "بعد حفظ الشيفرة، اضغط على الحرف الصغير <code>r</code> في Terminal الذي يعمل فيه <code>flutter run</code> لإجراء Hot Reload، مما يحدّث الشاشة مع الاحتفاظ بالحالة <code>State</code> الحالية. وإذا أردت البدء مجددًا من القيم الأولية و<code>initState</code>، فقم بإجراء Hot Restart باستخدام الحرف الكبير <code>R</code> (<code>Shift + R</code>). أما <code>q</code> فيُنهي التشغيل. بعد ذلك، استخدم <code>R</code> للتحقق عن طريق إعادة التشغيل، وتأكد أيضًا من أن العادات وعدد المرات التي أدخلتها تختفي في هذه المرحلة التي لم يُطبّق فيها الحفظ بعد."
+      "source": "Visual Studio Code右下のデバイス表示をクリックします。",
+      "translation": "انقر على مؤشر الجهاز في الزاوية السفلية اليمنى من Visual Studio Code."
+    },
+    {
+      "source": "<code>Start iOS Simulator</code> を選びます。iPhoneがすでに起動しているときは、一覧にあるそのiPhone名を選びます。",
+      "translation": "اختر <code>Start iOS Simulator</code>. إذا كان جهاز iPhone يعمل بالفعل، فاختر اسمه من القائمة."
+    },
+    {
+      "source": "Visual Studio Codeの端末一覧でiOSシミュレータを起動する項目",
+      "translation": "خيار تشغيل محاكي iOS في قائمة الأجهزة في Visual Studio Code"
+    },
+    {
+      "source": "端末の一覧が別のウィンドウに開いたら、授業で使っているiPhoneを起動してVisual Studio Codeに戻ります。",
+      "translation": "إذا فُتحت قائمة الأجهزة في نافذة أخرى، فشغّل جهاز iPhone الذي تستخدمه في الصف ثم عُد إلى Visual Studio Code."
+    },
+    {
+      "source": "起動済みのiPhone 17の行にCurrent Deviceと表示されている",
+      "translation": "تظهر عبارة Current Device في صف جهاز iPhone 17 الذي يعمل بالفعل"
+    },
+    {
+      "source": "すでに起動している場合は、一覧から手元のiPhone名を選びます。<code>Current Device</code>は現在の実行先です。",
+      "translation": "إذا كان جهاز iPhone يعمل بالفعل، فاختر اسمه من القائمة. يشير <code>Current Device</code> إلى الجهاز المحدد حاليًا للتشغيل."
+    },
+    {
+      "source": "右下の実行先がiPhone名になったら、<code>Run &gt; Start Debugging</code>（実行 → デバッグの開始）を選びます。",
+      "translation": "عندما يظهر اسم جهاز iPhone في الزاوية السفلية اليمنى، اختر <code>Run &gt; Start Debugging</code> (実行 → デバッグの開始)."
+    },
+    {
+      "source": "英語のコマンドパレットでDebug: Start Debuggingが選ばれた状態",
+      "translation": "لوحة الأوامر بالإنجليزية مع تحديد الخيار Debug: Start Debugging"
+    },
+    {
+      "source": "写真は同じ操作をコマンドパレット（<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>P</kbd>）から選ぶ場合です。<code>Debug: Start Debugging</code>を選ぶと、選んだiPhoneでアプリのビルドと起動が始まります。",
+      "translation": "توضّح الصورة كيفية تنفيذ العملية نفسها من لوحة الأوامر (<kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>). عند اختيار <code>Debug: Start Debugging</code> يبدأ بناء التطبيق وتشغيله على جهاز iPhone المختار."
+    },
+    {
+      "source": "iPhoneにスタンプ帳の一覧が出たら、どれか1件の「詳しく見る」を開き、一覧へ戻ります。",
+      "translation": "عندما تظهر قائمة دفتر الطوابع على شاشة iPhone، اختر 「詳しく見る」 (عرض التفاصيل) لأي عنصر، ثم عُد إلى القائمة."
+    },
+    {
+      "source": "iPhoneにスタンプ帳の一覧が表示され、習慣のカードに「詳しく見る」がある",
+      "translation": "تظهر قائمة دفتر الطوابع على شاشة iPhone، وتحتوي بطاقة العادة على 「詳しく見る」 (عرض التفاصيل)"
+    },
+    {
+      "source": "開始コードを実行した直後は「集めたスタンプ」が0個です。",
+      "translation": "عند تشغيل الشيفرة الأولية يكون العدد في 「集めたスタンプ」 (الطوابع التي جمعتها) مساويًا للصفر."
+    },
+    {
+      "source": "実行中のスタンプ帳にコードの変更を反映するときは、Visual Studio Codeのデバッグツールバーを使います。",
+      "translation": "لتطبيق تغييرات الشيفرة على دفتر الطوابع أثناء تشغيله، استخدم شريط أدوات تصحيح الأخطاء في Visual Studio Code."
+    },
+    {
+      "source": "実行中のデバッグツールバー。左から①稲妻で更新、②円形の矢印で再起動、③四角で停止する",
+      "translation": "شريط أدوات تصحيح الأخطاء أثناء التشغيل. من اليسار: رمز البرق ① للتحديث، والسهم الدائري ② لإعادة التشغيل، والمربع ③ للإيقاف"
+    },
+    {
+      "source": "実行中はVisual Studio Code上部にデバッグツールバーが表示されます。ボタンにポインターを合わせると、操作名を確認できます。",
+      "translation": "يظهر شريط أدوات تصحيح الأخطاء أعلى Visual Studio Code أثناء تشغيل التطبيق. مرّر المؤشر فوق أي زر لترى اسم العملية التي ينفّذها."
+    },
+    {
+      "source": "<strong>① 稲妻</strong> <code>Save and Hot Reload</code> で保存し、現在の<code>State</code>を保ったまま画面を更新します。",
+      "translation": "يحفظ <strong>رمز البرق ①</strong> <code>Save and Hot Reload</code> الملف ويحدّث الشاشة مع الاحتفاظ بقيمة <code>State</code> الحالية."
+    },
+    {
+      "source": "<strong>② 円形の矢印</strong> <code>Restart</code> でDartの処理を最初から実行します。コードを保存してから押します。",
+      "translation": "يعيد <strong>السهم الدائري ②</strong> <code>Restart</code> تشغيل شيفرة Dart من البداية. احفظ الشيفرة قبل النقر عليه."
+    },
+    {
+      "source": "<strong>③ 四角</strong> <code>Stop</code> でデバッグ実行を終了します。再び起動するときは <code>Run &gt; Start Debugging</code> を選びます。",
+      "translation": "ينهي <strong>المربع ③</strong> <code>Stop</code> تشغيل التطبيق في وضع تصحيح الأخطاء. لتشغيله من جديد، اختر <code>Run &gt; Start Debugging</code>."
+    },
+    {
+      "source": "ホットリロードでは押した回数が残ります。ホットリスタートすると、習慣と回数の保存を実装するまでは初期の3件・0回に戻ります。",
+      "translation": "تحتفظ عملية Hot Reload بعدد مرات الضغط. وحتى تنفّذ حفظ العادات وعدد المرات لكل عادة، ستعيد عملية Hot Restart العادات الثلاث الأولية مع عدد مرات يساوي 0 لكل منها."
     },
     {
       "source": "開始コード",
@@ -463,8 +535,8 @@
       "translation": "قراءة المعالجة التي تنتظر الاكتمال"
     },
     {
-      "source": "Visual Studio Codeで同じスタンプ帳を開きます。開始状態は「入力で追加できるが、再起動で消える」です。今日は記録を端末へ残します。",
-      "translation": "افتح دفتر الطوابع نفسه في Visual Studio Code. الحالة الأولية هي «يمكن الإضافة عبر الإدخال، ولكنها تختفي عند إعادة التشغيل». واليوم سنحتفظ بالسجلات في الجهاز."
+      "source": "Visual Studio Codeで同じスタンプ帳を開き、<a1>STEP 00の写真</a1>と同じ手順でiPhoneに表示します。開始状態は「入力で追加できるが、再起動で消える」です。今日は記録を端末へ残します。",
+      "translation": "افتح دفتر الطوابع نفسه في Visual Studio Code واعرضه على جهاز iPhone باتباع <a1>صور STEP 00</a1>. في البداية يمكنك إدخال عادة وإضافتها، لكنها تختفي عند إعادة التشغيل. ستعمل اليوم على الاحتفاظ بالسجلات في الجهاز."
     },
     {
       "source": "このSTEPでは、コードは変えません。保存の処理を書く前に、完了を待つ処理の流れを読みます。",
@@ -507,12 +579,12 @@
       "translation": "تستخدم حزمة <code>shared_preferences</code> حزمتين منفصلتين لتنفيذ وظائفها: <code>shared_preferences_android</code> لنظام Android و<code>shared_preferences_foundation</code> لنظام iOS. يحدد السطران الثاني والثالث إصدارات هذين التنفيذين لتكون الإصدارات التي تحققنا منها لهذا الدرس. إذا لم تكتبهما، فستثبت أحدث الإصدارات المتاحة في يوم تنفيذ <code>flutter pub get</code>، وقد تختلف عن الإصدارات التي تحققنا منها للدرس. هذه هي الفكرة نفسها عند تحديد إصدار مكتبة برقم في Gradle لنظام Android."
     },
     {
-      "source": "実行中のアプリを<code>q</code>で終了し、<code>flutter pub get</code>を実行します。新しいネイティブプラグインを加えたのでホットリロードだけで済ませず、下の<code>lib/main.dart</code>の書き換えを終えてから、<code>flutter run -d 端末ID</code>で起動し直します。",
-      "translation": "أنهِ التطبيق قيد التشغيل بـ <code>q</code>، ثم نفّذ <code>flutter pub get</code>. ولأننا أضفنا مكونًا إضافيًا أصليًا (native plugin) جديدًا، فلا تكتفِ بـ Hot Reload، بل أكمل تعديل <code>lib/main.dart</code> الموضح أدناه أولاً، ثم أعد التشغيل بـ <code>flutter run -d 端末ID</code> (معرّف الجهاز = 端末ID)."
+      "source": "デバッグツールバーの四角 <code>Stop</code> で実行を終了し、ターミナルで<code>flutter pub get</code>を実行します。下の<code>lib/main.dart</code>を書き換えて保存したら、右下のiPhone名を確認し、<code>Run &gt; Start Debugging</code>でビルドし直します。これで新しいネイティブプラグインがアプリに組み込まれます。",
+      "translation": "أنهِ التشغيل باستخدام المربع <code>Stop</code> في شريط أدوات تصحيح الأخطاء، ثم نفّذ <code>flutter pub get</code> في الطرفية. عدّل ملف <code>lib/main.dart</code> كما هو موضح أدناه واحفظه، ثم تحقق من اسم جهاز iPhone في الزاوية السفلية اليمنى وأعد البناء باستخدام <code>Run &gt; Start Debugging</code>. بهذا يُدمج المكوّن الإضافي الأصلي الجديد في التطبيق."
     },
     {
-      "source": "起動し直さずに<code>r</code>で反映すると、ターミナルにはエラーが出ませんが、スタンプを押しても習慣を追加しても「保存できませんでした。」で始まる文が出るだけで、保存できません。続けて<code>R</code>を押すと、画面全体が赤くなり<code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code>と出ます。<code>r</code>と<code>R</code>はDartのコードを入れ替えるだけで、アプリのビルドをやり直しません。新しいプラグインは、ビルドし直したアプリにだけ組み込まれます。そのときは<code>q</code>で終了し、<code>flutter run -d 端末ID</code>で起動し直します。",
-      "translation": "إذا طبقت التغيير بـ <code>r</code> دون إعادة التشغيل، فلن تظهر أخطاء في Terminal، ولكن عند الضغط على الطابع أو إضافة عادة، ستظهر فقط جملة تبدأ بـ 「保存できませんでした。&lrm;」 (لم نتمكن من الحفظ.) ولن يتم الحفظ. وإذا ضغطت بعد ذلك على <code>R</code>، فستتحول الشاشة بالكامل إلى اللون الأحمر ويظهر الخطأ <code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code>. إن <code>r</code> و<code>R</code> يقومان فقط باستبدال شيفرة Dart دون إعادة بناء التطبيق. والمكونات الإضافية الجديدة لا تُدمج إلا في تطبيق أُعيد بناؤه. في هذه الحالة، أنهِ التشغيل بـ <code>q</code>، ثم أعد التشغيل بـ <code>flutter run -d 端末ID</code>."
+      "source": "ホットリロードとホットリスタートは、どちらもDartのコードを反映する操作です。プラグイン追加後にこの操作だけを行うと、スタンプを押したときに「保存できませんでした。」と表示されたり、赤い画面に<code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code>と出たりします。そのときは、上の手順でアプリを止めてビルドし直します。",
+      "translation": "تطبّق كل من عمليتي Hot Reload وHot Restart تغييرات شيفرة Dart. إذا اكتفيت بهذه العمليات بعد إضافة المكوّن الإضافي، فقد تظهر عند ختم طابع رسالة 「保存できませんでした。&lrm;」 (لم نتمكن من الحفظ)، أو قد تظهر رسالة <code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code> على شاشة حمراء. عندئذ أوقف التطبيق وأعد بناءه وفق الخطوات أعلاه."
     },
     {
       "source": "<code>import</code>でパッケージを読み込み、<code>State</code>に<code>SharedPreferencesAsync</code>を1つ持ちます。保存キー<code>storageKey</code>も1か所です。このAPIだけを使い、旧APIやキャッシュ付きAPIを混ぜません。",
@@ -663,8 +735,8 @@
       "translation": "أضف عادة جديدة، واضغط على الطابع بضع مرات."
     },
     {
-      "source": "アプリを終了して再起動するか、開発中はホットリスタートします。",
-      "translation": "أنهِ التطبيق وأعد تشغيله، أو قم بإجراء Hot Restart أثناء التطوير."
+      "source": "デバッグツールバーの円形の矢印 <code>Restart</code> でホットリスタートし、起動時の読み込みをもう一度実行します。アプリを終了してから試すときは、四角 <code>Stop</code> を押し、<code>Run &gt; Start Debugging</code> で再び起動します。",
+      "translation": "نفّذ Hot Restart باستخدام السهم الدائري <code>Restart</code> في شريط أدوات تصحيح الأخطاء لتُحمّل السجلات مرة أخرى عند بدء التشغيل. إذا أردت التجربة بعد إنهاء التطبيق، فانقر على المربع <code>Stop</code> ثم شغّله من جديد باستخدام <code>Run &gt; Start Debugging</code>."
     },
     {
       "source": "「保存した記録を読み込みました。」、追加した習慣、回数、詳細の理由を確認します。",
@@ -803,8 +875,8 @@
       "translation": "إذا كان هناك محاكي arm64 يُستخدم في مادة أخرى ضمن <code>Tools &gt; Device Manager</code> في Android Studio، فاستخدمه. وإذا لم يكن موجودًا بعد، فاختر الجهاز وصورة النظام مع المعلم ونزّلها أثناء الحصة."
     },
     {
-      "source": "Visual Studio Codeでプロジェクトを開いた状態から<code>Flutter: Launch Emulator</code>でAndroid端末を起動し、<code>flutter devices</code>でIDを読みます。",
-      "translation": "أثناء فتح المشروع في Visual Studio Code، شغّل جهاز Android باستخدام <code>Flutter: Launch Emulator</code>، واقرأ المعرّف باستخدام <code>flutter devices</code>."
+      "source": "iPhoneでデバッグ実行中なら、ツールバーの四角 <code>Stop</code> で終了します。Visual Studio Code右下のデバイス表示をクリックし、用意したAndroidエミュレータの起動項目を一覧から選びます。すでに起動している場合は、そのAndroid端末名を選びます。",
+      "translation": "إذا كان التطبيق يعمل في وضع تصحيح الأخطاء على جهاز iPhone، فأنهِ التشغيل باستخدام المربع <code>Stop</code> في شريط الأدوات. انقر على مؤشر الجهاز في الزاوية السفلية اليمنى من Visual Studio Code، واختر من القائمة خيار تشغيل محاكي Android الذي أعددته. إذا كان يعمل بالفعل، فاختر اسم جهاز Android المعني."
     },
     {
       "source": "<code>android/gradle/wrapper/gradle-wrapper.properties</code>の<code>distributionUrl</code>を確認します。今回の空テンプレートはGradle 9.3.1です。<code>all.zip</code>の場合は、版を変えず<code>bin.zip</code>へそろえます。<code>distributionUrl</code>の1行だけを、緑の行に直します。",
@@ -815,16 +887,16 @@
       "translation": "إذا استلمت من المعلم ذاكرة مؤقتة لـ Gradle تم تنزيلها من الرابط نفسه، فضع مجلد <code>gradle-9.3.1-bin</code> الموزع تحت <code>~/.gradle/wrapper/dists/</code>. حافظ على تسلسل أسماء التجزئة (hash)، والدليل المفكوك، وملف <code>.zip.ok</code>، ولا تستبدل إصدارات أخرى موجودة. وإذا كان المجلد نفسه موجودًا بالفعل، فراجع المعلم. ولا يمكن مشاركة الذاكرة المؤقتة لـ <code>all.zip</code>."
     },
     {
-      "source": "キャッシュを受け取ってもAndroid SDK・NDK・AGP等の取得が残る場合があります。<code>flutter run -d Android端末ID</code>を実行し、ターミナルの取得状況を見ます。待機時間はコードと提出前チェックの確認に使い、途中で同じビルドを重ねて始めません。",
-      "translation": "حتى بعد استلام الذاكرة المؤقتة، قد يتبقى تنزيل Android SDK وNDK وAGP وما شابه. نفّذ <code>flutter run -d Android端末ID</code> (معرّف جهاز Android = Android端末ID)، وراقب حالة التنزيل في Terminal. استغل وقت الانتظار في مراجعة الشيفرة وقائمة التحقق قبل التسليم، ولا تبدأ عملية بناء مكررة أثناء ذلك."
+      "source": "キャッシュを受け取ってもAndroid SDK・NDK・AGP等の取得が残る場合があります。右下にAndroid端末名が表示されたら、<code>Run &gt; Start Debugging</code>を選び、<code>Debug Console</code>（デバッグ コンソール）でビルドの進み具合を見ます。待機時間はコードと提出前チェックの確認に使い、途中で同じビルドを重ねて始めません。",
+      "translation": "حتى بعد استلام الذاكرة المؤقتة، قد يتبقى تنزيل Android SDK وNDK وAGP وغيرها. عندما يظهر اسم جهاز Android في الزاوية السفلية اليمنى، اختر <code>Run &gt; Start Debugging</code> وتابع تقدم البناء في <code>Debug Console</code> (デバッグ コンソール). استغل وقت الانتظار لمراجعة الشيفرة وقائمة التحقق قبل التسليم، ولا تبدأ عملية بناء أخرى قبل انتهاء الأولى."
     },
     {
       "source": "同じDartソースからiOS用とAndroid用をビルドしますが、ネイティブ側の道具と依存関係は別です。既に知っているAndroid StudioのSDK・エミュレータを使い、Flutterがビルドと起動をつなぎます。",
       "translation": "على الرغم من أننا نبني تطبيقي iOS وAndroid من شيفرة Dart نفسها، إلا أن الأدوات والتبعيات في الجانب الأصلي منفصلة. نستخدم SDK والمحاكي في Android Studio اللذين تعرفهما مسبقًا، بينما يتولى Flutter الربط بين البناء والتشغيل."
     },
     {
-      "source": "Androidの端末IDを確認し、初回実行の状況を先生へ伝えられる。",
-      "translation": "تمكنت من معرفة معرّف جهاز Android، وأستطيع إبلاغ المعلم بحالة التشغيل الأول."
+      "source": "右下にAndroid端末名が表示され、初回実行の状況を先生へ伝えられる。",
+      "translation": "يظهر اسم جهاز Android في الزاوية السفلية اليمنى، وأستطيع إبلاغ المعلم بحالة التشغيل الأول."
     },
     {
       "source": "STEP 11 · コマ14",
@@ -839,8 +911,8 @@
       "translation": "لا نغيّر الشيفرة. سننشئ ملف APK للتسليم من الشيفرة حتى STEP 09."
     },
     {
-      "source": "Androidで一覧・追加・保存・詳細を確認したら、通常の<code>release</code> APKを作ります。最初にソースを保存し、<code>flutter analyze</code>で指摘がないか確認します。",
-      "translation": "بعد التحقق من القائمة والإضافة والحفظ والتفاصيل على Android، سننشئ ملف APK عادي بصيغة <code>release</code>. احفظ الشيفرة المصدرية أولاً، وتأكد من عدم وجود ملاحظات بتشغيل <code>flutter analyze</code>."
+      "source": "Androidで一覧・追加・保存・詳細を確認したら、デバッグツールバーの四角 <code>Stop</code> で実行を終了します。提出用の<code>release</code> APKを作るため、ソースを保存し、<code>flutter analyze</code>で指摘がないか確認します。",
+      "translation": "بعد التحقق من القائمة والإضافة والحفظ والتفاصيل في Android، أنهِ التشغيل باستخدام المربع <code>Stop</code> في شريط أدوات تصحيح الأخطاء. لإنشاء ملف APK بصيغة <code>release</code> للتسليم، احفظ الشيفرة المصدرية ونفّذ <code>flutter analyze</code> للتحقق من وجود ملاحظات."
     },
     {
       "source": "<code>flutter build apk</code>は既定で<code>release</code>です。今回は<code>--debug</code>や<code>--split-per-abi</code>を付けません。端末用の通常APKを1ファイルで提出します。署名鍵の作成やストア公開は扱わず、空テンプレートの<code>debug</code>鍵による署名設定を使います。",
@@ -855,8 +927,8 @@
       "translation": "كان الحجم الفعلي عند إنشائه وفقًا لهذا الكتاب المدرسي في بيئة المعلم حوالي 48.7 ميجابايت. هذه القيمة نتيجة في بيئة المعلم وليست ضمانًا لحجم عمل الطالب بعد إضافة مواده وتعديلاته. ومجرد إنشاء ملف APK لا يعني انتهاء التحقق من التشغيل قبل التسليم."
     },
     {
-      "source": "DartソースとAPKは、Androidのソースとビルド成果物の関係と同じです。普段の<code>flutter run</code>は開発用の実行なので、提出する<code>release</code> APKそのものを次のSTEPで確認します。",
-      "translation": "العلاقة بين شيفرة Dart المصدرية وملف APK مماثلة للعلاقة بين الشيفرة المصدرية ومخرجات البناء في Android. وبما أن <code>flutter run</code> المعتاد هو تشغيل مخصص للتطوير، فسنتحقق في الخطوة التالية من ملف APK بصيغة <code>release</code> نفسه المزمع تسليمه."
+      "source": "DartソースとAPKは、Androidのソースとビルド成果物の関係と同じです。<code>Run &gt; Start Debugging</code>は開発用の実行なので、提出する<code>release</code> APKそのものを次のSTEPで確認します。",
+      "translation": "العلاقة بين شيفرة Dart المصدرية وملف APK مماثلة للعلاقة بين الشيفرة المصدرية ومخرجات البناء في Android. يشغّل <code>Run &gt; Start Debugging</code> التطبيق لأغراض التطوير، لذلك ستتحقق في الخطوة التالية من ملف APK بصيغة <code>release</code> نفسه الذي ستسلّمه."
     },
     {
       "source": "<code>app-release.apk</code>の生成場所・容量・更新日時を確認できた。",
@@ -875,8 +947,8 @@
       "translation": "لا نغيّر الشيفرة. استخدم ملف APK الذي أنشأته في STEP 11 كما هو."
     },
     {
-      "source": "生成したAPKをそのままAndroidエミュレータへ入れます。先に実行中の<code>flutter run</code>を<code>q</code>で終了し、<code>flutter devices</code>でAndroidのIDを確認します。下のAndroid端末IDは実際のIDに置き換えます。",
-      "translation": "نقوم بتثبيت ملف APK المُنشأ مباشرة في محاكي Android. أنهِ <code>flutter run</code> قيد التشغيل بـ <code>q</code> أولاً، وتحقق من معرّف Android عبر <code>flutter devices</code>. واستبدل معرّف جهاز Android أدناه بالمعرّف الفعلي."
+      "source": "生成したAPKをそのままAndroidエミュレータへ入れます。まだデバッグ実行中なら、ツールバーの四角 <code>Stop</code> で終了します。ターミナルで<code>flutter devices</code>を実行し、APKを入れるAndroidエミュレータのIDを確認します。下のAndroid端末IDは実際のIDに置き換えます。",
+      "translation": "ثبّت ملف APK الناتج كما هو في محاكي Android. إذا كان التطبيق لا يزال قيد التشغيل في وضع تصحيح الأخطاء، فأنهِ التشغيل باستخدام المربع <code>Stop</code> في شريط الأدوات. نفّذ <code>flutter devices</code> في الطرفية وحدد معرّف محاكي Android الذي ستثبّت فيه ملف APK. اكتب المعرّف الفعلي بدلًا من معرّف جهاز Android الوارد أدناه."
     },
     {
       "source": "<code>use-application-binary</code>で指定したファイルを使うため、ここで別のソースを再ビルドする操作ではありません。<code>no-resident</code>は起動後にコマンドを終了する指定で、アプリは端末で操作できます。",
@@ -1079,8 +1151,8 @@
       "translation": "بعد تغيير المظهر، تحقق أيضًا باستخدام أسماء طويلة وأسباب تحتوي على أسطر جديدة. وإذا صغّرت عدد المرات المستهدف، فلن يجتاز فحص القراءة إذا تجاوز عدد المرات المحفوظ مسبقًا الحد الأقصى الجديد. احتفظ بالسجلات الضرورية أولاً ثم قم بالتهيئة في الإصدار القديم، أو اختر التهيئة بنفسك في الشاشة بعد التعديل."
     },
     {
-      "source": "読込の検査は起動時だけなので、<code>r</code>（ホットリロード）で反映したときは行われず、回数がそのまま残ります。3回のまま目標を2にすると「3 / 2 回 · あと-1回」と出て、スタンプを押すは無効になります。1つ戻すは押せる表示ですが、<code>changeStamp</code>は目標を超える次の回数を受け付けません。この例のように目標を1回だけ超えているときは、押すと目標の2回に戻ります。2回以上超えているときは、押しても変わりません。目標を超えた回数が残ったまま<code>R</code>を押すと読込の検査に通らないので、上のとおり、必要な記録を控えてから初期化を選びます。",
-      "translation": "بما أن فحص القراءة لا يتم إلا عند بدء التشغيل، فإنه لا يُجرى عند تطبيق التغيير بـ <code>r</code> (Hot Reload)، فيبقى عدد المرات كما هو. فإذا كان العدد 3 وخفضت الهدف إلى 2، فسيظهر 「3 / 2 回 · あと-1回」 (3 / 2 مرات · متبقي -1 مرة)، ويتعطل زر 「スタンプを押す」 (ختم الطابع). ويظهر زر 「1つ戻す」 (التراجع عن طابع واحد) قابلاً للضغط، لكن <code>changeStamp</code> لا تقبل عدد المرات التالي إذا تجاوز الهدف. وفي حالة تجاوز الهدف بمرة واحدة فقط كما في هذا المثال، فإن الضغط عليه يعيده إلى الهدف البالغ مرتين. أما إذا تجاوز بمرتين أو أكثر، فلن يتغير بالضغط. وإذا ضغطت على <code>R</code> مع بقاء عدد مرات يتجاوز الهدف، فلن يجتاز فحص القراءة، لذا احتفظ بالسجلات الضرورية كما هو موضح أعلاه ثم اختر التهيئة."
+      "source": "読込の検査は起動時だけなので、開発中にホットリロードで反映したときは行われず、回数がそのまま残ります。3回のまま目標を2にすると「3 / 2 回 · あと-1回」と出て、スタンプを押すは無効になります。1つ戻すは押せる表示ですが、<code>changeStamp</code>は目標を超える次の回数を受け付けません。この例のように目標を1回だけ超えているときは、押すと目標の2回に戻ります。2回以上超えているときは、押しても変わりません。目標を超えた回数が残ったままホットリスタートすると読込の検査に通らないので、上のとおり、必要な記録を控えてから初期化を選びます。",
+      "translation": "يُجرى فحص القراءة عند بدء التشغيل فقط. إذا طبّقت التغيير أثناء التطوير باستخدام Hot Reload، فلن يُجرى هذا الفحص وسيبقى عدد المرات كما هو. إذا أبقيت عدد المرات عند 3 وخفّضت الهدف إلى 2، فسيظهر 「3 / 2 回 · あと-1回」 (3 / 2 مرات · متبقي -1 مرة)، ويتعطل زر 「スタンプを押す」 (ختم الطابع). يظهر زر 「1つ戻す」 (التراجع عن طابع واحد) مفعّلًا، لكن <code>changeStamp</code> لا تقبل عدد المرات التالي إذا تجاوز الهدف. إذا تجاوز العدد الهدف بمرة واحدة فقط كما في هذا المثال، فإن النقر على الزر يعيد العدد إلى الهدف وهو مرتان. أما إذا تجاوزه بمرتين أو أكثر، فلن يتغير العدد عند النقر. إذا نفّذت Hot Restart وظل عدد المرات أعلى من الهدف، فسيفشل فحص القراءة. دوّن السجلات التي تحتاجها ثم اختر التهيئة كما ورد أعلاه."
     },
     {
       "source": "保存キー・3要素の並び・検証条件は、見た目のアレンジとは分けます。今回の提出前に新しい保存形式や機能を増やさず、学んだ範囲で仕上げます。",
@@ -1219,8 +1291,8 @@
       "translation": "تعذر العثور على الحزمة"
     },
     {
-      "source": "<code>pubspec.yaml</code>の<code>dependencies</code>へSTEP 06の3行を入れ、<code>flutter pub get</code>を実行。追加後はアプリを停止して再実行。",
-      "translation": "أضف الأسطر الثلاثة من STEP 06 إلى <code>dependencies</code> في <code>pubspec.yaml</code>، ونفّذ <code>flutter pub get</code>. وبعد الإضافة، أوقف التطبيق ثم أعد تشغيله."
+      "source": "<code>pubspec.yaml</code>の<code>dependencies</code>へSTEP 06の3行を入れ、<code>flutter pub get</code>を実行。追加後はツールバーの四角 <code>Stop</code> で実行を終了し、<code>Run &gt; Start Debugging</code> でビルドし直す。",
+      "translation": "أضف الأسطر الثلاثة من STEP 06 إلى <code>dependencies</code> في ملف <code>pubspec.yaml</code>، ثم نفّذ <code>flutter pub get</code>. بعد الإضافة، أنهِ التشغيل باستخدام المربع <code>Stop</code> في شريط الأدوات، ثم أعد البناء باستخدام <code>Run &gt; Start Debugging</code>."
     },
     {
       "source": "<code>flutter pub get</code>がエラーで止まる",
@@ -1231,12 +1303,12 @@
       "translation": "قارن أسماء الحزم وأرقام الإصدارات والمسافات البادئة في الأسطر الثلاثة من <code>pubspec.yaml</code> بما في إطار STEP 06. إذا ظهر رقم سطر في رسالة الخطأ، فانظر إلى ذلك السطر."
     },
     {
-      "source": "パッケージを加えた後、「保存できませんでした。」と出る。<code>R</code>で画面全体が赤くなる",
-      "translation": "بعد إضافة الحزمة، تظهر رسالة 「保存できませんでした。&lrm;」 (لم نتمكن من الحفظ.)، وتتحول الشاشة بالكامل إلى اللون الأحمر عند الضغط على <code>R</code>"
+      "source": "パッケージを加えた後、「保存できませんでした。」と出る。ホットリスタートで画面全体が赤くなる",
+      "translation": "بعد إضافة الحزمة تظهر رسالة 「保存できませんでした。&lrm;」 (لم نتمكن من الحفظ)، وتتحول الشاشة بالكامل إلى اللون الأحمر عند تنفيذ Hot Restart"
     },
     {
-      "source": "起動し直さずに<code>r</code>・<code>R</code>で反映した。<code>q</code>で終了し、<code>flutter run -d 端末ID</code>で起動し直す。",
-      "translation": "تم تطبيق التغييرات بـ <code>r</code> أو <code>R</code> دون إعادة التشغيل. أنهِ التشغيل بـ <code>q</code> وأعد التشغيل بـ <code>flutter run -d 端末ID</code> (معرّف الجهاز = 端末ID)."
+      "source": "プラグインを追加したら、ツールバーの四角 <code>Stop</code> で実行を終了し、<code>Run &gt; Start Debugging</code>でビルドし直す。",
+      "translation": "بعد إضافة المكوّن الإضافي، أنهِ التشغيل باستخدام المربع <code>Stop</code> في شريط الأدوات، ثم أعد البناء باستخدام <code>Run &gt; Start Debugging</code>."
     },
     {
       "source": "保存しても起動後に消える",
@@ -1259,8 +1331,8 @@
       "translation": "يصبح عدد المرات المتبقية سالبًا (مثل: متبقي -1 مرة)"
     },
     {
-      "source": "回数が目標を超えたまま<code>stampGoal</code>を減らし、<code>r</code>で反映した。1つ戻すが効くのは、目標を1回だけ超えているとき。<code>R</code>では読込エラーになるので、必要な記録を控えて初期化。",
-      "translation": "تم تقليل <code>stampGoal</code> مع بقاء عدد المرات متجاوزًا للهدف، وطُبق التغيير بـ <code>r</code>. ويعمل زر 「1つ戻す」 (التراجع عن طابع واحد) فقط إذا تم تجاوز الهدف بمرة واحدة. وبما أن <code>R</code> ستؤدي إلى خطأ في القراءة، فاحتفظ بالسجلات الضرورية ثم نفّذ التهيئة."
+      "source": "回数が目標を超えたまま<code>stampGoal</code>を減らし、ホットリロードで反映した。1つ戻すが効くのは、目標を1回だけ超えているとき。ホットリスタートでは読込エラーになるので、必要な記録を控えて初期化。",
+      "translation": "خُفِّضت قيمة <code>stampGoal</code> بينما كان عدد المرات يتجاوز الهدف، ثم طُبّق التغيير باستخدام Hot Reload. لا يعمل زر 「1つ戻す」 (التراجع عن طابع واحد) إلا إذا تجاوز العدد الهدف بمرة واحدة فقط. ستؤدي عملية Hot Restart إلى خطأ في القراءة، لذا دوّن السجلات التي تحتاجها ثم اختر التهيئة."
     },
     {
       "source": "初期値を変えても出ない",

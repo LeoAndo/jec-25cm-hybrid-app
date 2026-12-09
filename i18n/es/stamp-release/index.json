@@ -188,7 +188,7 @@
     },
     {
       "source": "Visual Studio Code右下のデバイス表示をクリックします。",
-      "translation": "Haz clic en el dispositivo que aparece en la esquina inferior derecha de Visual Studio Code."
+      "translation": "Haz clic en el indicador de dispositivo en la esquina inferior derecha de Visual Studio Code."
     },
     {
       "source": "<code>Start iOS Simulator</code> を選びます。iPhoneがすでに起動しているときは、一覧にあるそのiPhone名を選びます。",
@@ -584,7 +584,7 @@
     },
     {
       "source": "ホットリロードとホットリスタートは、どちらもDartのコードを反映する操作です。プラグイン追加後にこの操作だけを行うと、スタンプを押したときに「保存できませんでした。」と表示されたり、赤い画面に<code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code>と出たりします。そのときは、上の手順でアプリを止めてビルドし直します。",
-      "translation": "Tanto el hot reload como el hot restart aplican los cambios del código Dart. Si después de agregar un plugin solo haces una de estas operaciones, al poner un sello puede aparecer 「保存できませんでした。」 (No se pudo guardar) o una pantalla roja con <code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code>. Si eso ocurre, sigue los pasos anteriores para detener la aplicación y volver a compilarla."
+      "translation": "Tanto el hot reload como el hot restart aplican los cambios del código Dart. Si después de agregar un plugin solo haces una de estas operaciones, al poner un sello puede aparecer 「保存できませんでした。」 (No se pudo guardar) o puede mostrarse <code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code> en una pantalla roja. Si eso ocurre, sigue los pasos anteriores para detener la aplicación y volver a compilarla."
     },
     {
       "source": "<code>import</code>でパッケージを読み込み、<code>State</code>に<code>SharedPreferencesAsync</code>を1つ持ちます。保存キー<code>storageKey</code>も1か所です。このAPIだけを使い、旧APIやキャッシュ付きAPIを混ぜません。",
@@ -876,7 +876,7 @@
     },
     {
       "source": "iPhoneでデバッグ実行中なら、ツールバーの四角 <code>Stop</code> で終了します。Visual Studio Code右下のデバイス表示をクリックし、用意したAndroidエミュレータの起動項目を一覧から選びます。すでに起動している場合は、そのAndroid端末名を選びます。",
-      "translation": "Si estás depurando en el iPhone, detén la ejecución con el cuadrado <code>Stop</code> de la barra de herramientas. Haz clic en el dispositivo que aparece en la esquina inferior derecha de Visual Studio Code y elige la opción para iniciar el emulador de Android que preparaste. Si ya está en ejecución, selecciona el nombre de ese dispositivo Android."
+      "translation": "Si estás depurando en el iPhone, detén la ejecución con el cuadrado <code>Stop</code> de la barra de herramientas. Haz clic en el indicador de dispositivo en la esquina inferior derecha de Visual Studio Code y elige la opción para iniciar el emulador de Android que preparaste. Si ya está en ejecución, selecciona el nombre de ese dispositivo Android."
     },
     {
       "source": "<code>android/gradle/wrapper/gradle-wrapper.properties</code>の<code>distributionUrl</code>を確認します。今回の空テンプレートはGradle 9.3.1です。<code>all.zip</code>の場合は、版を変えず<code>bin.zip</code>へそろえます。<code>distributionUrl</code>の1行だけを、緑の行に直します。",

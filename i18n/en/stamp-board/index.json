@@ -840,7 +840,7 @@
     },
     {
       "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、<a1>STEP 01の写真</a1>と同じ手順で実行します。今日の開始画面はスタンプを増減できる一覧です。今日は「続けたい理由」を別の画面で読めるようにします。",
-      "translation": "Open <code>F01StampBoard</code> in Visual Studio Code and run it by following the <a1>screenshots in STEP 01</a1>. Today's starting screen is a list where you can add or remove stamps. Today you will make the reason for keeping up each habit available on a separate screen."
+      "translation": "Open <code>F01StampBoard</code> in Visual Studio Code and run it by following the <a1>screenshots in STEP 01</a1>. Today's starting screen is a list where you can add or remove stamps. Today you will show 「続けたい理由」 (Reason for keeping up the habit) on a separate screen."
     },
     {
       "source": "このSTEPでは、コードは変えません。詳細へ渡す<code>Habit</code>の項目を、STEP 14までのコードで確かめます。",

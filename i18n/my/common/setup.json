@@ -320,11 +320,11 @@
     },
     {
       "source": "Visual Studio Codeは、今使っている表示言語のまま進めます。教科書の写真とメニュー名は英語でそろえ、初めて使うメニューには日本語名も添えます。",
-      "translation": "Visual Studio Code ကို လက်ရှိအသုံးပြုနေသည့် ဘာသာစကားအတိုင်း ဆက်သုံးပါ။ စာအုပ်ထဲက ပုံများနှင့် menu အမည်များကို အင်္ဂလိပ်လို ဖော်ပြထားပြီး menu တစ်ခုကို ပထမဆုံး သုံးသည့်နေရာတွင် ဂျပန်အမည်ကိုပါ တွဲပေးထားပါသည်။"
+      "translation": "Visual Studio Code ကို လက်ရှိအသုံးပြုနေသည့် ဘာသာစကားအတိုင်း ဆက်သုံးပါ။ သင်ခန်းစာစာအုပ်ထဲက ပုံများနှင့် menu အမည်များကို အင်္ဂလိပ်လို ဖော်ပြထားပြီး menu တစ်ခုကို ပထမဆုံး သုံးသည့်နေရာတွင် ဂျပန်အမည်ကိုပါ တွဲပေးထားပါသည်။"
     },
     {
       "source": "Visual Studio Codeの左側にある、四角が並んだ <code>Extensions</code>（拡張機能）のアイコンを選びます。<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>X</kbd> でも開けます。",
-      "translation": "Visual Studio Code ၏ ဘယ်ဘက်ရှိ လေးထောင့်ကွက်များဖြင့် ဖွဲ့ထားသော <code>Extensions</code>（拡張機能）icon ကို ရွေးချယ်ပါ။ <kbd>⌘</kbd> + <kbd>Shift</kbd> + <kbd>X</kbd> ဖြင့်လည်း ဖွင့်နိုင်ပါသည်။"
+      "translation": "Visual Studio Code ၏ ဘယ်ဘက်ရှိ လေးထောင့်ကွက်များဖြင့် ဖွဲ့ထားသော <code>Extensions</code> (拡張機能) icon ကို ရွေးချယ်ပါ။ <kbd>⌘</kbd> + <kbd>Shift</kbd> + <kbd>X</kbd> ဖြင့်လည်း ဖွင့်နိုင်ပါသည်။"
     },
     {
       "source": "検索欄に <code>Flutter</code> と入力し、名前が <code>Flutter</code>、発行元が <code>Dart Code</code> の拡張機能を探します。",
@@ -332,7 +332,7 @@
     },
     {
       "source": "その拡張機能の <code>Install</code>（インストール）を押し、インストールが終わるまで待ちます。Flutter拡張を入れると、Dart拡張も入ります。既に入っている場合は、次の確認へ進みます。",
-      "translation": "ထို extension ၏ <code>Install</code>（インストール）ကို နှိပ်ပြီး ထည့်သွင်းမှု ပြီးဆုံးသည်အထိ စောင့်ပါ။ Flutter extension ကို ထည့်သွင်းလျှင် Dart extension လည်း ပါဝင်လာပါသည်။ ထည့်သွင်းပြီးသားဖြစ်ပါက နောက်စစ်ဆေးချက်သို့ ဆက်သွားပါ။"
+      "translation": "ထို extension ၏ <code>Install</code> (インストール) ကို နှိပ်ပြီး ထည့်သွင်းမှု ပြီးဆုံးသည်အထိ စောင့်ပါ။ Flutter extension ကို ထည့်သွင်းလျှင် Dart extension လည်း ပါဝင်လာပါသည်။ ထည့်သွင်းပြီးသားဖြစ်ပါက နောက်စစ်ဆေးချက်သို့ ဆက်သွားပါ။"
     },
     {
       "source": "Visual Studio CodeのExtensionsアイコン、Flutterを入力した検索欄、発行元Dart CodeのFlutter拡張のInstallボタン",
@@ -352,7 +352,7 @@
     },
     {
       "source": "<code>View → Command Palette…</code>（表示 → コマンド パレット…）を開き、<code>Flutter: Run Flutter Doctor</code> を実行します。<code>Output</code>（出力）に表示された結果で、Flutterが <code>3.47.5</code> になっていることを確かめます。",
-      "translation": "<code>View → Command Palette…</code>（表示 → コマンド パレット…）ကို ဖွင့်ပြီး <code>Flutter: Run Flutter Doctor</code> ကို run ပါ။ <code>Output</code>（出力）တွင် ပြထားသော ရလဒ်၌ Flutter ဗားရှင်းသည် <code>3.47.5</code> ဖြစ်ကြောင်း စစ်ဆေးပါ။"
+      "translation": "<code>View → Command Palette…</code> (表示 → コマンド パレット…) ကို ဖွင့်ပြီး <code>Flutter: Run Flutter Doctor</code> ကို run ပါ။ <code>Output</code> (出力) တွင် ပြထားသော ရလဒ်၌ Flutter ဗားရှင်းသည် <code>3.47.5</code> ဖြစ်ကြောင်း စစ်ဆေးပါ။"
     },
     {
       "source": "Android Studio・Xcodeとの比較",

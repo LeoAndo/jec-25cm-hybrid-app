@@ -876,7 +876,7 @@
     },
     {
       "source": "iPhoneでデバッグ実行中なら、ツールバーの四角 <code>Stop</code> で終了します。Visual Studio Code右下のデバイス表示をクリックし、用意したAndroidエミュレータの起動項目を一覧から選びます。すでに起動している場合は、そのAndroid端末名を選びます。",
-      "translation": "如果正在 iPhone 上调试，请点击工具栏中的方形按钮 <code>Stop</code> 结束运行。点击 Visual Studio Code 右下角的设备名称，在列表中选择已准备好的 Android 模拟器的启动选项。如果模拟器已经启动，请选择该 Android 设备的名称。"
+      "translation": "如果正在 iPhone 上调试，请点击工具栏中的方形按钮 <code>Stop</code> 结束运行。点击 Visual Studio Code 右下角显示设备的位置，在列表中选择已准备好的 Android 模拟器的启动选项。如果模拟器已经启动，请选择该 Android 设备的名称。"
     },
     {
       "source": "<code>android/gradle/wrapper/gradle-wrapper.properties</code>の<code>distributionUrl</code>を確認します。今回の空テンプレートはGradle 9.3.1です。<code>all.zip</code>の場合は、版を変えず<code>bin.zip</code>へそろえます。<code>distributionUrl</code>の1行だけを、緑の行に直します。",

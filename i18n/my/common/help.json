@@ -88,7 +88,7 @@
     },
     {
       "source": "実行中のエラーはエディタ下部の <code>Debug Console</code>（デバッグ コンソール）、コードの指摘は <code>Problems</code>（問題）で確認します。<code>flutter pub get</code> で止まったときは、そのコマンドを入力した <code>Terminal</code>（ターミナル）の最初のエラーを読みます。",
-      "translation": "App ကို run နေစဉ် ဖြစ်ပေါ်သော error များကို editor အောက်ဘက်ရှိ <code>Debug Console</code>（デバッグ コンソール）တွင် ကြည့်ပါ။ Code နှင့်ပတ်သက်သော ထောက်ပြချက်များကို <code>Problems</code>（問題）တွင် ကြည့်ပါ။ <code>flutter pub get</code> ကို run လုပ်ရင်း ရပ်သွားပါက ထို command ကို ရိုက်ထည့်ခဲ့သည့် <code>Terminal</code>（ターミナル）တွင် ပထမဆုံးပေါ်လာသော error ကို ဖတ်ပါ။"
+      "translation": "App ကို run နေစဉ် ဖြစ်ပေါ်သော error များကို editor အောက်ဘက်ရှိ <code>Debug Console</code> (デバッグ コンソール) တွင် ကြည့်ပါ။ Code နှင့်ပတ်သက်သော ထောက်ပြချက်များကို <code>Problems</code> (問題) တွင် ကြည့်ပါ။ <code>flutter pub get</code> ကို run လုပ်ရင်း ရပ်သွားပါက ထို command ကို ရိုက်ထည့်ခဲ့သည့် <code>Terminal</code> (ターミナル) တွင် ပထမဆုံးပေါ်လာသော error ကို ဖတ်ပါ။"
     },
     {
       "source": "共通：準備（Flutter）",

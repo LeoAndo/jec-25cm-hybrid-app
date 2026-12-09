@@ -164,7 +164,7 @@
     },
     {
       "source": "Visual Studio Codeで、自分のスタンプ帳のフォルダを開きます。既に<code>F01StampBoard</code>として作っている場合は名前を変えず、その1本を育てて構いません。まだ無い場合はTerminalで次を実行し、生成した<code>F02StampRelease</code>を<code>File &gt; Open Folder…</code>（ファイル → フォルダーを開く…）で開きます。同名フォルダへ上書きしません。",
-      "translation": "In Visual Studio Code, open your stamp book's folder. If you already created it as <code>F01StampBoard</code>, you can keep developing that project under the same name. If you do not have one yet, run the following command in Terminal, then open the generated <code>F02StampRelease</code> folder with <code>File &gt; Open Folder…</code> (ファイル → フォルダーを開く…). Do not overwrite an existing folder with the same name."
+      "translation": "In Visual Studio Code, open your stamp board's folder. If you already created it as <code>F01StampBoard</code>, you can keep developing that project under the same name. If you do not have one yet, run the following command in Terminal, then open the generated <code>F02StampRelease</code> folder with <code>File &gt; Open Folder…</code> (ファイル → フォルダーを開く…). Do not overwrite an existing folder with the same name."
     },
     {
       "source": "SDKはFlutter 3.47.5 / Dart 3.13.4です。不足分は<a1>共通の準備資料</a1>を授業中に確認します。既存のiOSランタイムを使い、<code>flutter upgrade</code>はしません。",
@@ -224,11 +224,11 @@
     },
     {
       "source": "iPhoneにスタンプ帳の一覧が出たら、どれか1件の「詳しく見る」を開き、一覧へ戻ります。",
-      "translation": "When the stamp book list appears on the iPhone, open 「詳しく見る」 (View details) for any item, then return to the list."
+      "translation": "When the stamp board list appears on the iPhone, open 「詳しく見る」 (View details) for any item, then return to the list."
     },
     {
       "source": "iPhoneにスタンプ帳の一覧が表示され、習慣のカードに「詳しく見る」がある",
-      "translation": "The stamp book list on the iPhone, with 「詳しく見る」 (View details) on a habit card"
+      "translation": "The stamp board list on the iPhone, with 「詳しく見る」 (View details) on a habit card"
     },
     {
       "source": "開始コードを実行した直後は「集めたスタンプ」が0個です。",
@@ -236,7 +236,7 @@
     },
     {
       "source": "実行中のスタンプ帳にコードの変更を反映するときは、Visual Studio Codeのデバッグツールバーを使います。",
-      "translation": "To apply code changes to the running stamp book app, use the Visual Studio Code debug toolbar."
+      "translation": "To apply code changes to the running stamp board app, use the Visual Studio Code debug toolbar."
     },
     {
       "source": "実行中のデバッグツールバー。左から①稲妻で更新、②円形の矢印で再起動、③四角で停止する",
@@ -536,7 +536,7 @@
     },
     {
       "source": "Visual Studio Codeで同じスタンプ帳を開き、<a1>STEP 00の写真</a1>と同じ手順でiPhoneに表示します。開始状態は「入力で追加できるが、再起動で消える」です。今日は記録を端末へ残します。",
-      "translation": "Open the same stamp book in Visual Studio Code and follow the <a1>screenshots in STEP 00</a1> to display it on the iPhone. At the start of this session, you can add items by typing, but they disappear when you restart. Today you will save the records on the device."
+      "translation": "Open the same stamp board in Visual Studio Code and follow the <a1>screenshots in STEP 00</a1> to display it on the iPhone. At the start of this session, you can add items by typing, but they disappear when you restart. Today you will save the records on the device."
     },
     {
       "source": "このSTEPでは、コードは変えません。保存の処理を書く前に、完了を待つ処理の流れを読みます。",
@@ -584,7 +584,7 @@
     },
     {
       "source": "ホットリロードとホットリスタートは、どちらもDartのコードを反映する操作です。プラグイン追加後にこの操作だけを行うと、スタンプを押したときに「保存できませんでした。」と表示されたり、赤い画面に<code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code>と出たりします。そのときは、上の手順でアプリを止めてビルドし直します。",
-      "translation": "Hot reload and hot restart both apply changes to Dart code. If you only use these after adding the plugin, tapping to add a stamp may show 「保存できませんでした。」 (Could not save.), or a red screen may show <code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code>. If this happens, follow the steps above to stop the app and rebuild it."
+      "translation": "Hot reload and hot restart both apply changes to Dart code. If you only use these after adding the plugin, tapping to add a stamp may show 「保存できませんでした。」 (Could not save.), or you may see <code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code> on a red screen. If this happens, follow the steps above to stop the app and rebuild it."
     },
     {
       "source": "<code>import</code>でパッケージを読み込み、<code>State</code>に<code>SharedPreferencesAsync</code>を1つ持ちます。保存キー<code>storageKey</code>も1か所です。このAPIだけを使い、旧APIやキャッシュ付きAPIを混ぜません。",
