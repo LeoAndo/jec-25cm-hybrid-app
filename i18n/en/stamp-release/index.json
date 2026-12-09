@@ -163,8 +163,8 @@
       "translation": "Resume from the list and detail screens"
     },
     {
-      "source": "Visual Studio Codeで、自分のスタンプ帳のフォルダを開きます。既に<code>F01StampBoard</code>として作っている場合は名前を変えず、その1本を育てて構いません。まだ無い場合はTerminalで次を実行し、生成した<code>F02StampRelease</code>を<code>File &gt; Open Folder…</code>で開きます。同名フォルダへ上書きしません。",
-      "translation": "In Visual Studio Code, open the folder of your own stamp board. If you already made it as <code>F01StampBoard</code>, keep the name and keep building that one project. If you do not have one yet, run the following in the Terminal and open the generated <code>F02StampRelease</code> with <code>File &gt; Open Folder…</code>. Do not overwrite an existing folder with the same name."
+      "source": "Visual Studio Codeで、自分のスタンプ帳のフォルダを開きます。既に<code>F01StampBoard</code>として作っている場合は名前を変えず、その1本を育てて構いません。まだ無い場合はTerminalで次を実行し、生成した<code>F02StampRelease</code>を<code>File &gt; Open Folder…</code>（ファイル → フォルダーを開く…）で開きます。同名フォルダへ上書きしません。",
+      "translation": "In Visual Studio Code, open your stamp board's folder. If you already created it as <code>F01StampBoard</code>, you can keep developing that project under the same name. If you do not have one yet, run the following command in Terminal, then open the generated <code>F02StampRelease</code> folder with <code>File &gt; Open Folder…</code> (ファイル → フォルダーを開く…). Do not overwrite an existing folder with the same name."
     },
     {
       "source": "SDKはFlutter 3.47.5 / Dart 3.13.4です。不足分は<a1>共通の準備資料</a1>を授業中に確認します。既存のiOSランタイムを使い、<code>flutter upgrade</code>はしません。",
@@ -183,12 +183,84 @@
       "translation": "lib/main.dart · replace entire file"
     },
     {
-      "source": "<code>Terminal &gt; New Terminal</code>で<code>flutter pub get</code>を実行し、<code>Flutter: Launch Emulator</code>で既存のiOSシミュレータを起動します。<code>flutter devices</code>でIDを読み、<code>flutter run -d 端末ID</code>で実行します。端末IDは表示された値へ置き換えます。",
-      "translation": "Run <code>flutter pub get</code> from <code>Terminal &gt; New Terminal</code>, and start your existing iOS simulator with <code>Flutter: Launch Emulator</code>. Read the ID with <code>flutter devices</code>, then run with <code>flutter run -d 端末ID</code> (端末ID = device ID). Replace 端末ID with the value shown."
+      "source": "<code>Terminal &gt; New Terminal</code>（ターミナル → 新しいターミナル）を開き、<code>flutter pub get</code>を実行します。",
+      "translation": "Open <code>Terminal &gt; New Terminal</code> (ターミナル → 新しいターミナル) and run <code>flutter pub get</code>."
     },
     {
-      "source": "コードを保存したら、<code>flutter run</code>が動いているターミナルで小文字の<code>r</code>を押すとホットリロードし、現在の<code>State</code>を保って画面を更新します。初期値や<code>initState</code>からやり直す場合は、大文字の<code>R</code>（<code>Shift + R</code>）でホットリスタートします。<code>q</code>は実行の終了です。以後、再起動による確認では<code>R</code>を使い、保存が未実装の段階では入力した習慣や回数が消えることも確かめます。",
-      "translation": "After you save the code, press lowercase <code>r</code> in the terminal where <code>flutter run</code> is running to hot reload: the screen updates while the current <code>State</code> is kept. To start again from the initial values and <code>initState</code>, hot restart with uppercase <code>R</code> (<code>Shift + R</code>). <code>q</code> quits the run. From here on, use <code>R</code> when you check by restarting, and also confirm that, while saving is not implemented yet, the habits and counts you entered disappear."
+      "source": "Visual Studio Code右下のデバイス表示をクリックします。",
+      "translation": "In the lower-right corner of Visual Studio Code, click the device indicator."
+    },
+    {
+      "source": "<code>Start iOS Simulator</code> を選びます。iPhoneがすでに起動しているときは、一覧にあるそのiPhone名を選びます。",
+      "translation": "Choose <code>Start iOS Simulator</code>. If the iPhone is already running, select its name from the list."
+    },
+    {
+      "source": "Visual Studio Codeの端末一覧でiOSシミュレータを起動する項目",
+      "translation": "The option to start the iOS simulator in the Visual Studio Code device list"
+    },
+    {
+      "source": "端末の一覧が別のウィンドウに開いたら、授業で使っているiPhoneを起動してVisual Studio Codeに戻ります。",
+      "translation": "If the device list opens in a separate window, start the iPhone you use in class and return to Visual Studio Code."
+    },
+    {
+      "source": "起動済みのiPhone 17の行にCurrent Deviceと表示されている",
+      "translation": "The running iPhone 17 is marked Current Device in the list"
+    },
+    {
+      "source": "すでに起動している場合は、一覧から手元のiPhone名を選びます。<code>Current Device</code>は現在の実行先です。",
+      "translation": "If the iPhone is already running, select its name from the list. <code>Current Device</code> marks the device currently selected to run the app."
+    },
+    {
+      "source": "右下の実行先がiPhone名になったら、<code>Run &gt; Start Debugging</code>（実行 → デバッグの開始）を選びます。",
+      "translation": "When the iPhone name appears in the lower-right corner, choose <code>Run &gt; Start Debugging</code> (実行 → デバッグの開始)."
+    },
+    {
+      "source": "英語のコマンドパレットでDebug: Start Debuggingが選ばれた状態",
+      "translation": "Debug: Start Debugging selected in the English Command Palette"
+    },
+    {
+      "source": "写真は同じ操作をコマンドパレット（<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>P</kbd>）から選ぶ場合です。<code>Debug: Start Debugging</code>を選ぶと、選んだiPhoneでアプリのビルドと起動が始まります。",
+      "translation": "The screenshot shows how to do the same thing from the Command Palette (<kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>). Select <code>Debug: Start Debugging</code> to start building and launching the app on the selected iPhone."
+    },
+    {
+      "source": "iPhoneにスタンプ帳の一覧が出たら、どれか1件の「詳しく見る」を開き、一覧へ戻ります。",
+      "translation": "When the stamp board list appears on the iPhone, open 「詳しく見る」 (View details) for any item, then return to the list."
+    },
+    {
+      "source": "iPhoneにスタンプ帳の一覧が表示され、習慣のカードに「詳しく見る」がある",
+      "translation": "The stamp board list on the iPhone, with 「詳しく見る」 (View details) on a habit card"
+    },
+    {
+      "source": "開始コードを実行した直後は「集めたスタンプ」が0個です。",
+      "translation": "When you first run the starter code, 「集めたスタンプ」 (Stamps collected) shows 0."
+    },
+    {
+      "source": "実行中のスタンプ帳にコードの変更を反映するときは、Visual Studio Codeのデバッグツールバーを使います。",
+      "translation": "To apply code changes to the running stamp board app, use the Visual Studio Code debug toolbar."
+    },
+    {
+      "source": "実行中のデバッグツールバー。左から①稲妻で更新、②円形の矢印で再起動、③四角で停止する",
+      "translation": "Debug toolbar while the app is running. From left to right, the ① lightning bolt applies changes, the ② circular arrow restarts the app, and the ③ square stops it"
+    },
+    {
+      "source": "実行中はVisual Studio Code上部にデバッグツールバーが表示されます。ボタンにポインターを合わせると、操作名を確認できます。",
+      "translation": "While the app is running, the debug toolbar appears at the top of Visual Studio Code. Hover over a button to see its name."
+    },
+    {
+      "source": "<strong>① 稲妻</strong> <code>Save and Hot Reload</code> で保存し、現在の<code>State</code>を保ったまま画面を更新します。",
+      "translation": "Click the <strong>① lightning bolt</strong> (<code>Save and Hot Reload</code>) to save and update the screen while keeping the current <code>State</code>."
+    },
+    {
+      "source": "<strong>② 円形の矢印</strong> <code>Restart</code> でDartの処理を最初から実行します。コードを保存してから押します。",
+      "translation": "Click the <strong>② circular arrow</strong> (<code>Restart</code>) to run the Dart code from the beginning. Save your code before clicking it."
+    },
+    {
+      "source": "<strong>③ 四角</strong> <code>Stop</code> でデバッグ実行を終了します。再び起動するときは <code>Run &gt; Start Debugging</code> を選びます。",
+      "translation": "Click the <strong>③ square</strong> (<code>Stop</code>) to end the debug session. To start again, choose <code>Run &gt; Start Debugging</code>."
+    },
+    {
+      "source": "ホットリロードでは押した回数が残ります。ホットリスタートすると、習慣と回数の保存を実装するまでは初期の3件・0回に戻ります。",
+      "translation": "Hot reload keeps the number of times you have tapped. Until you implement saving habits and counts, a hot restart returns you to the original three habits, each with a count of 0."
     },
     {
       "source": "開始コード",
@@ -463,8 +535,8 @@
       "translation": "Read code that waits for completion"
     },
     {
-      "source": "Visual Studio Codeで同じスタンプ帳を開きます。開始状態は「入力で追加できるが、再起動で消える」です。今日は記録を端末へ残します。",
-      "translation": "Open the same stamp board in Visual Studio Code. The starting state is \"you can add by input, but it disappears on restart\". Today, you will keep the records on the device."
+      "source": "Visual Studio Codeで同じスタンプ帳を開き、<a1>STEP 00の写真</a1>と同じ手順でiPhoneに表示します。開始状態は「入力で追加できるが、再起動で消える」です。今日は記録を端末へ残します。",
+      "translation": "Open the same stamp board in Visual Studio Code and follow the <a1>screenshots in STEP 00</a1> to display it on the iPhone. At the start of this session, you can add items by typing, but they disappear when you restart. Today you will save the records on the device."
     },
     {
       "source": "このSTEPでは、コードは変えません。保存の処理を書く前に、完了を待つ処理の流れを読みます。",
@@ -507,12 +579,12 @@
       "translation": "<code>shared_preferences</code> uses separate packages as its implementations: <code>shared_preferences_android</code> for Android and <code>shared_preferences_foundation</code> for iOS. The second and third lines fix the versions of these implementations to the versions checked for this class. If you omit them, the latest versions on the day you run <code>flutter pub get</code> will be installed, and they may differ from the versions checked for the class. This is the same idea as specifying library versions by number in Gradle for Android."
     },
     {
-      "source": "実行中のアプリを<code>q</code>で終了し、<code>flutter pub get</code>を実行します。新しいネイティブプラグインを加えたのでホットリロードだけで済ませず、下の<code>lib/main.dart</code>の書き換えを終えてから、<code>flutter run -d 端末ID</code>で起動し直します。",
-      "translation": "Quit the running app with <code>q</code> and run <code>flutter pub get</code>. Because you added a new native plugin, do not rely on hot reload alone: finish the changes to <code>lib/main.dart</code> below, then start again with <code>flutter run -d 端末ID</code> (端末ID = device ID)."
+      "source": "デバッグツールバーの四角 <code>Stop</code> で実行を終了し、ターミナルで<code>flutter pub get</code>を実行します。下の<code>lib/main.dart</code>を書き換えて保存したら、右下のiPhone名を確認し、<code>Run &gt; Start Debugging</code>でビルドし直します。これで新しいネイティブプラグインがアプリに組み込まれます。",
+      "translation": "Stop the app with the square <code>Stop</code> button in the debug toolbar and run <code>flutter pub get</code> in the terminal. Make the changes to <code>lib/main.dart</code> shown below and save. Check the iPhone name in the lower-right corner, then rebuild with <code>Run &gt; Start Debugging</code>. This includes the new native plugin in the app."
     },
     {
-      "source": "起動し直さずに<code>r</code>で反映すると、ターミナルにはエラーが出ませんが、スタンプを押しても習慣を追加しても「保存できませんでした。」で始まる文が出るだけで、保存できません。続けて<code>R</code>を押すと、画面全体が赤くなり<code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code>と出ます。<code>r</code>と<code>R</code>はDartのコードを入れ替えるだけで、アプリのビルドをやり直しません。新しいプラグインは、ビルドし直したアプリにだけ組み込まれます。そのときは<code>q</code>で終了し、<code>flutter run -d 端末ID</code>で起動し直します。",
-      "translation": "If you apply the change with <code>r</code> without restarting, the terminal shows no error, but adding a stamp or adding a habit only shows a message that starts with 「保存できませんでした。」 (Could not save.), and nothing is saved. If you then press <code>R</code>, the whole screen turns red and shows <code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code>. <code>r</code> and <code>R</code> only swap the Dart code; they do not rebuild the app. A new plugin is only included in a rebuilt app. In that case, quit with <code>q</code> and start again with <code>flutter run -d 端末ID</code> (端末ID = device ID)."
+      "source": "ホットリロードとホットリスタートは、どちらもDartのコードを反映する操作です。プラグイン追加後にこの操作だけを行うと、スタンプを押したときに「保存できませんでした。」と表示されたり、赤い画面に<code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code>と出たりします。そのときは、上の手順でアプリを止めてビルドし直します。",
+      "translation": "Hot reload and hot restart both apply changes to Dart code. If you only use these after adding the plugin, tapping to add a stamp may show 「保存できませんでした。」 (Could not save.), or you may see <code>Bad state: The SharedPreferencesAsyncPlatform instance must be set.</code> on a red screen. If this happens, follow the steps above to stop the app and rebuild it."
     },
     {
       "source": "<code>import</code>でパッケージを読み込み、<code>State</code>に<code>SharedPreferencesAsync</code>を1つ持ちます。保存キー<code>storageKey</code>も1か所です。このAPIだけを使い、旧APIやキャッシュ付きAPIを混ぜません。",
@@ -663,8 +735,8 @@
       "translation": "Add a new habit and add a stamp to it a few times."
     },
     {
-      "source": "アプリを終了して再起動するか、開発中はホットリスタートします。",
-      "translation": "Quit the app and start it again, or hot restart during development."
+      "source": "デバッグツールバーの円形の矢印 <code>Restart</code> でホットリスタートし、起動時の読み込みをもう一度実行します。アプリを終了してから試すときは、四角 <code>Stop</code> を押し、<code>Run &gt; Start Debugging</code> で再び起動します。",
+      "translation": "Click the circular arrow <code>Restart</code> in the debug toolbar for a hot restart. This runs the startup loading code again. To try launching the app after stopping it completely, click the square <code>Stop</code> button and choose <code>Run &gt; Start Debugging</code> to start again."
     },
     {
       "source": "「保存した記録を読み込みました。」、追加した習慣、回数、詳細の理由を確認します。",
@@ -803,8 +875,8 @@
       "translation": "If <code>Tools &gt; Device Manager</code> in Android Studio has an arm64 emulator you use in another course, use it. If not, choose a device and system image with your teacher and download it during class."
     },
     {
-      "source": "Visual Studio Codeでプロジェクトを開いた状態から<code>Flutter: Launch Emulator</code>でAndroid端末を起動し、<code>flutter devices</code>でIDを読みます。",
-      "translation": "With the project open in Visual Studio Code, start the Android device with <code>Flutter: Launch Emulator</code>, and read its ID with <code>flutter devices</code>."
+      "source": "iPhoneでデバッグ実行中なら、ツールバーの四角 <code>Stop</code> で終了します。Visual Studio Code右下のデバイス表示をクリックし、用意したAndroidエミュレータの起動項目を一覧から選びます。すでに起動している場合は、そのAndroid端末名を選びます。",
+      "translation": "If you are debugging on the iPhone, end the session with the square <code>Stop</code> button in the toolbar. Click the device indicator in the lower-right corner of Visual Studio Code and select the option to launch the Android emulator you prepared. If it is already running, select its Android device name."
     },
     {
       "source": "<code>android/gradle/wrapper/gradle-wrapper.properties</code>の<code>distributionUrl</code>を確認します。今回の空テンプレートはGradle 9.3.1です。<code>all.zip</code>の場合は、版を変えず<code>bin.zip</code>へそろえます。<code>distributionUrl</code>の1行だけを、緑の行に直します。",
@@ -815,16 +887,16 @@
       "translation": "If you receive a Gradle cache that the teacher downloaded from the same URL, place the distributed <code>gradle-9.3.1-bin</code> folder under <code>~/.gradle/wrapper/dists/</code>. Keep the hash-named directory level, the extracted directory, and <code>.zip.ok</code>, and do not overwrite an existing cache of another version. If the same folder already exists, check with your teacher. It cannot be shared with an <code>all.zip</code> cache."
     },
     {
-      "source": "キャッシュを受け取ってもAndroid SDK・NDK・AGP等の取得が残る場合があります。<code>flutter run -d Android端末ID</code>を実行し、ターミナルの取得状況を見ます。待機時間はコードと提出前チェックの確認に使い、途中で同じビルドを重ねて始めません。",
-      "translation": "Even after receiving the cache, downloads of the Android SDK, NDK, AGP, and so on may remain. Run <code>flutter run -d Android端末ID</code> (Android端末ID = Android device ID) and watch the download progress in the terminal. Use the waiting time to review the code and the pre-submission checks, and do not start the same build again in the middle."
+      "source": "キャッシュを受け取ってもAndroid SDK・NDK・AGP等の取得が残る場合があります。右下にAndroid端末名が表示されたら、<code>Run &gt; Start Debugging</code>を選び、<code>Debug Console</code>（デバッグ コンソール）でビルドの進み具合を見ます。待機時間はコードと提出前チェックの確認に使い、途中で同じビルドを重ねて始めません。",
+      "translation": "Even with the cache you received, Android SDK, NDK, or AGP components may still need to download. When the Android device name appears in the lower-right corner, choose <code>Run &gt; Start Debugging</code>. Watch the build in <code>Debug Console</code> (デバッグ コンソール). While you wait, review your code and the pre-submission checks. Let this build finish before starting another."
     },
     {
       "source": "同じDartソースからiOS用とAndroid用をビルドしますが、ネイティブ側の道具と依存関係は別です。既に知っているAndroid StudioのSDK・エミュレータを使い、Flutterがビルドと起動をつなぎます。",
       "translation": "The same Dart source is built for iOS and for Android, but the native tools and dependencies are separate. You use the Android Studio SDK and emulator you already know, and Flutter connects the build and the launch."
     },
     {
-      "source": "Androidの端末IDを確認し、初回実行の状況を先生へ伝えられる。",
-      "translation": "The Android device ID has been checked, and you can tell the teacher how the first run went."
+      "source": "右下にAndroid端末名が表示され、初回実行の状況を先生へ伝えられる。",
+      "translation": "The Android device name is displayed in the lower-right corner, and you can tell your instructor how the first run is going."
     },
     {
       "source": "STEP 11 · コマ14",
@@ -839,8 +911,8 @@
       "translation": "There are no code changes in this STEP. Build the APK to submit from the code up to STEP 09."
     },
     {
-      "source": "Androidで一覧・追加・保存・詳細を確認したら、通常の<code>release</code> APKを作ります。最初にソースを保存し、<code>flutter analyze</code>で指摘がないか確認します。",
-      "translation": "After checking the list, adding, saving, and the detail screen on Android, build the normal <code>release</code> APK. First save the source, and check that <code>flutter analyze</code> reports nothing."
+      "source": "Androidで一覧・追加・保存・詳細を確認したら、デバッグツールバーの四角 <code>Stop</code> で実行を終了します。提出用の<code>release</code> APKを作るため、ソースを保存し、<code>flutter analyze</code>で指摘がないか確認します。",
+      "translation": "After checking the list, adding an item, saving, and viewing details on Android, end the session with the square <code>Stop</code> button in the debug toolbar. To prepare the <code>release</code> APK for submission, save your source code and run <code>flutter analyze</code> to check for issues."
     },
     {
       "source": "<code>flutter build apk</code>は既定で<code>release</code>です。今回は<code>--debug</code>や<code>--split-per-abi</code>を付けません。端末用の通常APKを1ファイルで提出します。署名鍵の作成やストア公開は扱わず、空テンプレートの<code>debug</code>鍵による署名設定を使います。",
@@ -855,8 +927,8 @@
       "translation": "The measured size when created as described in this textbook in your teacher's environment was about 48.7MB. This value is the result in your teacher's environment; it does not guarantee the size after your own assets and changes. Just generating the APK does not complete the pre-submission check of its behavior."
     },
     {
-      "source": "DartソースとAPKは、Androidのソースとビルド成果物の関係と同じです。普段の<code>flutter run</code>は開発用の実行なので、提出する<code>release</code> APKそのものを次のSTEPで確認します。",
-      "translation": "The Dart source and the APK have the same relationship as Android source and its build output. The usual <code>flutter run</code> is a development run, so in the next STEP you check the <code>release</code> APK itself that you will submit."
+      "source": "DartソースとAPKは、Androidのソースとビルド成果物の関係と同じです。<code>Run &gt; Start Debugging</code>は開発用の実行なので、提出する<code>release</code> APKそのものを次のSTEPで確認します。",
+      "translation": "Dart source code and an APK have the same relationship as Android source code and its build output. <code>Run &gt; Start Debugging</code> runs a development build. In the next STEP, you will check the actual <code>release</code> APK you will submit."
     },
     {
       "source": "<code>app-release.apk</code>の生成場所・容量・更新日時を確認できた。",
@@ -875,8 +947,8 @@
       "translation": "There are no code changes in this STEP. Use the APK you built in STEP 11 as it is."
     },
     {
-      "source": "生成したAPKをそのままAndroidエミュレータへ入れます。先に実行中の<code>flutter run</code>を<code>q</code>で終了し、<code>flutter devices</code>でAndroidのIDを確認します。下のAndroid端末IDは実際のIDに置き換えます。",
-      "translation": "Install the generated APK, as it is, on the Android emulator. First quit the running <code>flutter run</code> with <code>q</code>, and check the Android ID with <code>flutter devices</code>. Replace Android端末ID (Android device ID) below with the actual ID."
+      "source": "生成したAPKをそのままAndroidエミュレータへ入れます。まだデバッグ実行中なら、ツールバーの四角 <code>Stop</code> で終了します。ターミナルで<code>flutter devices</code>を実行し、APKを入れるAndroidエミュレータのIDを確認します。下のAndroid端末IDは実際のIDに置き換えます。",
+      "translation": "Install the APK you generated on the Android emulator as it is. If you are still debugging, click the square <code>Stop</code> button in the toolbar to end the session. Run <code>flutter devices</code> in the terminal to find the ID of the Android emulator that will receive the APK. Replace the Android device ID below with the actual ID."
     },
     {
       "source": "<code>use-application-binary</code>で指定したファイルを使うため、ここで別のソースを再ビルドする操作ではありません。<code>no-resident</code>は起動後にコマンドを終了する指定で、アプリは端末で操作できます。",
@@ -1079,8 +1151,8 @@
       "translation": "After changing the look, also check with a long name and a reason that contains line breaks. If you make the goal count smaller, saved counts above the new limit will not pass the loading check. Either note down the records you need and reset in the old version, or choose the reset yourself on the changed screen."
     },
     {
-      "source": "読込の検査は起動時だけなので、<code>r</code>（ホットリロード）で反映したときは行われず、回数がそのまま残ります。3回のまま目標を2にすると「3 / 2 回 · あと-1回」と出て、スタンプを押すは無効になります。1つ戻すは押せる表示ですが、<code>changeStamp</code>は目標を超える次の回数を受け付けません。この例のように目標を1回だけ超えているときは、押すと目標の2回に戻ります。2回以上超えているときは、押しても変わりません。目標を超えた回数が残ったまま<code>R</code>を押すと読込の検査に通らないので、上のとおり、必要な記録を控えてから初期化を選びます。",
-      "translation": "The loading check runs only at startup, so it does not run when you apply changes with <code>r</code> (hot reload), and the counts stay as they are. If the count is 3 and you change the goal to 2, the app shows 「3 / 2 回 · あと-1回」 (3 / 2 times · -1 to go), and 「スタンプを押す」 (Add a stamp) is disabled. 「1つ戻す」 (Undo one) looks pressable, but <code>changeStamp</code> does not accept a next count above the goal. When the count is only 1 above the goal, as in this example, pressing it returns to the goal of 2. When it is 2 or more above the goal, pressing it changes nothing. If you press <code>R</code> while a count above the goal remains, the loading check fails, so, as described above, note down the records you need and then choose the reset."
+      "source": "読込の検査は起動時だけなので、開発中にホットリロードで反映したときは行われず、回数がそのまま残ります。3回のまま目標を2にすると「3 / 2 回 · あと-1回」と出て、スタンプを押すは無効になります。1つ戻すは押せる表示ですが、<code>changeStamp</code>は目標を超える次の回数を受け付けません。この例のように目標を1回だけ超えているときは、押すと目標の2回に戻ります。2回以上超えているときは、押しても変わりません。目標を超えた回数が残ったままホットリスタートすると読込の検査に通らないので、上のとおり、必要な記録を控えてから初期化を選びます。",
+      "translation": "The app checks the saved data only at startup. A hot reload during development skips this check and keeps the current count. If you leave the count at 3 and lower the goal to 2, the display reads 「3 / 2 回 · あと-1回」 (3 / 2 times · -1 remaining), and 「スタンプを押す」 (Add a stamp) is disabled. 「1つ戻す」 (Undo one) looks enabled, but <code>changeStamp</code> rejects a new count above the goal. In this example, you are just one over the goal, so tapping it takes you back to 2. If you are two or more over the goal, tapping it changes nothing. A hot restart with a count above the goal fails the startup check. As described above, note down the records you need and then choose the reset option."
     },
     {
       "source": "保存キー・3要素の並び・検証条件は、見た目のアレンジとは分けます。今回の提出前に新しい保存形式や機能を増やさず、学んだ範囲で仕上げます。",
@@ -1219,8 +1291,8 @@
       "translation": "The package is not found"
     },
     {
-      "source": "<code>pubspec.yaml</code>の<code>dependencies</code>へSTEP 06の3行を入れ、<code>flutter pub get</code>を実行。追加後はアプリを停止して再実行。",
-      "translation": "Add the three lines from STEP 06 to <code>dependencies</code> in <code>pubspec.yaml</code> and run <code>flutter pub get</code>. After adding them, stop the app and run it again."
+      "source": "<code>pubspec.yaml</code>の<code>dependencies</code>へSTEP 06の3行を入れ、<code>flutter pub get</code>を実行。追加後はツールバーの四角 <code>Stop</code> で実行を終了し、<code>Run &gt; Start Debugging</code> でビルドし直す。",
+      "translation": "Under <code>dependencies</code> in <code>pubspec.yaml</code>, add the three lines from STEP 06 and run <code>flutter pub get</code>. After adding the package, end the session with the square <code>Stop</code> button in the toolbar and rebuild with <code>Run &gt; Start Debugging</code>."
     },
     {
       "source": "<code>flutter pub get</code>がエラーで止まる",
@@ -1231,12 +1303,12 @@
       "translation": "Compare the package names, version numbers, and indentation of the three lines in <code>pubspec.yaml</code> with the code box in STEP 06. If the error message shows a line number, look at that line."
     },
     {
-      "source": "パッケージを加えた後、「保存できませんでした。」と出る。<code>R</code>で画面全体が赤くなる",
-      "translation": "After adding the package, 「保存できませんでした。」 (Could not save.) appears. The whole screen turns red with <code>R</code>"
+      "source": "パッケージを加えた後、「保存できませんでした。」と出る。ホットリスタートで画面全体が赤くなる",
+      "translation": "After you add the package, 「保存できませんでした。」 (Could not save.) appears. A hot restart turns the whole screen red"
     },
     {
-      "source": "起動し直さずに<code>r</code>・<code>R</code>で反映した。<code>q</code>で終了し、<code>flutter run -d 端末ID</code>で起動し直す。",
-      "translation": "You applied the change with <code>r</code> or <code>R</code> without restarting. Quit with <code>q</code> and start again with <code>flutter run -d 端末ID</code> (端末ID = device ID)."
+      "source": "プラグインを追加したら、ツールバーの四角 <code>Stop</code> で実行を終了し、<code>Run &gt; Start Debugging</code>でビルドし直す。",
+      "translation": "After adding a plugin, end the session with the square <code>Stop</code> button in the toolbar and rebuild with <code>Run &gt; Start Debugging</code>."
     },
     {
       "source": "保存しても起動後に消える",
@@ -1259,8 +1331,8 @@
       "translation": "The remaining count becomes negative (such as 「あと-1回」 (-1 to go))"
     },
     {
-      "source": "回数が目標を超えたまま<code>stampGoal</code>を減らし、<code>r</code>で反映した。1つ戻すが効くのは、目標を1回だけ超えているとき。<code>R</code>では読込エラーになるので、必要な記録を控えて初期化。",
-      "translation": "You reduced <code>stampGoal</code> while a count was above the goal, and applied it with <code>r</code>. 「1つ戻す」 (Undo one) only works when the count is 1 above the goal. <code>R</code> causes a loading error, so note down the records you need and reset."
+      "source": "回数が目標を超えたまま<code>stampGoal</code>を減らし、ホットリロードで反映した。1つ戻すが効くのは、目標を1回だけ超えているとき。ホットリスタートでは読込エラーになるので、必要な記録を控えて初期化。",
+      "translation": "You lowered <code>stampGoal</code> and applied the change with hot reload, leaving the count above the goal. 「1つ戻す」 (Undo one) works only if the count is exactly one over the goal. A hot restart will cause a loading error. Note down the records you need, then reset."
     },
     {
       "source": "初期値を変えても出ない",

@@ -195,28 +195,60 @@
       "translation": "Inicia la aplicación vacía"
     },
     {
-      "source": "Visual Studio Codeの<code>File &gt; Open Folder…</code>で<code>F01StampBoard</code>を選びます。<code>pubspec.yaml</code>が直接見えるフォルダです。",
-      "translation": "En Visual Studio Code, selecciona <code>F01StampBoard</code> mediante <code>File &gt; Open Folder…</code>. Es la carpeta donde se ve directamente <code>pubspec.yaml</code>."
+      "source": "Visual Studio Codeの<code>File &gt; Open Folder…</code>（ファイル → フォルダーを開く…）で、<code>書類 → HybridApp → F01StampBoard</code>を選びます。左側のファイル一覧に<code>pubspec.yaml</code>が見えたら、<code>Terminal &gt; New Terminal</code>（ターミナル → 新しいターミナル）で<code>flutter pub get</code>を実行します。",
+      "translation": "En Visual Studio Code, elige <code>File &gt; Open Folder…</code> (ファイル → フォルダーを開く…) y selecciona <code>書類 → HybridApp → F01StampBoard</code> (書類 es Documentos). Cuando veas <code>pubspec.yaml</code> en la lista de archivos de la izquierda, abre <code>Terminal &gt; New Terminal</code> (ターミナル → 新しいターミナル) y ejecuta <code>flutter pub get</code>."
     },
     {
-      "source": "<code>Terminal &gt; New Terminal</code>を開き、<code>flutter pub get</code>を実行します。",
-      "translation": "Abre <code>Terminal &gt; New Terminal</code> y ejecuta <code>flutter pub get</code>."
+      "source": "左側のファイル一覧で<code>lib</code>を開き、<code>main.dart</code>を選びます。Xcodeと同じように、実行先のiPhoneを選んでからアプリを実行します。",
+      "translation": "En la lista de archivos de la izquierda, abre <code>lib</code> y selecciona <code>main.dart</code>. Como en Xcode, primero elige el iPhone en el que vas a ejecutar la aplicación y luego ejecútala."
     },
     {
-      "source": "<code>Command Palette</code>を開き、<code>Flutter: Launch Emulator</code>から既存のiOSシミュレータを選びます。",
-      "translation": "Abre la <code>Command Palette</code> y selecciona un simulador de iOS existente desde <code>Flutter: Launch Emulator</code>."
+      "source": "Visual Studio Codeのウィンドウと、右下にある実行先の表示",
+      "translation": "Ventana de Visual Studio Code con el dispositivo de ejecución en la esquina inferior derecha"
     },
     {
-      "source": "<code>flutter devices</code>に表示されたiOS端末のIDを使って<code>flutter run -d 端末ID</code>を実行します。端末IDという文字のまま実行しません。",
-      "translation": "Usando el ID del dispositivo iOS mostrado en <code>flutter devices</code>, ejecuta <code>flutter run -d 端末ID</code> (端末ID = ID del dispositivo). No lo ejecutes con el texto literal 端末ID."
+      "source": "① <strong>実行先の一覧を開く。</strong> 右下に表示された端末名をクリックします。<code>No Device</code>と表示されている場合も、同じ場所をクリックします。",
+      "translation": "① <strong>Abre la lista de dispositivos de ejecución.</strong> Haz clic en el nombre del dispositivo que aparece en la esquina inferior derecha. Si aparece <code>No Device</code>, haz clic en el mismo lugar."
     },
     {
-      "source": "<code>flutter devices</code>は一覧表示で、端末を起動するコマンドではありません。実行が完了すると白い画面の中央にHello World!が出ます。ビルドの取得待ちは先生へ状況を伝え、同じコマンドを重ねて実行しません。",
-      "translation": "<code>flutter devices</code> muestra una lista; no es un comando para iniciar dispositivos. Al completarse la ejecución, aparece Hello World! en el centro de una pantalla blanca. Si la compilación está esperando descargas, avísale al docente sobre la situación y no ejecutes el mismo comando una y otra vez."
+      "source": "実行先の一覧にあるStart iOS Simulatorの項目",
+      "translation": "Opción Start iOS Simulator en la lista de dispositivos de ejecución"
     },
     {
-      "source": "<code>lib/main.dart</code>のコードは、このSTEPでは変えません。<code>flutter create</code>が作ったままのコードを読みます。",
-      "translation": "Este STEP no tiene cambios en el código de <code>lib/main.dart</code>. Lee el código tal como lo generó <code>flutter create</code>."
+      "source": "② <strong>iPhoneを起動する。</strong> 一覧から<code>Start iOS Simulator</code>を選びます。項目が多ければ上の入力欄で絞り込めます。端末の一覧が別のウィンドウに開いたら、授業で使っているiPhoneを起動してVisual Studio Codeに戻ります。",
+      "translation": "② <strong>Inicia el iPhone.</strong> Selecciona <code>Start iOS Simulator</code> en la lista. Si hay muchas opciones, usa el campo de búsqueda de arriba para filtrar la lista. Si la lista de dispositivos se abre en otra ventana, inicia el iPhone que usas en clase y vuelve a Visual Studio Code."
+    },
+    {
+      "source": "起動済みのiPhone 17の行にCurrent Deviceと表示されている",
+      "translation": "La fila del iPhone 17 que ya está en ejecución muestra Current Device"
+    },
+    {
+      "source": "すでに起動している場合は、一覧から手元のiPhone名を選びます。<code>Current Device</code>は現在の実行先です。",
+      "translation": "Si el iPhone ya está en ejecución, selecciona su nombre en la lista. <code>Current Device</code> indica el dispositivo de ejecución seleccionado."
+    },
+    {
+      "source": "英語のコマンドパレットでDebug: Start Debuggingが選ばれた状態",
+      "translation": "Paleta de comandos en inglés con la opción Debug: Start Debugging seleccionada"
+    },
+    {
+      "source": "③ <strong>アプリを実行する。</strong> 右下がiPhone名になったら、画面上部の<code>Run &gt; Start Debugging</code>（実行 → デバッグの開始）を選びます。写真のようにコマンドパレット（<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>P</kbd>）で<code>Debug: Start Debugging</code>を検索しても、同じ操作ができます。",
+      "translation": "③ <strong>Ejecuta la aplicación.</strong> Cuando aparezca el nombre del iPhone en la esquina inferior derecha, elige <code>Run &gt; Start Debugging</code> (実行 → デバッグの開始) en el menú superior. También puedes hacer lo mismo desde la paleta de comandos (<kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>): busca <code>Debug: Start Debugging</code>, como en la captura."
+    },
+    {
+      "source": "起動したiPhoneの画面中央にHello World!と表示されている",
+      "translation": "El iPhone muestra Hello World! en el centro de la pantalla"
+    },
+    {
+      "source": "④ <strong>起動を確かめる。</strong> iPhoneの画面中央に<code>Hello World!</code>が出たら成功です。",
+      "translation": "④ <strong>Comprueba que la aplicación se inició.</strong> Si aparece <code>Hello World!</code> en el centro de la pantalla del iPhone, la aplicación se inició correctamente."
+    },
+    {
+      "source": "初回はビルドに時間がかかります。待っても画面が変わらないときは、Visual Studio Codeの表示を先生に見せてください。",
+      "translation": "La primera compilación tarda un poco. Si después de esperar la pantalla sigue igual, muéstrale a tu docente lo que aparece en Visual Studio Code."
+    },
+    {
+      "source": "このSTEPでは、<code>flutter create</code>が作ったままの<code>lib/main.dart</code>を読みます。",
+      "translation": "En este STEP, lee <code>lib/main.dart</code> tal como lo generó <code>flutter create</code>."
     },
     {
       "source": "<code>lib/main.dart</code>が画面の入口です。<code>main</code>から<code>runApp</code>へ<code>MainApp</code>を渡し、<code>MainApp</code>の<code>build</code>が<code>MaterialApp</code>と<code>Scaffold</code>を返します。<code>android/</code>と<code>ios/</code>は起動の土台で、この単元では直接編集しません。",
@@ -295,20 +327,60 @@
       "translation": "Guarda y haz hot reload"
     },
     {
-      "source": "コードは変えません。STEP 02で書いたコードの文字と大きさを自分で変えて、ホットリロードを試します。",
-      "translation": "Este STEP no tiene cambios de código. Cambia por tu cuenta el texto y el tamaño en el código que escribiste en el STEP 02 y prueba el hot reload."
+      "source": "アプリを実行したまま、<code>lib/main.dart</code>の<code>Text</code>に書いた「今日の小さな一歩」を自分の一言に変えます。Visual Studio Code上部のデバッグツールバーで、写真の<strong>① 稲妻</strong>をクリックします。ファイルが保存され、iPhone中央の文字が変わります。保存時にすでに反映された場合は、そのまま次へ進みます。",
+      "translation": "Deja la aplicación en ejecución y reemplaza 「今日の小さな一歩」 (Un pequeño paso hoy) por una frase tuya en el <code>Text</code> de <code>lib/main.dart</code>. En la barra de herramientas de depuración, en la parte superior de Visual Studio Code, haz clic en el <strong>① rayo</strong> que ves en la captura. El archivo se guardará y cambiará el texto en el centro del iPhone. Si el cambio ya se aplicó al guardar, pasa al siguiente paso."
     },
     {
-      "source": "実行中のまま<code>Text</code>の文字を1か所変え、保存します。ターミナルから<code>flutter run</code>している場合は、その実行中のターミナルで<code>r</code>を押すとホットリロードします。Visual Studio Codeの実行機能を使っている場合は<code>Flutter: Hot Reload</code>を選べます。",
-      "translation": "Con la aplicación aún en ejecución, cambia el texto de <code>Text</code> en un lugar y guarda. Si iniciaste con <code>flutter run</code> desde la terminal, presiona <code>r</code> en esa terminal en ejecución para hacer hot reload. Si usas la función de ejecución de Visual Studio Code, puedes elegir <code>Flutter: Hot Reload</code>."
+      "source": "アプリ実行中のVisual Studio Codeのデバッグツールバーに並ぶ、稲妻、円形の矢印、四角のボタン",
+      "translation": "Botones con forma de rayo, flecha circular y cuadrado en la barra de herramientas de depuración de Visual Studio Code mientras se ejecuta la aplicación"
     },
     {
-      "source": "ホットリロードはコードの変更を反映し、現在の状態をできるだけ保ちます。<code>R</code>によるホットリスタートはDart側を起動し直します。いまは状態を持たない画面ですが、後の回数の操作で違いが見えます。<code>main</code>や状態の初期値を変えた場合にはホットリスタートを使います。",
-      "translation": "El hot reload aplica los cambios del código manteniendo el estado actual tanto como sea posible. El hot restart mediante <code>R</code> reinicia el lado de Dart. Por ahora es una pantalla sin estado, pero más adelante verás la diferencia al manipular el conteo. Usa hot restart cuando cambies <code>main</code> o el valor inicial del estado."
+      "source": "実行中のデバッグツールバーで使うボタンです。",
+      "translation": "Estos botones aparecen en la barra de herramientas de depuración mientras se ejecuta la aplicación."
     },
     {
-      "source": "<code>style</code>の<code>fontSize</code>を28から別の値へ変え、1回ごとの変化を確認します。エラーが出たらターミナルか<code>Problems</code>の最初のエラーを読み、閉じ括弧・カンマを確認します。実行を終了する場合は実行中のターミナルで<code>q</code>を押します。",
-      "translation": "Cambia <code>fontSize</code> en <code>style</code> de 28 a otro valor y verifica el cambio cada vez. Si aparece un error, lee el primer error en la terminal o en <code>Problems</code>, y revisa los paréntesis de cierre y las comas. Si deseas finalizar la ejecución, presiona <code>q</code> en la terminal en ejecución."
+      "source": "<strong>① 稲妻</strong>（<code>Save and Hot Reload</code>）でホットリロード。実行中の状態をできるだけ保って変更を反映します。",
+      "translation": "El <strong>① rayo</strong> (<code>Save and Hot Reload</code>) hace un hot reload: aplica los cambios y, en lo posible, conserva el estado actual de la aplicación."
+    },
+    {
+      "source": "<strong>② 円形の矢印</strong>（<code>Restart</code>）でホットリスタート。保存したコードを先頭から実行し、画面の状態を初期値に戻します。",
+      "translation": "La <strong>② flecha circular</strong> (<code>Restart</code>) hace un hot restart: vuelve a ejecutar el código guardado desde el principio y restablece el estado inicial de la pantalla."
+    },
+    {
+      "source": "<strong>③ 四角</strong>（<code>Stop</code>）でアプリの実行を終了します。",
+      "translation": "El <strong>③ cuadrado</strong> (<code>Stop</code>) detiene la ejecución de la aplicación."
+    },
+    {
+      "source": "iPhone中央の表示は「今日の小さな一歩」",
+      "translation": "En el centro del iPhone aparece 「今日の小さな一歩」 (Un pequeño paso hoy)"
+    },
+    {
+      "source": "変更前のiPhone画面の中央です。",
+      "translation": "Así se ve el centro de la pantalla del iPhone antes del cambio."
+    },
+    {
+      "source": "同じ場所に「自分の小さな一歩」と表示されている",
+      "translation": "En el mismo lugar aparece 「自分の小さな一歩」 (Mi pequeño paso)"
+    },
+    {
+      "source": "変更後の例です。手元に自分の一言が出たら、ホットリロードで反映できています。",
+      "translation": "Este es un ejemplo después del cambio. Si ves tu propia frase en el iPhone, el hot reload aplicó el cambio."
+    },
+    {
+      "source": "今度は<code>fontSize</code>を28から30に変え、もう一度①をクリックして文字が大きくなることを確かめます。",
+      "translation": "Ahora cambia <code>fontSize</code> de 28 a 30, vuelve a hacer clic en ① y comprueba que el texto se vea más grande."
+    },
+    {
+      "source": "後のSTEPで<code>main</code>や状態の初期値を変えたときは、保存してから円形の矢印をクリックします。",
+      "translation": "Si en un STEP posterior cambias <code>main</code> o el valor inicial del estado, guarda el archivo y luego haz clic en la flecha circular."
+    },
+    {
+      "source": "アプリの実行中にツールバーが見当たらないときは、<code>View &gt; Command Palette…</code>（表示 → コマンド パレット…）を開き、更新なら<code>Flutter: Hot Reload</code>、初期値に戻すなら<code>Flutter: Hot Restart</code>、終了なら<code>Debug: Stop</code>を選びます。",
+      "translation": "Si no encuentras la barra de herramientas mientras se ejecuta la aplicación, abre <code>View &gt; Command Palette…</code> (表示 → コマンド パレット…) y elige <code>Flutter: Hot Reload</code> para aplicar los cambios, <code>Flutter: Hot Restart</code> para volver al estado inicial o <code>Debug: Stop</code> para detener la ejecución."
+    },
+    {
+      "source": "エラーが出たら<code>View &gt; Problems</code>（表示 → 問題）で最初のエラーを開き、閉じ括弧とカンマを確かめます。STEP 04へ続くので、アプリは実行したままにします。",
+      "translation": "Si aparece un error, abre <code>View &gt; Problems</code> (表示 → 問題), selecciona el primer error y revisa los paréntesis de cierre y las comas. Deja la aplicación en ejecución para continuar con el STEP 04."
     },
     {
       "source": "変更する文字とサイズはSwiftのラベル設定と同じ目的です。FlutterではWidgetを記述し直して再表示します。ホットリロードは保存したコードを実行中のアプリへ反映する機能で、ソースを端末内へ永続保存する機能ではありません。",
@@ -379,8 +451,8 @@
       "translation": "Convierte un hábito en una tarjeta"
     },
     {
-      "source": "Visual Studio Codeで同じ<code>F01StampBoard</code>を開き、iOSで実行します。今日の開始状態は中央に1つの<code>Text</code>がある画面です。このSTEPでは<code>Center</code>の<code>child</code>を<code>Card</code>へ替え、習慣名・マーク・回数を1枚にまとめます。",
-      "translation": "Abre el mismo <code>F01StampBoard</code> en Visual Studio Code y ejecútalo en iOS. El estado inicial de hoy es una pantalla con un <code>Text</code> en el centro. En este STEP, reemplaza el <code>child</code> de <code>Center</code> por un <code>Card</code> y reúne el nombre del hábito, las marcas y el conteo en una sola tarjeta."
+      "source": "Visual Studio Codeで同じ<code>F01StampBoard</code>を開き、<a1>STEP 01の写真</a1>の順にiPhoneを選んで実行します。今日の開始状態は中央に1つの<code>Text</code>がある画面です。このSTEPでは<code>Center</code>の<code>child</code>を<code>Card</code>へ替え、習慣名・マーク・回数を1枚にまとめます。",
+      "translation": "Abre el mismo <code>F01StampBoard</code> en Visual Studio Code. Sigue las <a1>capturas del STEP 01</a1> para elegir el iPhone y ejecutar la aplicación. La pantalla inicial de hoy tiene un <code>Text</code> en el centro. En este STEP, reemplaza el <code>child</code> de <code>Center</code> por un <code>Card</code> y reúne el nombre del hábito, la marca y el conteo en una sola tarjeta."
     },
     {
       "source": "<code>lib/main.dart</code>で、<code>child: Center(</code>の下にある、<code>child: Text(</code>で始まる1行（赤い行）を消し、同じ場所に緑の行を足します。赤い行は、STEP 04で文字や大きさを変えた行です。枠の中の文字と違っていても、その1行を消します。",
@@ -455,8 +527,8 @@
       "translation": "lib/main.dart · reemplazar todo el archivo"
     },
     {
-      "source": "保存したら、ホットリロードではなくホットリスタートします。<code>main</code>の中で<code>runApp</code>に渡すクラスが変わったので、ホットリロードでは画面がSTEP 06のカードのまま変わりません。",
-      "translation": "Después de guardar, haz hot restart en lugar de hot reload. Como cambió la clase que se pasa a <code>runApp</code> dentro de <code>main</code>, con hot reload la pantalla se queda con la tarjeta del STEP 06 y no cambia."
+      "source": "保存したら、デバッグツールバーの円形の矢印（<code>Restart</code>）をクリックしてホットリスタートします。<code>main</code>の中で<code>runApp</code>に渡すクラスが変わったので、ホットリロードでは画面がSTEP 06のカードのまま変わりません。",
+      "translation": "Después de guardar, haz clic en la flecha circular (<code>Restart</code>) de la barra de herramientas de depuración para hacer un hot restart. Como cambió la clase que se pasa a <code>runApp</code> dentro de <code>main</code>, con el hot reload seguirías viendo la tarjeta del STEP 06."
     },
     {
       "source": "<code>Habit({required this.name, required this.reason, this.count = 0})</code>は名前付き引数を持つコンストラクタです。<code>required</code>は必須、<code>this.name</code>は受け取った値を同名フィールドへ代入する省略形、<code>count = 0</code>は省略時の初期値です。<code>name</code>・<code>reason</code>は<code>final</code>で一度代入した参照を再代入せず、回数<code>count</code>は<code>int</code>として後で変更します。",
@@ -571,8 +643,8 @@
       "translation": "Lee la relación entre el conteo y la pantalla"
     },
     {
-      "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、3件の静的な一覧から再開します。今日は「現在の回数から表示する」という宣言的UIの使い方を操作で確かめます。",
-      "translation": "Abre <code>F01StampBoard</code> en Visual Studio Code y retoma desde la lista estática de 3 elementos. Hoy verificarás mediante la interacción cómo se utiliza la UI declarativa: “la visualización se genera a partir del conteo actual”."
+      "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、<a1>STEP 01の写真</a1>と同じ手順で実行します。今日の開始画面は3件の静的な一覧です。今日は「現在の回数から表示する」という宣言的UIの使い方を操作で確かめます。",
+      "translation": "Abre <code>F01StampBoard</code> en Visual Studio Code y ejecuta la aplicación siguiendo las <a1>capturas del STEP 01</a1>. La pantalla inicial de hoy es una lista estática de tres elementos. Hoy vas a interactuar con la aplicación para comprobar cómo la UI declarativa determina qué mostrar a partir del conteo actual."
     },
     {
       "source": "このSTEPでは、コードは変えません。STEP 09までのコードで、回数がどの表示につながっているかを読みます。",
@@ -767,8 +839,8 @@
       "translation": "Define los valores que se pasarán a los detalles"
     },
     {
-      "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、スタンプを増減できる一覧から再開します。今日は「続けたい理由」を別の画面で読めるようにします。",
-      "translation": "Abre <code>F01StampBoard</code> en Visual Studio Code y retoma desde la lista donde se pueden aumentar y disminuir los sellos. Hoy haremos que se pueda leer la 「続けたい理由」 (Razón para continuar) en una pantalla diferente."
+      "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、<a1>STEP 01の写真</a1>と同じ手順で実行します。今日の開始画面はスタンプを増減できる一覧です。今日は「続けたい理由」を別の画面で読めるようにします。",
+      "translation": "Abre <code>F01StampBoard</code> en Visual Studio Code y ejecuta la aplicación siguiendo las <a1>capturas del STEP 01</a1>. En la lista inicial de hoy ya puedes aumentar y disminuir el conteo de sellos. Hoy haremos que se pueda leer 「続けたい理由」 (Razón para continuar) en otra pantalla."
     },
     {
       "source": "このSTEPでは、コードは変えません。詳細へ渡す<code>Habit</code>の項目を、STEP 14までのコードで確かめます。",
@@ -915,8 +987,8 @@
       "translation": "Confirma que con hot restart vuelve al estado inicial."
     },
     {
-      "source": "<code>flutter analyze</code>をプロジェクトのターミナルで実行し、指摘があれば最初の行から直します。実行中の<code>flutter run</code>とは別のターミナルを開いて構いません。解析は画面操作の確認を代わりに行うものではありません。",
-      "translation": "Ejecuta <code>flutter analyze</code> en la terminal del proyecto y, si hay advertencias, corrígelas comenzando desde la primera línea. Puedes abrir una terminal distinta a la que ejecuta <code>flutter run</code>. El análisis estático no reemplaza la verificación manipulando la pantalla."
+      "source": "Visual Studio Codeの<code>Terminal &gt; New Terminal</code>を開き、アプリを実行したまま<code>flutter analyze</code>を実行します。指摘があれば最初の行から直します。解析は画面操作の確認を代わりに行うものではありません。",
+      "translation": "Abre <code>Terminal &gt; New Terminal</code> en Visual Studio Code y ejecuta <code>flutter analyze</code> sin detener la aplicación. Si hay problemas, corrígelos empezando por la primera línea. Comprueba también en la pantalla que los controles funcionen."
     },
     {
       "source": "範囲を守る条件はJavaと同じです。Flutterの画面が正しく見えていても、データ・上限・遷移が合うかは操作して確かめます。構文や型の静的解析と、画面の確認を分けます。",
@@ -999,24 +1071,24 @@
       "translation": "No se encuentra <code>pubspec.yaml</code>"
     },
     {
-      "source": "<code>File &gt; Open Folder…</code>で<code>F01StampBoard</code>そのものを開く。親の<code>HybridApp</code>ではない。",
-      "translation": "Abre el propio <code>F01StampBoard</code> con <code>File &gt; Open Folder…</code>, no la carpeta superior <code>HybridApp</code>."
+      "source": "<code>File &gt; Open Folder…</code>で、<code>書類 → HybridApp</code>の中の<code>F01StampBoard</code>を開く。",
+      "translation": "Con <code>File &gt; Open Folder…</code>, abre la carpeta <code>F01StampBoard</code> que se encuentra dentro de <code>書類 → HybridApp</code> (書類 es Documentos)."
     },
     {
       "source": "端末が表示されない",
       "translation": "No se muestra el dispositivo"
     },
     {
-      "source": "<code>Flutter: Launch Emulator</code>で既存のiOS端末を起動し、<code>flutter devices</code>でIDを確認。",
-      "translation": "Inicia un dispositivo iOS existente con <code>Flutter: Launch Emulator</code> y verifica el ID con <code>flutter devices</code>."
+      "source": "<a1>STEP 01の写真</a1>で右下の実行先を確かめ、<code>Start iOS Simulator</code>か起動中のiPhone名を選ぶ。一覧にどちらもないときは、一覧を開いたまま先生に見せる。",
+      "translation": "Sigue las <a1>capturas del STEP 01</a1> para localizar el dispositivo de ejecución en la esquina inferior derecha y selecciona <code>Start iOS Simulator</code> o el nombre del iPhone que ya está en ejecución. Si no aparece ninguna de las dos opciones, deja la lista abierta y muéstrasela a tu docente."
     },
     {
       "source": "画面が変わらない",
       "translation": "La pantalla no cambia"
     },
     {
-      "source": "保存、実行中のプロジェクト、ホットリロードの結果を確認。初期値の変更はホットリスタート。",
-      "translation": "Verifica el guardado, el proyecto en ejecución y el resultado de hot reload. Si cambiaste valores iniciales, haz hot restart."
+      "source": "実行中のプロジェクトと保存した文字を確かめ、<a1>STEP 03の写真</a1>の稲妻でホットリロードする。初期値を変えたときは円形の矢印でホットリスタートする。",
+      "translation": "Comprueba qué proyecto se está ejecutando y qué texto guardaste. Haz un hot reload con el rayo de la <a1>captura del STEP 03</a1>. Si cambiaste el valor inicial, haz un hot restart con la flecha circular."
     },
     {
       "source": "括弧のエラーが出た",

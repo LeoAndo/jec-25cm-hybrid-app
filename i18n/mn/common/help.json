@@ -87,8 +87,8 @@
       "translation": "Нийтлэг: Бэлтгэл (Monaca)"
     },
     {
-      "source": "ターミナル（Terminal）のエラー出力や、エディタ下部の「PROBLEMS（問題）」タブを確認します。<code>flutter pub get</code> の実行漏れやパッケージの指定誤りを確認します。",
-      "translation": "Терминал (Terminal)-ын алдааны гаралт эсвэл редакторын доод хэсэгт байрлах «PROBLEMS (Асуудал)» таб-ыг шалгана. <code>flutter pub get</code> хийхээ мартсан эсэх болон багцын тодорхойлолт буруу эсэхийг шалгана."
+      "source": "実行中のエラーはエディタ下部の <code>Debug Console</code>（デバッグ コンソール）、コードの指摘は <code>Problems</code>（問題）で確認します。<code>flutter pub get</code> で止まったときは、そのコマンドを入力した <code>Terminal</code>（ターミナル）の最初のエラーを読みます。",
+      "translation": "Апп ажиллаж байх үед гарсан алдааг засварлагчийн доод хэсэгт буй <code>Debug Console</code> (デバッグ コンソール), кодын оношилгооны мэдэгдлүүдийг <code>Problems</code> (問題) хэсгээс харна уу. <code>flutter pub get</code> тушаал дээр гацсан бол уг тушаалыг оруулсан <code>Terminal</code> (ターミナル) хэсэгт гарсан эхний алдааг уншина уу."
     },
     {
       "source": "共通：準備（Flutter）",

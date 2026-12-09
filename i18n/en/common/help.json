@@ -87,8 +87,8 @@
       "translation": "Shared: Preparation (Monaca)"
     },
     {
-      "source": "ターミナル（Terminal）のエラー出力や、エディタ下部の「PROBLEMS（問題）」タブを確認します。<code>flutter pub get</code> の実行漏れやパッケージの指定誤りを確認します。",
-      "translation": "Check the terminal error output or the \"PROBLEMS\" tab at the bottom of the editor. Check for omitted execution of <code>flutter pub get</code> or incorrectly specified packages."
+      "source": "実行中のエラーはエディタ下部の <code>Debug Console</code>（デバッグ コンソール）、コードの指摘は <code>Problems</code>（問題）で確認します。<code>flutter pub get</code> で止まったときは、そのコマンドを入力した <code>Terminal</code>（ターミナル）の最初のエラーを読みます。",
+      "translation": "Check <code>Debug Console</code> (デバッグ コンソール) at the bottom of the editor for runtime errors and <code>Problems</code> (問題) for issues in your code. If <code>flutter pub get</code> stops with an error, read the first error in the <code>Terminal</code> (ターミナル) where you ran it."
     },
     {
       "source": "共通：準備（Flutter）",

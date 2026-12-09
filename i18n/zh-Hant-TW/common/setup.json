@@ -319,20 +319,20 @@
       "translation": "在新的 Terminal 中，已確認顯示 Flutter 3.47.5 與 Dart 3.13.4。"
     },
     {
-      "source": "Visual Studio Codeは<strong>英語UI</strong>で使います。英語表示でなければ、<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>P</kbd> でコマンドの一覧を開き、<code>Configure Display Language</code> を探します。<code>English</code> を選び、案内に従って再起動します。詳しくは <a1>公式の表示言語の変更手順</a1>で確認できます。",
-      "translation": "Visual Studio Code 請使用<strong>英文介面</strong>。如果不是以英文顯示，請按 <kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>P</kbd> 開啟指令清單，尋找 <code>Configure Display Language</code>。請選擇 <code>English</code>，並依照提示重新啟動。詳情可參閱 <a1>官方更改顯示語言步驟</a1>。"
+      "source": "Visual Studio Codeは、今使っている表示言語のまま進めます。教科書の写真とメニュー名は英語でそろえ、初めて使うメニューには日本語名も添えます。",
+      "translation": "繼續使用 Visual Studio Code 目前的顯示語言。教科書的螢幕截圖和選單名稱統一使用英文，首次使用的選單也會標出日文名稱。"
     },
     {
-      "source": "Visual Studio Codeの左側にある、四角が並んだ <code>Extensions</code> のアイコンを選びます。<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>X</kbd> でも開けます。",
-      "translation": "請選取 Visual Studio Code 左側由數個方塊組成的 <code>Extensions</code> 圖示。也可以按 <kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>X</kbd> 開啟。"
+      "source": "Visual Studio Codeの左側にある、四角が並んだ <code>Extensions</code>（拡張機能）のアイコンを選びます。<kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>X</kbd> でも開けます。",
+      "translation": "請選取 Visual Studio Code 左側由數個方塊組成的 <code>Extensions</code>（拡張機能）圖示。也可以按 <kbd>⌘</kbd>＋<kbd>Shift</kbd>＋<kbd>X</kbd> 開啟。"
     },
     {
       "source": "検索欄に <code>Flutter</code> と入力し、名前が <code>Flutter</code>、発行元が <code>Dart Code</code> の拡張機能を探します。",
       "translation": "請在搜尋欄輸入 <code>Flutter</code>，找到名稱為 <code>Flutter</code>、發行者為 <code>Dart Code</code> 的擴充功能。"
     },
     {
-      "source": "その拡張機能の <code>Install</code> を押し、インストールが終わるまで待ちます。Flutter拡張を入れると、Dart拡張も入ります。既に入っている場合は、次の確認へ進みます。",
-      "translation": "請按一下該擴充功能的 <code>Install</code>，等待安裝完成。安裝 Flutter 擴充功能時，也會安裝 Dart 擴充功能。如果已經安裝，請繼續進行下一項檢查。"
+      "source": "その拡張機能の <code>Install</code>（インストール）を押し、インストールが終わるまで待ちます。Flutter拡張を入れると、Dart拡張も入ります。既に入っている場合は、次の確認へ進みます。",
+      "translation": "請按一下該擴充功能的 <code>Install</code>（インストール），等待安裝完成。安裝 Flutter 擴充功能時，也會安裝 Dart 擴充功能。如果已經安裝，請繼續進行下一項檢查。"
     },
     {
       "source": "Visual Studio CodeのExtensionsアイコン、Flutterを入力した検索欄、発行元Dart CodeのFlutter拡張のInstallボタン",
@@ -351,8 +351,8 @@
       "translation": "請在 Visual Studio Code 的 <code>Extensions</code> 中，確認已安裝 <code>Flutter</code> 與 <code>Dart</code>。"
     },
     {
-      "source": "<code>View → Command Palette…</code> を開き、<code>Flutter: Run Flutter Doctor</code> を実行します。<code>Output</code> に表示された結果で、Flutterが <code>3.47.5</code> になっていることを確かめます。",
-      "translation": "請開啟 <code>View → Command Palette…</code>，執行 <code>Flutter: Run Flutter Doctor</code>。在 <code>Output</code> 中顯示的結果裡面，確認 Flutter 為 <code>3.47.5</code>。"
+      "source": "<code>View → Command Palette…</code>（表示 → コマンド パレット…）を開き、<code>Flutter: Run Flutter Doctor</code> を実行します。<code>Output</code>（出力）に表示された結果で、Flutterが <code>3.47.5</code> になっていることを確かめます。",
+      "translation": "請開啟 <code>View → Command Palette…</code>（表示 → コマンド パレット…），執行 <code>Flutter: Run Flutter Doctor</code>。在 <code>Output</code>（出力）中顯示的結果裡面，確認 Flutter 為 <code>3.47.5</code>。"
     },
     {
       "source": "Android Studio・Xcodeとの比較",
@@ -371,8 +371,8 @@
       "translation": "裝置選擇會在開啟 Flutter 專案後顯示。這裡尚未建立新專案，也不需要尋找裝置選擇的項目。實際的選擇與啟動，會在當天教科書中開啟專案後進行。"
     },
     {
-      "source": "英語UIでFlutter・Dart拡張を使え、Visual Studio Code側もFlutter 3.47.5になった。",
-      "translation": "能在英文介面下使用 Flutter、Dart 擴充功能，Visual Studio Code 方面也已採用 Flutter 3.47.5。"
+      "source": "Flutter・Dart拡張を使え、Visual Studio Code側もFlutter 3.47.5になった。",
+      "translation": "可以使用 Flutter 和 Dart 擴充功能，Visual Studio Code 使用的 Flutter 版本也是 3.47.5。"
     },
     {
       "source": "Flutterの初回実行には、iOSの授業で使っているiPhoneシミュレータを使います。ここでは、Flutter側の準備と環境の診断を行います。第7コマで終わらなかった場合は、第8コマの授業内でも確認を続けます。",
