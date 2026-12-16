@@ -52,7 +52,7 @@
 <p class="lede">日常の中で見つけた好きなものをカードに並べ、好きな理由を開いて読めるアプリを作ります。静的なカードから始め、Onsen UIの一覧、配列、詳細画面へ進みます。</p>
 <div class="tags"><span>Monaca クラウド IDE / Google Chrome</span><span>Onsen UI 2.12.9</span><span>HTML / CSS / JavaScript</span></div>
 <div class="goal"><p class="box-title">この単元で分かること</p><p>新しい考え方は <strong>auto-styling</strong> です。1つのHTMLから、OSに合った部品の見た目が選ばれる仕組みを確かめます。配列・イベント・画面の切り替えは、Web基礎・Android・iOSと比べて書き方を読みます。</p></div>
-<p>使うプロジェクトは <code>M01OshiList</code> です。各STEPのコードは、前のSTEPのコードから変える箇所だけを載せています。前から順に、本文が示す場所を書き換えて進みます。授業を休んだなどで途中から合流するときは、先生に伝えて、前のSTEPまでのコードを受け取ってから進みます。</p>
+<p>使うプロジェクトは <code>M01OshiList</code> です。各STEPのコードは、前のSTEPのコードから変える箇所だけを載せています。本文の順に作業し、各STEPの確認欄で結果を確かめます。授業を休んだなどで途中から合流するときは、先生に伝えて、前のSTEPまでのコードを受け取ってから進みます。</p>
 <table><thead><tr><th>コマ</th><th>この回の到達点</th></tr></thead><tbody><tr><td>1</td><td>通常版Monacaで静的なカードを表示する。</td></tr><tr><td>2</td><td>Onsen UIの一覧とauto-stylingを確認する。</td></tr><tr><td>3</td><td>配列から一覧を作り、押した名前を表示する。</td></tr><tr><td>4</td><td>詳細へ値を渡して完成させ、公開URLで提出する。</td></tr></tbody></table>
 </div>
 <section id="step-0">
@@ -120,7 +120,7 @@
 </section>
 <section id="step-2">
 <p class="step-meta">STEP 02 · コマ1</p><h2>CSSでカードの余白と色を整える</h2>
-<p><code>www/css/style.css</code> には、STEP 00で書いたコメントの1行だけがあります。この中身を、次のコードですべて置き換えます。HTMLは変えません。</p>
+<p><code>www/css/style.css</code> には、STEP 00で書いたコメントの1行だけがあります。この中身を、次のコードですべて置き換えます。</p>
 <div class="code-head">www/css/style.css · 全体を置き換える</div>
 <pre id="code-02-style-css" tabindex="0"><code>body {
   margin: 0;
@@ -167,7 +167,7 @@
 </section>
 <section id="step-3">
 <p class="step-meta">STEP 03 · コマ1</p><h2>同じ構造のカードを3枚にする</h2>
-<p><code>www/index.html</code> で、1枚目のカードを閉じる <code>&lt;/article&gt;</code> の下、<code>&lt;/main&gt;</code> の上に、次のコードを追加します。1つ目と同じ形の <code>article</code> を2つ増やし、名前と種類を変えています。CSSは変えません。CSSは共通なので、3枚とも同じ形になります。</p>
+<p><code>www/index.html</code> で、1枚目のカードを閉じる <code>&lt;/article&gt;</code> の下、<code>&lt;/main&gt;</code> の上に、次のコードを追加します。1つ目と同じ形の <code>article</code> を2つ増やし、名前と種類を変えています。CSSは共通なので、3枚とも同じ形になります。</p>
 <div class="code-head">www/index.html · 追加 · 1枚目の &lt;/article&gt; の下</div>
 <pre id="code-03-index-html" tabindex="0"><code>    &lt;article class=&quot;oshi-card&quot;&gt;
       &lt;p class=&quot;app-caption&quot;&gt;食べ物&lt;/p&gt;
@@ -187,7 +187,7 @@
 </section>
 <section id="step-4">
 <p class="step-meta">STEP 04 · コマ1</p><h2>第1コマの確認とアレンジ</h2>
-<p>コードは変えません。STEP 03まで書いたコードが、第1コマ終了時の基準です。自分の内容に変える前に、3枚が表示されることを確かめます。カードはまだ押しても何も起きません。</p>
+<p>Monacaのプレビューで、3枚のカードにそれぞれ名前・種類・好きな理由が表示されることを確かめます。いまのカードは表示用です。</p>
 <ol><li>自分の好きなものを1つ選び、1枚目の名前・種類・好きな理由を自分の言葉へ変えます。</li><li><code>.app-caption</code> の <code>color</code> を変え、種類の文字だけが変化することを確かめます。</li><li>画面を再読み込みし、書いたHTMLの内容が残っていることを確かめます。次回も同じプロジェクトを開きます。</li></ol>
 <div class="note"><p class="box-title">既知の技術と比べる</p><p>Web基礎と同じく、画面に表示する文章はHTML、色はCSSで変えます。同じクラスの色を1か所直すと、3枚全部の種類へ反映されます。複数の画面部品へ同じ見た目の設定を適用する考え方はAndroid・iOSでも共通です。</p></div>
 <div class="check"><label><input type="checkbox" data-check="oshi-list-04"><span>自分の題材と色を試し、同じプロジェクトで次回へ進める。</span></label></div>
@@ -205,7 +205,7 @@
 <div class="code-head">www/index.html · 追加 · components/loader.css の link の下</div>
 <pre id="code-05-index-html-css" tabindex="0"><code>  &lt;link rel=&quot;stylesheet&quot; href=&quot;https://unpkg.com/onsenui@2.12.9/css/onsenui.css&quot;&gt;
   &lt;link rel=&quot;stylesheet&quot; href=&quot;https://unpkg.com/onsenui@2.12.9/css/onsen-css-components.min.css&quot;&gt;</code></pre>
-</li><li>続けて、<code>css/style.css</code> を読み込む <code>link</code> の下、<code>&lt;/head&gt;</code> の上に、Onsen UIのJavaScript1本と自分の <code>js/app.js</code> を読み込む <code>script</code> を追加します。CSSのファイルは変えません。
+</li><li>続けて、<code>css/style.css</code> を読み込む <code>link</code> の下、<code>&lt;/head&gt;</code> の上に、Onsen UIのJavaScript1本と自分の <code>js/app.js</code> を読み込む <code>script</code> を追加します。
 <div class="code-head">www/index.html · 追加 · css/style.css の link の下</div>
 <pre id="code-05-index-html-js" tabindex="0"><code>  &lt;script src=&quot;https://unpkg.com/onsenui@2.12.9/js/onsenui.min.js&quot;&gt;&lt;/script&gt;
   &lt;script src=&quot;js/app.js&quot;&gt;&lt;/script&gt;</code></pre>
@@ -217,7 +217,7 @@
 </section>
 <section id="step-6">
 <p class="step-meta">STEP 06 · コマ2</p><h2>ページとツールバーをOnsen UIへ置き換える</h2>
-<p><code>www/index.html</code> の <code>body</code> の中を <code>ons-page</code> で囲み、その先頭に <code>ons-toolbar</code> を置きます。カードはまだ前のコマのHTMLです。CSSと <code>app.js</code> は変えません。</p>
+<p><code>www/index.html</code> の <code>body</code> の中を <code>ons-page</code> で囲み、その先頭に <code>ons-toolbar</code> を置きます。カードはまだ前のコマのHTMLです。</p>
 <p>まず、<code>&lt;body&gt;</code> の下、<code>&lt;main class="app-section"&gt;</code> の上に追加します。</p>
 <div class="code-head">www/index.html · 追加 · &lt;body&gt; の下</div>
 <pre id="code-06-index-html-open" tabindex="0"><code>  &lt;ons-page id=&quot;page_list&quot;&gt;
@@ -340,7 +340,7 @@
 <section id="step-8">
 <p class="step-meta">STEP 08 · コマ2</p><h2>同じHTMLでiOSとAndroidの見た目を比べる</h2>
 <p>この単元の新概念は <strong>auto-styling</strong> です。Onsen UIは実行環境に応じ、同じ <code>ons-toolbar</code> や <code>ons-list-item</code> をiOS向け・Android向けの見た目へ切り替えます。自分でOSごとに2組の画面を作る必要はありません。</p>
-<ol><li><code>www/js/app.js</code> の3行目、<code>// ons.platform.select("android");</code> の1行を、次のように置き換えます。先頭の <code>//</code> を消し、この行を有効にします。上の2行のコメントは残します。HTMLとCSSは変えません。保存して<strong>プレビュー全体を再読み込み</strong>します。
+<ol><li><code>www/js/app.js</code> の3行目、<code>// ons.platform.select("android");</code> の1行を、次のように置き換えます。先頭の <code>//</code> を消し、この行を有効にします。上の2行のコメントは残します。保存して<strong>プレビュー全体を再読み込み</strong>します。
 <div class="code-head">www/js/app.js · 置き換え · // ons.platform.select("android"); の1行</div>
 <pre id="code-08-app-js" tabindex="0"><code>ons.platform.select(&quot;android&quot;);</code></pre>
 </li><li>ツールバーの高さ・題名の位置、行を押した反応、右端の目印を見ます。右端の目印「＞」は、iOS向けとAndroid向けのどちらにも出ます。</li><li><code>"android"</code> を <code>"ios"</code> へ書き換え、保存してプレビュー全体を再読み込みします。HTMLと自分のCSSは変更せず、同じ箇所を比べます。</li><li>違いを1つ、共通する内容を1つ、見つけます。</li></ol>
@@ -364,7 +364,7 @@
 </section>
 <section id="step-10">
 <p class="step-meta">STEP 10 · コマ3</p><h2>ページができた時点で処理する</h2>
-<p>第3コマでは、配列に書いたデータから一覧を作り、押した名前を表示します。第2コマの終わりのコードから始めます。まず、<code>www/js/app.js</code> の3行目、<code>// ons.platform.select("android");</code> の下に、1行空けて次のコードを追加します。ファイルの末尾になります。HTMLとCSSは変えません。</p>
+<p>第3コマでは、配列に書いたデータから一覧を作り、押した名前を表示します。第2コマの終わりのコードから始めます。まず、<code>www/js/app.js</code> の3行目、<code>// ons.platform.select("android");</code> の下に、1行空けて次のコードを追加します。ファイルの末尾になります。</p>
 <div class="code-head">www/js/app.js · 追加 · // ons.platform.select("android"); の下</div>
 <pre id="code-10-app-js" tabindex="0"><code>// ページの要素が使えるようになってから処理する。
 document.addEventListener(&quot;init&quot;, function(event) {
@@ -382,7 +382,7 @@ document.addEventListener(&quot;init&quot;, function(event) {
 </section>
 <section id="step-11">
 <p class="step-meta">STEP 11 · コマ3</p><h2>3件のデータを配列へまとめる</h2>
-<p><code>www/js/app.js</code> を2か所変えます。HTMLとCSSは変えません。まず、3行目の <code>// ons.platform.select("android");</code> と、STEP 10で追加した <code>// ページの要素が使えるようになってから処理する。</code> の間に、次のコードを追加します。前後は1行ずつ空けます。</p>
+<p><code>www/js/app.js</code> を2か所変えます。まず、3行目の <code>// ons.platform.select("android");</code> と、STEP 10で追加した <code>// ページの要素が使えるようになってから処理する。</code> の間に、次のコードを追加します。前後は1行ずつ空けます。</p>
 <div class="code-head">www/js/app.js · 追加 · // ons.platform.select("android"); の下</div>
 <pre id="code-11-app-js-items" tabindex="0"><code>let oshiItems = [
   {
@@ -413,7 +413,7 @@ document.addEventListener(&quot;init&quot;, function(event) {
 </section>
 <section id="step-12">
 <p class="step-meta">STEP 12 · コマ3</p><h2>配列から行を作り、文字を入れる</h2>
-<p>このSTEPでは、HTMLとJavaScriptを書き換えます。CSSは変えません。HTMLの <code>ons-list</code> は空になり、JavaScriptの <code>renderOshiList</code> が一覧を組み立てます。</p>
+<p>このSTEPでは、HTMLとJavaScriptを書き換えます。HTMLの <code>ons-list</code> は空になり、JavaScriptの <code>renderOshiList</code> が一覧を組み立てます。</p>
 <p><code>www/index.html</code> では、<code>&lt;ons-list id="list_oshi"&gt;</code> の行から <code>&lt;/ons-list&gt;</code> の行までを、次の1行に置き換えます。中の3個の <code>ons-list-item</code> は残しません。STEP 09で名前や種類をアレンジした人は、その文字を控えておき、STEP 14で配列に書きます。</p>
 <div class="code-head">www/index.html · 置き換え · &lt;ons-list id="list_oshi"&gt; から &lt;/ons-list&gt; まで</div>
 <pre id="code-12-index-html" tabindex="0"><code>      &lt;ons-list id=&quot;list_oshi&quot;&gt;&lt;/ons-list&gt;</code></pre>
@@ -460,7 +460,7 @@ function renderOshiList() {
 </section>
 <section id="step-13">
 <p class="step-meta">STEP 13 · コマ3</p><h2>押した行の名前を表示する</h2>
-<p><code>www/js/app.js</code> を2か所変えます。HTMLとCSSは変えません。<code>renderOshiList</code> の2回目の <code>for</code> の中では、<code>txt_genre_</code> の行の下が空行になっています。その空行の下、<code>for</code> を閉じる <code>}</code> の上に、各行の <code>click</code> イベントを追加します。押された行に対応する <code>oshiItems[i]</code> を、<code>selectOshi</code> へ渡します。</p>
+<p><code>www/js/app.js</code> を2か所変えます。<code>renderOshiList</code> の2回目の <code>for</code> の中では、<code>txt_genre_</code> の行の下が空行になっています。その空行の下、<code>for</code> を閉じる <code>}</code> の上に、各行の <code>click</code> イベントを追加します。押された行に対応する <code>oshiItems[i]</code> を、<code>selectOshi</code> へ渡します。</p>
 <div class="code-head">www/js/app.js · 追加 · 2回目の for の中、空行の下</div>
 <pre id="code-13-app-js-click" tabindex="0"><code>    const itemOshi = document.getElementById(&quot;item_oshi_&quot; + i);
     itemOshi.addEventListener(&quot;click&quot;, function() {
@@ -480,8 +480,8 @@ function renderOshiList() {
 </section>
 <section id="step-14">
 <p class="step-meta">STEP 14 · コマ3</p><h2>データと表示の役割を確かめる</h2>
-<p>コードは変えません。STEP 13まで書いたコードが、第3コマの基準です。HTMLは一覧を置く場所、CSSは見た目、JavaScriptの配列は内容、関数は行の作成と選択を担当しています。</p>
-<ol><li>配列の2件目の名前と種類を書き換え、再読み込みします。一覧と選択中の両方へ同じ変更が出ることを確認します。</li><li>1件を複製して末尾へ加え、件数が4件になることを試します。オブジェクトの間のカンマに注意します。確認後は3件へ戻しても、自分の内容を残しても構いません。</li><li>行を押した後でプレビューを再読み込みします。「まだ選択していません」へ戻ることを確認します。</li></ol>
+<p><code>www/js/app.js</code> の配列 <code>oshiItems</code> を開きます。この配列の値を、行を作る関数と選んだ名前を表示する関数がそれぞれどこに使うか、プレビューで確かめます。</p>
+<ol><li>2件目の名前と種類を書き換えて保存し、プレビューを再読み込みします。2行目に新しい名前と種類が表示されたら、その行を押し、一覧の下の「選択中」にも同じ名前が出ることを確かめます。</li><li>1件を複製して末尾へ加え、件数が4件になることを試します。オブジェクトの間のカンマに注意します。確認後は3件へ戻しても、自分の内容を残しても構いません。</li><li>行を押した後でプレビューを再読み込みします。「まだ選択していません」へ戻ることを確認します。</li></ol>
 <p>ソースに書いた配列は残りますが、今選んでいる項目は再読み込みでリセットされます。この単元には選択結果や入力内容の保存機能はありません。</p>
 <div class="note"><p class="box-title">既知の技術と比べる</p><p>Java・Swiftの配列と同じく、件数はデータの数で決まります。HTMLを4行へ手作業で増やさず、<code>oshiItems.length</code> の回数だけ作るため、配列の変更が一覧へ反映されます。実行中の変数と保存済みのソースが別である点も、これまで作ったアプリと同じです。</p></div>
 <div class="check"><label><input type="checkbox" data-check="oshi-list-14"><span>配列の変更が一覧と選択に反映され、再読み込みで選択が戻ることを確認した。</span></label></div>
@@ -489,7 +489,7 @@ function renderOshiList() {
 </section>
 <section id="step-15">
 <p class="step-meta">STEP 15 · コマ4</p><h2>一覧をnavigatorが管理するページにする</h2>
-<p>第4コマでは一覧から詳細を開き、戻れるようにします。第3コマの終わりのコードから始めます。このSTEPでは <code>www/index.html</code> だけを変えます。CSSとJavaScriptは変えません。</p>
+<p>第4コマでは一覧から詳細を開き、戻れるようにします。第3コマの終わりのコードから始めます。このSTEPでは <code>www/index.html</code> だけを変えます。</p>
 <p>まず、<code>&lt;body&gt;</code> の下、<code>&lt;ons-page id="page_list"&gt;</code> の上に追加します。</p>
 <div class="code-head">www/index.html · 追加 · &lt;body&gt; の下</div>
 <pre id="code-15-index-html-open" tabindex="0"><code>  &lt;ons-navigator id=&quot;nav_app&quot; page=&quot;list.html&quot;&gt;&lt;/ons-navigator&gt;
@@ -607,8 +607,8 @@ document.addEventListener(&quot;init&quot;, function(event) {
 </section>
 <section id="step-18">
 <p class="step-meta">STEP 18 · コマ4</p><h2>完成版を確認し、自分の好きなものノートにする</h2>
-<p>コードは変えません。STEP 17まで書いたコードが、<code>M01OshiList</code> の完成版です。順番に確認します。自分のアレンジを残す場合は、データや色の違いと、処理の違いを分けて見比べます。</p>
-<ol><li>再読み込み直後は、見出しと3件の一覧が見えます。</li><li>3件を順に開き、それぞれの名前・種類・理由が正しいことを確かめます。詳細の左上の戻るボタンを1回押すと、一覧へ戻ります。</li><li>先頭のOS強制指定がコメントになっていることを確認します。STEP 09と同じく、Monacaの端末選択で <code>iPhone 15</code>、<code>Pixel 8</code> を選び、それぞれ <code>Reload</code> を押して一覧・詳細・戻るを比べます。</li><li>長い名前と改行のある理由を試し、狭い幅でも読めることを確かめます。</li></ol>
+<p>自分の好きなものノートをプレビューで開き、一覧からどの行を押しても、その項目の詳細が開くことを確かめます。</p>
+<ol><li>再読み込みして、見出しと、<code>oshiItems</code> に入れた件数の行が見えることを確かめます。</li><li>一覧の行を順に開き、それぞれの名前・種類・理由が自分の書いた内容と合うことを確かめます。詳細の左上の戻るボタンを1回押すと、一覧へ戻ります。</li><li>先頭のOS強制指定がコメントになっていることを確認します。STEP 09と同じく、Monacaの端末選択で <code>iPhone 15</code>、<code>Pixel 8</code> を選び、それぞれ <code>Reload</code> を押して一覧・詳細・戻るを比べます。</li><li>長い名前と改行のある理由を試し、狭い幅でも読めることを確かめます。</li></ol>
 <h3>アレンジ箇所を記録する</h3><p>変更したファイル・箇所と、画面での変化を記録します。記録したら、次のSTEPで自分のプロジェクトを公開し、提出します。</p>
 <div class="note"><p class="box-title">既知の技術と比べる</p><p>Web基礎で作ったHTML・CSS・JavaScriptの役割分担は、完成版でも同じです。画面間の移動と値の受け渡しはAndroid・iOSの経験と対応します。今回の新しい考え方は、OS別の見た目を共通のHTMLへ適用するauto-stylingです。自分で変えた内容と、OSによる違いを分けて確かめましょう。</p></div>
 <div class="check"><label><input type="checkbox" data-check="oshi-list-18"><span>一覧・詳細・戻る・OSによる差を確認し、自分の変更箇所を記録した。</span></label></div>
@@ -616,7 +616,7 @@ document.addEventListener(&quot;init&quot;, function(event) {
 </section>
 <section id="step-19">
 <p class="step-meta">STEP 19 · コマ4</p><h2>公開URLを発行して提出する</h2>
-<p>コードは変えません。STEP 18で確かめた自分の好きなものノートを、公開URLで提出します。Monaca系の課題は、自分のプロジェクトを公開し、発行されたURLを先生に渡して提出します。通常版MonacaのFreeプランでは、プロジェクトをZIPなどのファイルに書き出せないので、ファイルではなくURLで渡します。</p>
+<p>Monaca クラウド IDEで自分の好きなものノートを公開し、発行されたURLを先生が案内する提出先へ貼り付けます。通常版MonacaのFreeプランではプロジェクトをZIPに書き出せないため、先生はこのURLから作品を取り込みます。</p>
 <ol><li>編集したファイルを、すべて保存します。保存していない変更は、相手へ渡りません。</li><li>クラウド IDEの左上に、自分のプロジェクトの名前 <code>M01OshiList</code> が出ていることを確かめます。</li><li>上部メニューの <code>プロジェクト</code> を開き、<code>公開…</code> を選びます。
 <figure><img src="images/monaca-project-publish-menu.png" width="601" height="477" alt="クラウドIDEの上部メニューのプロジェクトを開いた画面。いちばん下の公開…が選ばれていて、左上にはプロジェクト名M01OshiListが出ている"><figcaption>上部メニューの <code>プロジェクト</code> を開き、いちばん下の <code>公開…</code> を選びます。</figcaption></figure>
 </li><li><code>プロジェクトの公開</code> の画面が開きます。まだ公開していないときは、<code>公開</code> ボタンを押します。公開すると <code>このプロジェクトは公開されています。</code> と出て、<code>プロジェクトのURL：</code> の欄にURLが表示されます。

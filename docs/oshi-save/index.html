@@ -486,14 +486,14 @@ document.addEventListener(&quot;init&quot;, function(event) {
 <div class="note"><p class="box-title">既知の技術と比べる</p><p><code>push</code>はJavaの<code>ArrayList.add</code>やSwiftの<code>Array.append</code>と同じ追加です。<code>popPage</code>はiOSで前の画面へ戻す操作に対応します。ここで変えたのは実行中の配列だけなので、ファイルに文字を保存したときや<code>SharedPreferences</code>／<code>UserDefaults</code>へ書いたときとは残り方が異なります。</p></div>
 <div class="check"><label><input type="checkbox" data-check="oshi-save-03"><span>追加した行の詳細が入力と一致し、再読み込みでは初期データへ戻ることを確認できた。</span></label></div></section>
 <section id="step-4"><p class="step-meta">STEP 04 · コマ5</p><h2>確認とアレンジ</h2>
-<p>コードは変えません。STEP 03まで書いたコードが、第5コマ終了時の基準です。今日の終わりは、作った範囲を使って自分の表現に変えます。</p>
+<p>次の表から1か所選び、自分の好きなものに合わせて入力例や見た目、最初に表示する内容を変えます。</p>
 <table><thead><tr><th>変える場所</th><th>変わること</th></tr></thead><tbody><tr><td>HTMLの<code>placeholder</code></td><td>入力前に見える記入例。</td></tr><tr><td>CSSの<code>app-input</code>の枠色・<code>padding</code></td><td>入力欄の見た目と内側の余白。</td></tr><tr><td>JSの<code>createInitialItems</code></td><td>再読み込み時に表示される自分の好きなものと理由。</td></tr></tbody></table>
 <p>入力例には、好きな音楽や食べ物、場所を使えます。ほかの人の個人情報や、共有したくない内容は例に入れません。名前だけでなく、なぜ好きなのかを自分の言葉にしましょう。</p>
 <p>1か所変えたら保存・再読み込みし、入力・追加・詳細・戻るをもう一度試します。変えたファイル名と、画面のどこが変わったかを控えます。</p>
 <div class="note"><p class="box-title">既知の技術と比べる</p><p>HTMLは構造と記入例、CSSは装飾、JavaScriptはデータと動きというWeb基礎の役割分担を使います。画面に入力した値と、ソースの初期データの違いを、再読み込み後の結果で見分けます。</p></div>
 <div class="check"><label><input type="checkbox" data-check="oshi-save-04"><span>アレンジした場所が画面に現れ、追加・詳細・戻るが引き続き動いた。</span></label></div></section>
 <section id="step-5"><p class="step-meta">STEP 05 · コマ6</p><h2>配列とJSONの違いを読む</h2>
-<p>Monaca クラウド IDEで同じ好きなものノートを開きます。開始状態は「入力して追加できるが、再読み込みすると初期データに戻る」です。このSTEPでは、コードは変えません。保存する前に、画面で使う配列と、保存へ渡す文字列を区別します。</p>
+<p>Monaca クラウド IDEで同じ好きなものノートを開きます。プレビューで1件追加して再読み込みし、一覧が初期データに戻ることを確かめます。次の表で、一覧に使う値をどんな文字列に変換すれば保存できるかを見てみましょう。</p>
 <p><strong>JSONは、値を文字で表すための決まった形式</strong>です。JavaScriptの配列やオブジェクトそのものではありません。<code>JSON.stringify</code> は値をJSONの文字列にし、<code>JSON.parse</code> はJSONの文字列から値を復元します。今回の保存対象は文字列の3項目を持つオブジェクトの配列です。</p>
 <table><thead><tr><th>場面</th><th>値</th><th>型</th></tr></thead><tbody><tr><td>画面で使う1件の例</td><td><code>{ name: "好きな音楽" }</code></td><td>オブジェクト</td></tr><tr><td>JSONで表した内容</td><td><code>{"name":"好きな音楽"}</code></td><td>この文字の並びを持つ文字列</td></tr><tr><td><code>parse</code>した後</td><td><code>item.name</code> を読める値</td><td>再びオブジェクト</td></tr></tbody></table>
 <p>JSONではキーもダブルクォートで囲みます。コメントや末尾の余分なカンマは使えません。ただし、今回の保存文字列は手で組み立てず、<code>stringify</code>に作らせます。名前に引用符や改行があっても、必要な表現への変換を任せられます。</p>
@@ -692,28 +692,28 @@ function isValidItems(items) {
 <div class="note"><p class="box-title">既知の技術と比べる</p><p>Web基礎の<code>classList.add</code> / <code>remove</code>で表示クラスを切り替えます。キー1つの削除は、Androidの<code>SharedPreferences.Editor.remove</code>やSwiftの<code>UserDefaults.removeObject</code>に対応します。データを消す前に選び直せる画面を用意する点は、ネイティブアプリの確認操作と同じです。</p></div>
 <div class="check"><label><input type="checkbox" data-check="oshi-save-08"><span>初期化を中止したときは内容が残り、確定したときだけ初期の内容へ戻った。</span></label></div></section>
 <section id="step-9"><p class="step-meta">STEP 09 · コマ6</p><h2>保存を確かめてアレンジする</h2>
-<p>コードは変えません。STEP 08まで書いたコードが、第6コマ終了時の基準です。入力→追加→詳細→戻る→再読み込みの順で動かし、保存した内容が復元されることを確認します。次に、ソースの初期データを自分の言葉へ変えます。</p>
+<p>プレビューで1件追加し、詳細を開いて入力した内容を確かめます。一覧に戻って再読み込みし、追加した項目が残っていることを確認します。次に、ソースの初期データを自分の言葉へ変えます。</p>
 <p><strong>保存データがあると、ソースの初期データより優先して表示されます。</strong> <code>createInitialItems</code>を書き換えても画面が変わらない場合は、変更したコードのミスとは限りません。必要な入力を控えたうえで、アプリ内の初期化を使ってソースの内容を確認します。</p>
 <table><thead><tr><th>アレンジする場所</th><th>確かめること</th></tr></thead><tbody><tr><td><code>createInitialItems</code>の<code>name</code>・<code>genre</code>・<code>comment</code></td><td>初期化後の一覧と詳細が自分の好きなものになる。</td></tr><tr><td>HTMLの案内文・<code>placeholder</code></td><td>何を入力するアプリか伝わる。</td></tr><tr><td>CSSの色・枠・余白</td><td>長い日本語や改行も読める。</td></tr></tbody></table>
 <p>保存キーは変えず、まず文字や色を変えましょう。保存して再読み込みし、どの変更がソースに残り、どの内容がブラウザだけに残るかを確かめます。</p>
 <div class="note"><p class="box-title">既知の技術と比べる</p><p>ネイティブアプリでも、コードに書いた既定値より保存済みの設定を優先することがあります。同じ区別を、<code>createInitialItems</code>と<code>getItem</code>のどちらが最終的な<code>oshiItems</code>になるかで追います。アレンジは既習のデータと装飾の変更だけで行います。</p></div>
 <div class="check"><label><input type="checkbox" data-check="oshi-save-09"><span>保存・復元の一連の操作ができ、ソースのアレンジと入力データの保存先を確かめた。</span></label></div></section>
 <section id="step-10"><p class="step-meta">STEP 10 · コマ7</p><h2>授業内でFlutterの準備を始める</h2>
-<p>今日は好きなものノートを仕上げて提出します。このコマでは、教科書のコードは変えません。STEP 08まで書いたコードに、自分のアレンジを加えて仕上げます。最初の10分で、後半に使うFlutter SDKのダウンロードを始めます。授業前に取得しておく必要はありません。</p>
+<p>授業の最初の10分で、後半に使うFlutter SDKのダウンロードを始めます。取得を待つ間に、自分の好きなものノートを仕上げて提出します。</p>
 <ol><li><a href="../common/setup.html?from=oshi-save#step-4">共通資料のSTEP 4〜7</a>を別のタブで開きます。</li><li>Apple Silicon用のFlutter 3.47.5 / Dart 3.13.4を取得します。既にその版を用意できている場合は、版を確認して重複取得を避けます。</li><li>別科目で使っているXcodeとiPhoneシミュレータを利用します。Flutterから利用できるかは、SDKの準備後に環境を診断し、最初のアプリ実行時に確認します。</li><li>SDKの取得を始めたら、この教科書へ戻ります。SDKの準備後に、共通資料の <code>flutter precache --ios</code> でFlutter専用のiOS資材を用意します。</li></ol>
 <p>取得待ちは好きなものノートのアレンジに使います。コマ8の冒頭にも準備確認の時間があります。家庭での作業が済んでいることを前提にはしません。</p>
 <div class="note"><p class="box-title">既知の技術と比べる</p><p>Android StudioやXcodeでも、開発用SDKとアプリのソースは別です。今回はFlutter SDKと既存のiOS環境を組み合わせます。MonacaのソースをFlutterへ変換する操作ではなく、後半に使う道具の準備です。</p></div>
 
 <div class="check"><label><input type="checkbox" data-check="oshi-save-10"><span>指定SDKの取得を開始または版を確認し、準備の進み具合を先生へ伝えられる。</span></label></div></section>
 <section id="step-11"><p class="step-meta">STEP 11 · コマ7</p><h2>提出に残るアレンジを作る</h2>
-<p>コードは変えません。Monaca クラウド IDEへ戻り、自分の好きなものノートを仕上げます。既に扱った文字・色・初期データから変更箇所を選び、どんなものが好きで、なぜ好きなのかが伝わる内容にします。</p>
+<p>Monaca クラウド IDEへ戻り、次の表から自分の作品で変える場所を選びます。先生が初めて開いたときに、どんなものが好きで、なぜ好きなのかが伝わる内容にします。</p>
 <table><thead><tr><th>場所</th><th>変わること</th><th>確認方法</th></tr></thead><tbody><tr><td><code>createInitialItems</code>の配列</td><td>最初に読める好きなものとその理由。</td><td>必要な保存内容を控えて初期化し、全件の詳細を開く。</td></tr><tr><td>HTMLの見出し・案内文・入力例</td><td>自分の題材が画面から伝わる。</td><td>入力画面を開き、迷わず入力できるか読む。</td></tr><tr><td>CSSの文字色・枠色・余白</td><td>カードと入力欄の印象。</td><td>長い日本語を入れて、文字が切れないか見る。</td></tr></tbody></table>
 <p><strong>画面から追加して保存したデータは、公開URLへ含まれません。</strong> 先生が新しく取り込んだときに見えるアレンジは、ソースへ書きます。入力例として見せたい好きなものも、<code>createInitialItems</code>に書いて保存します。</p>
 <p>ソースを変えても以前の保存内容が表示される場合はSTEP 09を確認します。保存キーを変えて見えなくする方法で済ませず、残す内容を控えてからアプリ内の初期化を使います。</p>
 <div class="note"><p class="box-title">既知の技術と比べる</p><p>JavaやSwiftでコードの初期値を変えることと、実行中に端末へ保存した内容を変えることは別です。公開URLで渡すのはソースなので、ブラウザの入力内容だけを変えても相手の初期画面には反映されません。</p></div>
 <div class="check"><label><input type="checkbox" data-check="oshi-save-11"><span>自分の題材に合わせた変更をソースへ保存し、初期状態から確認できた。</span></label></div></section>
 <section id="step-12"><p class="step-meta">STEP 12 · コマ7</p><h2>操作と公開URLを確認する</h2>
-<p>コードは変えません。ソースの初期の内容が表示された状態から完成確認を始めます。必要な入力は内容を控えて、先生と確認してから初期化します。</p>
+<p>プレビューで、ソースに書いた初期データから一覧・詳細・追加の順に確かめます。以前の入力が残っている場合は、必要な内容を控え、先生と確認してからアプリ内で初期化します。</p>
 <ol><li>一覧の各行から詳細へ進み、名前・種類・理由が一致することを確認します。</li><li>追加画面で空欄を試し、同じ画面に案内が出ることを確認します。</li><li>確認用の1件を追加し、成功の文・件数・詳細・再読み込み後の復元を確認します。</li><li>初期化で <code>やめる</code> を選び、データが残ることを確かめます。必要な内容を控えた後に初期化し、ソースのデータへ戻します。</li><li>iPhone系・Android系のプレビューで入力・戻る・ボタンの見た目を比べます。比較用の <code>ons.platform.select("android")</code> を有効にした場合は、最後にコメントへ戻します。</li><li>開いているプロジェクトが自分の <code>M02OshiSave</code> であることを確かめ、クラウド IDEの <code>プロジェクト → 公開…</code> から公開URLを発行します。</li></ol>
 <p>提出するのは <code>https://monaca.mobi/ja/directimport?pid=…</code> という形の、実際に発行されたURLです。クラウド IDEやプレビューのアドレスを代わりに貼りません。相手のMonacaへソースを取り込むためのURLです。</p>
 <p>発行したURLを開き、対象のプロジェクトを確かめます。取り込みを確定するとコピーが増えるため、繰り返して枠を埋めないようにします。教員側で新しく取り込んだ状態の動作も確認します。</p>
@@ -721,14 +721,14 @@ function isValidItems(items) {
 
 <div class="check"><label><input type="checkbox" data-check="oshi-save-12"><span>初期状態と追加後の操作を確認し、自分の作品の取り込み用公開URLを発行できた。</span></label></div></section>
 <section id="step-13"><p class="step-meta">STEP 13 · コマ7</p><h2>提出と準備状況を確認する</h2>
-<p>コードは変えません。先生が授業中に案内する提出先・締め切りを確認し、STEP 12で自分の <code>M02OshiSave</code> から発行した公開URLを提出します。まだ案内がない場合は、URLを控えて先生へ確認します。</p>
+<p>先生が授業中に案内する提出先・締め切りを確認し、STEP 12で自分の <code>M02OshiSave</code> から発行した公開URLを提出します。まだ案内がない場合は、URLを控えて先生へ確認します。</p>
 <p>通常版MonacaのFreeプランではZIPを学生の提出物にしません。先生は公開URLから取り込み、初期データと操作を確認します。公開中の自分のプロジェクトは提出後に削除しません。</p>
 <p>Flutter準備のタブへ戻り、取得が終わったか、SDKの版、<code>flutter doctor</code>で止まっている項目を確認します。終わっていない項目はその場で先生へ伝え、コマ8へ引き継ぎます。授業外で終わらせることを条件にはしません。</p>
 <div class="note"><p class="box-title">既知の技術と比べる</p><p>ソースを共有する提出と、端末に保存したデータを見せることを区別します。Android／iOSの実行環境を確認するときと同様に、準備済みの項目とまだ使えない項目を具体的に記録します。</p></div>
 
 <div class="check"><label><input type="checkbox" data-check="oshi-save-13"><span>指定先へ自分の公開URLを提出し、Flutter準備の状態も先生へ伝えた。</span></label></div></section>
 <section id="step-14"><p class="step-meta">STEP 14 · コマ7</p><h2>アレンジできる場所を確かめる</h2>
-<p>コードは変えません。最後に提出したソースを見ながら、次の3点を確かめます。</p>
+<p>提出したソースとプレビューを見比べ、自分が変えた箇所について次の3点を確かめます。</p>
 <ol><li>どのファイルの、どの文字・色・初期データを変更したか。</li><li>その変更が一覧・入力・詳細のどこに現れるか。</li><li>入力した保存データがない相手にも、アレンジが伝わるか。</li></ol>
 <p>余裕があれば、既に扱った範囲で記入例を分かりやすくしたり、余白を調整したりします。いまある画面で、自分の「好き」が伝わる状態を確かめましょう。変更したら保存し、一覧・追加・詳細・再読み込みを確認してから公開内容を確かめます。</p>
 <div class="note"><p class="box-title">既知の技術と比べる</p><p>HTML・CSS・JavaScriptの役割分担はWeb基礎と同じで、変更した場所はファイルの種類から見つけられます。保存があるアプリでは、ソースの初期値と保存値の両方を見ます。<code>SharedPreferences</code>／<code>UserDefaults</code>を使うアプリで、コードに書いた初期値と端末に残る保存値が別にあるのと同じです。</p></div>
