@@ -636,7 +636,7 @@
     },
     {
       "source": "<code>www/js/app.js</code> の3行目、<code>// ons.platform.select(\"android\");</code> の1行を、次のように置き換えます。先頭の <code>//</code> を消し、この行を有効にします。上の2行のコメントは残します。保存して<strong>プレビュー全体を再読み込み</strong>します。",
-      "translation": "Reemplaza la línea 3 de <code>www/js/app.js</code>, <code>// ons.platform.select(\"android\");</code>, como se muestra a continuación. Borra el <code>//</code> del inicio para activar esta línea. Conserva las 2 líneas de comentario de arriba. Guarda y <strong>recarga toda la vista previa</strong>."
+      "translation": "Reemplaza la línea 3 de <code>www/js/app.js</code>, <code>// ons.platform.select(\"android\");</code>, como se muestra a continuación. Borra el <code>//</code> del inicio para activar esta línea. Conserva las 2 líneas de comentario de arriba. Guarda y <strong>recarga todo el panel プレビュー (Vista previa)</strong>."
     },
     {
       "source": "www/js/app.js · 置き換え · // ons.platform.select(\"android\"); の1行",

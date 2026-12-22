@@ -151,8 +151,8 @@
       "translation": "本單元的專案是 <code>F02StampRelease</code>。本教科書中刊載了起始程式碼，以及建立和執行的步驟。也可以從自己已經做好的印章簿繼續。閱讀時請對照 Web 基礎與 Java／Swift 的知識。"
     },
     {
-      "source": "STEP 00では開始コードの全体を載せ、STEP 01からは、前のSTEPのコードから変える箇所だけを載せています。前から順に、本文が示す場所を書き換えて進みます。授業を休んだなどで途中から合流するときは、先生に伝えて、前のSTEPまでのコードを受け取ってから進みます。",
-      "translation": "STEP 00 列出完整的起始程式碼，從 STEP 01 起，只列出相對於上一個 STEP 的程式碼需要修改的地方。請從頭依序改寫正文指出的位置，往下進行。如果因為缺課等原因而中途加入，請告訴老師，先取得到上一個 STEP 為止的程式碼，再繼續進行。"
+      "source": "STEP 00では開始コードの全体を載せ、STEP 01からは、前のSTEPのコードから変える箇所だけを載せています。本文の順に作業し、各STEPの確認欄で結果を確かめます。授業を休んだなどで途中から合流するときは、先生に伝えて、前のSTEPまでのコードを受け取ってから進みます。",
+      "translation": "STEP 00 列出完整的起始程式碼，從 STEP 01 起，只列出相對於上一個 STEP 的程式碼需要修改的地方。請依照課文的順序操作，並用每個 STEP 的確認欄核對結果。如果因為缺課等原因而中途加入，請告訴老師，先取得到上一個 STEP 為止的程式碼，再繼續進行。"
     },
     {
       "source": "STEP 00 · コマ12",
@@ -475,10 +475,6 @@
       "translation": "自訂輸入的主題"
     },
     {
-      "source": "コードは変えません。STEP 03まで書いたコードが、第12コマ終了時の基準です。",
-      "translation": "程式碼不變。寫到 STEP 03 為止的程式碼，就是第 12 堂課結束時的基準。"
-    },
-    {
       "source": "名前と理由の入力例、見出し、カードの初期データを自分の題材へ変えます。個人的な体験を開示する必要はなく、架空の習慣でも構いません。",
       "translation": "請將名稱和理由的輸入範例、標題、卡片的初始資料改成自己的主題。不需要公開個人經歷，虛構的習慣也可以。"
     },
@@ -539,10 +535,6 @@
       "translation": "在 Visual Studio Code 中開啟同一個印章簿，按照 <a1>STEP 00 的螢幕截圖</a1>在 iPhone 上執行。目前輸入資料就能新增記錄，但重新啟動應用程式後，記錄會消失。今天要把記錄儲存在裝置上。"
     },
     {
-      "source": "このSTEPでは、コードは変えません。保存の処理を書く前に、完了を待つ処理の流れを読みます。",
-      "translation": "本 STEP 程式碼不變。在撰寫儲存處理之前，先閱讀等待完成的處理流程。"
-    },
-    {
       "source": "この単元の新概念は<strong>非同期処理と、その完了を待つ<code>async</code> / <code>await</code></strong>です。Dartの<code>Future</code>は、後で完了する処理の結果を表します。<code>Future&lt;bool&gt;</code>なら、完了後に<code>true</code>か<code>false</code>を受け取る形です。",
       "translation": "本單元的新概念是<strong>非同步處理（非同期処理），以及等待它完成的 <code>async</code> / <code>await</code></strong>。Dart 的 <code>Future</code> 表示稍後才完成的處理結果。如果是 <code>Future&lt;bool&gt;</code>，就是完成後收到 <code>true</code> 或 <code>false</code> 的形式。"
     },
@@ -551,8 +543,8 @@
       "translation": "在加上 <code>async</code> 的函式中可以使用 <code>await</code>。<code>await</code> 會在該處理完成後再繼續往下執行。不是同步地讓整個畫面停下來等待，而是在等待期間畫面仍然可以顯示。這樣就能做到在儲存完成之前，既不顯示「已儲存」，也不清空輸入。"
     },
     {
-      "source": "次は流れを読む抜粋で、このSTEPではまだ追加しません。次のSTEPでパッケージを加え、コードを書き換えます。",
-      "translation": "下面是用來閱讀流程的節錄，在這個 STEP 中還不新增。下一個 STEP 再加入套件並改寫程式碼。"
+      "source": "下のDartとJavaの例を読み比べます。Dartでは、どの行で保存の完了を待ち、どの条件で次の処理に進むかを確かめましょう。",
+      "translation": "閱讀並比較下方的 Dart 和 Java 範例。在 Dart 範例中，找出哪一行會等待儲存完成，以及在什麼條件下才會繼續執行下一步。"
     },
     {
       "source": "Javaの同期的な戻り値と比較し、今回は<code>Future</code>の完了を待って結果を得る点を新しく扱います。Java／Swiftの非同期APIを履修済みとは仮定しません。既知の順次処理から「完了後の続き」と「待機中の画面」を区別します。",
@@ -811,10 +803,6 @@
       "translation": "確認儲存並進行自訂"
     },
     {
-      "source": "コードは変えません。STEP 08まで書いたコードが、第13コマ終了時の基準です。",
-      "translation": "程式碼不變。寫到 STEP 08 為止的程式碼，就是第 13 堂課結束時的基準。"
-    },
-    {
       "source": "入力→保存→詳細→再起動→復元を一続きで確かめます。次に<code>createInitialHabits</code>の名前と理由を自分の題材へ変えます。",
       "translation": "請將輸入→儲存→詳細資訊→重新啟動→還原連貫地確認一遍。然後把 <code>createInitialHabits</code> 中的名稱和理由改成自己的主題。"
     },
@@ -863,10 +851,6 @@
       "translation": "請在 Visual Studio Code 中開啟可以儲存的印章簿。今天首次在 Android 上執行，並製作要繳交的 APK。首次下載 SDK、Gradle 等也在課堂時間內進行。"
     },
     {
-      "source": "このSTEPでは、<code>lib/main.dart</code>のコードは変えません。STEP 09までのコードを、Androidで初めて動かします。",
-      "translation": "本 STEP 中 <code>lib/main.dart</code> 的程式碼不變。請將到 STEP 09 為止的程式碼，首次在 Android 上執行。"
-    },
-    {
       "source": "<code>flutter doctor -v</code>で<code>Android toolchain</code>の項目を確認します。不足やライセンスの案内がある場合は先生と内容を確認します。",
       "translation": "請用 <code>flutter doctor -v</code> 確認 <code>Android toolchain</code> 一項。如果有缺少的內容或許可協議的提示，請和老師一起確認內容。"
     },
@@ -907,10 +891,6 @@
       "translation": "製作繳交格式的 APK"
     },
     {
-      "source": "コードは変えません。STEP 09までのコードから、提出するAPKを作ります。",
-      "translation": "程式碼不變。用到 STEP 09 為止的程式碼，製作要繳交的 APK。"
-    },
-    {
       "source": "Androidで一覧・追加・保存・詳細を確認したら、デバッグツールバーの四角 <code>Stop</code> で実行を終了します。提出用の<code>release</code> APKを作るため、ソースを保存し、<code>flutter analyze</code>で指摘がないか確認します。",
       "translation": "在 Android 上確認清單、新增、儲存和詳細資訊都正常後，按一下偵錯工具列的方形按鈕 <code>Stop</code> 結束執行。準備建置用於繳交的 <code>release</code> APK 時，先儲存原始碼，再執行 <code>flutter analyze</code> 檢查是否有問題。"
     },
@@ -943,12 +923,8 @@
       "translation": "安裝產生的 APK"
     },
     {
-      "source": "コードは変えません。STEP 11で作ったAPKを、そのまま使います。",
-      "translation": "程式碼不變。直接使用 STEP 11 製作的 APK。"
-    },
-    {
-      "source": "生成したAPKをそのままAndroidエミュレータへ入れます。まだデバッグ実行中なら、ツールバーの四角 <code>Stop</code> で終了します。ターミナルで<code>flutter devices</code>を実行し、APKを入れるAndroidエミュレータのIDを確認します。下のAndroid端末IDは実際のIDに置き換えます。",
-      "translation": "把產生的 APK 直接安裝到 Android 模擬器上。如果還在偵錯，請按一下工具列中的方形按鈕 <code>Stop</code> 結束執行。在終端機中執行 <code>flutter devices</code>，確認要安裝 APK 的 Android 模擬器的 ID。請把下方的「Android端末ID」（Android 裝置 ID）替換為實際的 ID。"
+      "source": "STEP 11で作った<code>app-release.apk</code>をAndroidエミュレータにインストールします。まだデバッグ実行中なら、ツールバーの四角 <code>Stop</code> で終了します。ターミナルで<code>flutter devices</code>を実行し、APKを入れるAndroidエミュレータのIDを確認します。下のAndroid端末IDは実際のIDに置き換えます。",
+      "translation": "將 STEP 11 建立的 <code>app-release.apk</code> 安裝到 Android 模擬器上。如果還在偵錯，請按一下工具列中的方形按鈕 <code>Stop</code> 結束執行。在終端機中執行 <code>flutter devices</code>，確認要安裝 APK 的 Android 模擬器的 ID。請把下方的「Android端末ID」（Android 裝置 ID）替換為實際的 ID。"
     },
     {
       "source": "<code>use-application-binary</code>で指定したファイルを使うため、ここで別のソースを再ビルドする操作ではありません。<code>no-resident</code>は起動後にコマンドを終了する指定で、アプリは端末で操作できます。",
@@ -995,12 +971,8 @@
       "translation": "區分原始碼與已儲存的資料"
     },
     {
-      "source": "コードは変えません。APKに入るものと、端末に残る記録を区別します。",
-      "translation": "程式碼不變。區分放進 APK 的內容，以及留在裝置上的記錄。"
-    },
-    {
-      "source": "APKに入るのはビルドされたアプリで、エミュレータへ入力した記録ではありません。教員が別の端末へ初めて入れたとき、学生の入力済みの4件目は出ません。",
-      "translation": "放進 APK 的是建置好的應用程式，而不是在模擬器裡輸入的記錄。老師首次安裝到另一部裝置上時，不會出現學生已輸入的第 4 筆。"
+      "source": "Androidの一覧を開き、<code>createInitialHabits</code>に書いた習慣と、入力画面から追加した習慣を見比べます。先生が別の端末にAPKを初めて入れると、ソースに書いた初期の習慣が表示されます。入力画面から追加した習慣は、自分が入力した端末に残ります。",
+      "translation": "在 Android 上開啟清單，比較寫在 <code>createInitialHabits</code> 裡的習慣與從輸入畫面新增的習慣。老師第一次在另一台裝置上安裝 APK 時，會看到寫在原始碼裡的初始習慣。從輸入畫面新增的習慣會留在你輸入資料的那台裝置上。"
     },
     {
       "source": "相手にも見せたい題材は<code>createInitialHabits</code>へ書きます。名前・理由、画面の見出し・入力例、配色など、ソースに残した変更がアレンジの対象です。保存済みデータで初期値が隠れている場合は、必要な記録を控えてアプリ内で初期化し、確認します。",
@@ -1025,10 +997,6 @@
     {
       "source": "配色を整えてAPKを作り直す",
       "translation": "調整配色並重新建置 APK"
-    },
-    {
-      "source": "コードは変えません。STEP 08まで書いたコードが、第14コマ終了時の基準です。",
-      "translation": "程式碼不變。寫到 STEP 08 為止的程式碼，就是第 14 堂課結束時的基準。"
     },
     {
       "source": "配色・余白・題材を調整し、もう一度APKを作ります。ここでは新しい機能を追加せず、既に扱った場所を変えます。",
@@ -1083,12 +1051,8 @@
       "translation": "決定完成檢查的順序"
     },
     {
-      "source": "Visual Studio Codeで自分のスタンプ帳を開きます。今日は新しい概念を追加せず、作品を仕上げて通常APKを提出します。",
-      "translation": "請在 Visual Studio Code 中開啟自己的印章簿。今天不新增新概念，完善作品並繳交普通 APK。"
-    },
-    {
-      "source": "このコマでは、教科書のコードは変えません。STEP 14までに自分でアレンジしたコードを、上書きせずにそのまま仕上げます。",
-      "translation": "本堂課中教科書的程式碼不變。請不要覆寫到 STEP 14 為止自己自訂過的程式碼，直接以它來完善作品。"
+      "source": "Visual Studio Codeで前のコマにアレンジした自分のスタンプ帳を開きます。提出するAPKを作る前に、次の操作を試しましょう。",
+      "translation": "在 Visual Studio Code 中開啟你在上一堂課自訂的印章簿。製作要繳交的 APK 前，請先試試以下操作。"
     },
     {
       "source": "確認順を決め、結果を短く控えます。必要な記録は初期化前に別に残します。",
@@ -1139,10 +1103,6 @@
       "translation": "作為自己的作品進行完善"
     },
     {
-      "source": "コードは変えません。STEP 15までのコードで、題材と見た目の値を自分で変えて仕上げます。",
-      "translation": "程式碼不變。用到 STEP 15 為止的程式碼，自己修改主題與外觀的數值來完善作品。"
-    },
-    {
       "source": "自分の題材に合う名前・理由・見出し・入力例をそろえます。「何を続けたい人が使うアプリか」が初期画面から伝わるようにします。本人の私生活を公開する必要はありません。",
       "translation": "請將名稱、理由、標題、輸入範例統一成適合自己主題的內容。讓人從初始畫面就能看出「這是給想堅持什麼的人用的應用程式」。不需要公開本人的私生活。"
     },
@@ -1173,10 +1133,6 @@
     {
       "source": "最終APKを確認して提出する",
       "translation": "確認最終 APK 並繳交"
-    },
-    {
-      "source": "コードは変えません。STEP 16で仕上げたコードから、最終APKを作ります。",
-      "translation": "程式碼不變。用 STEP 16 完善的程式碼製作最終 APK。"
     },
     {
       "source": "ソースを保存し、<code>flutter analyze</code>の指摘を確認して、<code>flutter build apk</code>で最終APKを作ります。生成した<code>app-release.apk</code>そのものをSTEP 12のコマンドでAndroidへ入れ、STEP 15の順で確認します。",
@@ -1211,12 +1167,8 @@
       "translation": "確認修改之處與運作情況"
     },
     {
-      "source": "コードは変えません。STEP 17で提出したアプリで確かめます。",
-      "translation": "程式碼不變。用 STEP 17 繳交的應用程式進行確認。"
-    },
-    {
-      "source": "提出したアプリを動かしながら、次の内容を確かめます。",
-      "translation": "一邊執行繳交的應用程式，一邊確認下面的內容。"
+      "source": "提出したAPKを入れたAndroidエミュレータでスタンプ帳を開き、自分のソースと画面を見比べながら次の4点を確かめます。",
+      "translation": "在已安裝所繳交 APK 的 Android 模擬器上開啟印章簿，對照自己的原始碼和畫面，確認以下四點。"
     },
     {
       "source": "どのような人が、何を記録するためのスタンプ帳になっているか。",
@@ -1255,12 +1207,8 @@
       "translation": "回顧可以自訂的地方"
     },
     {
-      "source": "コードは変えません。STEP 08まで書いたコードが、この単元の完成版です。",
-      "translation": "程式碼不變。寫到 STEP 08 為止的程式碼，就是本單元的完成版。"
-    },
-    {
-      "source": "最後に、既に扱ったアレンジの場所を振り返ります。<code>createInitialHabits</code>の題材、<code>Text</code>の案内、<code>ThemeData</code>の配色、<code>StampMarks</code>の色、<code>Padding</code>や<code>SizedBox</code>の余白を、自分の目的に合わせて変えられます。",
-      "translation": "最後，回顧已經處理過的可自訂之處。<code>createInitialHabits</code> 的主題、<code>Text</code> 的提示文字、<code>ThemeData</code> 的配色、<code>StampMarks</code> 的顏色、<code>Padding</code> 和 <code>SizedBox</code> 的邊距，都可以配合自己的目的進行修改。"
+      "source": "自分のソースを開き、提出したアプリのどこにアレンジが表れているかを振り返ります。<code>createInitialHabits</code>の題材、<code>Text</code>の案内、<code>ThemeData</code>の配色、<code>StampMarks</code>の色、<code>Padding</code>や<code>SizedBox</code>の余白を、自分の目的に合わせて変えられます。",
+      "translation": "開啟自己的原始碼，回顧自訂的內容出現在所繳交應用程式的哪些地方。<code>createInitialHabits</code> 的主題、<code>Text</code> 的提示文字、<code>ThemeData</code> 的配色、<code>StampMarks</code> 的顏色、<code>Padding</code> 和 <code>SizedBox</code> 的邊距，都可以配合自己的目的進行修改。"
     },
     {
       "source": "追加で直す場合も、ソース保存→解析→APK作成→そのAPKの操作確認という順番を保ちます。提出後にファイルを差し替える場合は、教員の提出ルールに従います。",

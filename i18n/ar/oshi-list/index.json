@@ -159,8 +159,8 @@
       "translation": "المفهوم الجديد هو <strong>auto-styling</strong>. ستتحقق من الآلية التي يُختار بها مظهر المكونات المناسب لنظام التشغيل من ملف HTML واحد. وبالنسبة للمصفوفات والأحداث والانتقال بين الشاشات، اقرأ طريقة كتابتها بمقارنتها بأساسيات الويب وAndroid وiOS."
     },
     {
-      "source": "使うプロジェクトは <code>M01OshiList</code> です。各STEPのコードは、前のSTEPのコードから変える箇所だけを載せています。前から順に、本文が示す場所を書き換えて進みます。授業を休んだなどで途中から合流するときは、先生に伝えて、前のSTEPまでのコードを受け取ってから進みます。",
-      "translation": "المشروع المستخدم هو <code>M01OshiList</code>. تعرض الشيفرة في كل خطوة المواضع التي تتغير عن شيفرة الخطوة السابقة فقط. تقدّم بالترتيب من البداية، وعدّل المواضع التي يشير إليها النص. إذا انضممت من المنتصف، كأن تكون قد تغيبت عن حصة، فأخبر المعلم واستلم الشيفرة حتى الخطوة السابقة قبل أن تتابع."
+      "source": "使うプロジェクトは <code>M01OshiList</code> です。各STEPのコードは、前のSTEPのコードから変える箇所だけを載せています。本文の順に作業し、各STEPの確認欄で結果を確かめます。授業を休んだなどで途中から合流するときは、先生に伝えて、前のSTEPまでのコードを受け取ってから進みます。",
+      "translation": "المشروع المستخدم هو <code>M01OshiList</code>. تعرض الشيفرة في كل خطوة المواضع التي تتغير عن شيفرة الخطوة السابقة فقط. اعمل بالترتيب الوارد في النص، وتحقق من النتيجة في خانة التحقق في كل خطوة. إذا انضممت من المنتصف، كأن تكون قد تغيبت عن حصة، فأخبر المعلم واستلم الشيفرة حتى الخطوة السابقة قبل أن تتابع."
     },
     {
       "source": "コマ",
@@ -327,8 +327,8 @@
       "translation": "تنسيق هوامش وألوان البطاقة باستخدام CSS"
     },
     {
-      "source": "<code>www/css/style.css</code> には、STEP 00で書いたコメントの1行だけがあります。この中身を、次のコードですべて置き換えます。HTMLは変えません。",
-      "translation": "يحتوي <code>www/css/style.css</code> على سطر التعليق الذي كتبته في STEP 00 فقط. استبدل محتواه بالكامل بالشيفرة التالية. لا تغيّر HTML."
+      "source": "<code>www/css/style.css</code> には、STEP 00で書いたコメントの1行だけがあります。この中身を、次のコードですべて置き換えます。",
+      "translation": "يحتوي <code>www/css/style.css</code> على سطر التعليق الذي كتبته في STEP 00 فقط. استبدل محتواه بالكامل بالشيفرة التالية."
     },
     {
       "source": "<code>.oshi-card</code> はカード全体、<code>.oshi-name</code> は名前に適用されます。",
@@ -379,8 +379,8 @@
       "translation": "جعل البطاقات ثلاثًا بالبنية نفسها"
     },
     {
-      "source": "<code>www/index.html</code> で、1枚目のカードを閉じる <code>&lt;/article&gt;</code> の下、<code>&lt;/main&gt;</code> の上に、次のコードを追加します。1つ目と同じ形の <code>article</code> を2つ増やし、名前と種類を変えています。CSSは変えません。CSSは共通なので、3枚とも同じ形になります。",
-      "translation": "في <code>www/index.html</code>، أضف الشيفرة التالية أسفل <code>&lt;/article&gt;</code> الذي يغلق البطاقة الأولى، وأعلى <code>&lt;/main&gt;</code>. تضيف هذه الشيفرة عنصري <code>article</code> بالشكل نفسه للعنصر الأول، مع تغيير الاسم والنوع. لا تغيّر CSS. وبما أن CSS مشترك، فستأخذ البطاقات الثلاث الشكل نفسه."
+      "source": "<code>www/index.html</code> で、1枚目のカードを閉じる <code>&lt;/article&gt;</code> の下、<code>&lt;/main&gt;</code> の上に、次のコードを追加します。1つ目と同じ形の <code>article</code> を2つ増やし、名前と種類を変えています。CSSは共通なので、3枚とも同じ形になります。",
+      "translation": "في <code>www/index.html</code>، أضف الشيفرة التالية أسفل <code>&lt;/article&gt;</code> الذي يغلق البطاقة الأولى، وأعلى <code>&lt;/main&gt;</code>. تضيف هذه الشيفرة عنصري <code>article</code> بالشكل نفسه للعنصر الأول، مع تغيير الاسم والنوع. وبما أن CSS مشترك، فستأخذ البطاقات الثلاث الشكل نفسه."
     },
     {
       "source": "www/index.html · 追加 · 1枚目の &lt;/article&gt; の下",
@@ -419,8 +419,8 @@
       "translation": "التحقق والتخصيص للحصة 1"
     },
     {
-      "source": "コードは変えません。STEP 03まで書いたコードが、第1コマ終了時の基準です。自分の内容に変える前に、3枚が表示されることを確かめます。カードはまだ押しても何も起きません。",
-      "translation": "لا نغيّر الشيفرة في هذه الخطوة. الشيفرة التي كتبتها حتى STEP 03 هي المعيار في نهاية الحصة 1. قبل التغيير إلى المحتوى الخاص بك، تحقق من عرض البطاقات الثلاث. لا يحدث شيء بعد عند الضغط على البطاقة."
+      "source": "Monacaのプレビューで、3枚のカードにそれぞれ名前・種類・好きな理由が表示されることを確かめます。いまのカードは表示用です。",
+      "translation": "في 「プレビュー」 (المعاينة) في Monaca، تحقق من أن كل بطاقة من البطاقات الثلاث تعرض الاسم والنوع وسبب التفضيل. البطاقات في هذه المرحلة مخصصة للعرض."
     },
     {
       "source": "自分の好きなものを1つ選び、1枚目の名前・種類・好きな理由を自分の言葉へ変えます。",
@@ -479,8 +479,8 @@
       "translation": "www/index.html · إضافة · أسفل link الخاص بـ components/loader.css"
     },
     {
-      "source": "続けて、<code>css/style.css</code> を読み込む <code>link</code> の下、<code>&lt;/head&gt;</code> の上に、Onsen UIのJavaScript1本と自分の <code>js/app.js</code> を読み込む <code>script</code> を追加します。CSSのファイルは変えません。",
-      "translation": "ثم أضف، أسفل <code>link</code> الذي يحمّل <code>css/style.css</code> وأعلى <code>&lt;/head&gt;</code>، وسوم <code>script</code> التي تحمّل ملف JavaScript واحدًا من Onsen UI وملف <code>js/app.js</code> الخاص بك. لا تغيّر ملف CSS."
+      "source": "続けて、<code>css/style.css</code> を読み込む <code>link</code> の下、<code>&lt;/head&gt;</code> の上に、Onsen UIのJavaScript1本と自分の <code>js/app.js</code> を読み込む <code>script</code> を追加します。",
+      "translation": "ثم أضف، أسفل <code>link</code> الذي يحمّل <code>css/style.css</code> وأعلى <code>&lt;/head&gt;</code>، وسوم <code>script</code> التي تحمّل ملف JavaScript واحدًا من Onsen UI وملف <code>js/app.js</code> الخاص بك."
     },
     {
       "source": "www/index.html · 追加 · css/style.css の link の下",
@@ -511,8 +511,8 @@
       "translation": "استبدال الصفحة وشريط الأدوات بـ Onsen UI"
     },
     {
-      "source": "<code>www/index.html</code> の <code>body</code> の中を <code>ons-page</code> で囲み、その先頭に <code>ons-toolbar</code> を置きます。カードはまだ前のコマのHTMLです。CSSと <code>app.js</code> は変えません。",
-      "translation": "أحِط ما بداخل <code>body</code> في <code>www/index.html</code> بـ <code>ons-page</code>، وضع <code>ons-toolbar</code> في بدايته. لا تزال البطاقات عبارة عن HTML من الحصة السابقة. لا تغيّر CSS و<code>app.js</code>."
+      "source": "<code>www/index.html</code> の <code>body</code> の中を <code>ons-page</code> で囲み、その先頭に <code>ons-toolbar</code> を置きます。カードはまだ前のコマのHTMLです。",
+      "translation": "أحِط ما بداخل <code>body</code> في <code>www/index.html</code> بـ <code>ons-page</code>، وضع <code>ons-toolbar</code> في بدايته. لا تزال البطاقات عبارة عن HTML من الحصة السابقة."
     },
     {
       "source": "まず、<code>&lt;body&gt;</code> の下、<code>&lt;main class=\"app-section\"&gt;</code> の上に追加します。",
@@ -635,8 +635,8 @@
       "translation": "المفهوم الجديد في هذه الوحدة هو <strong>auto-styling</strong>. يغير Onsen UI مكونات <code>ons-toolbar</code> و<code>ons-list-item</code> نفسها إلى مظهر مخصص لـ iOS أو Android وفقًا لبيئة التشغيل. لا تحتاج إلى إنشاء مجموعتين من الشاشات لكل نظام تشغيل بنفسك."
     },
     {
-      "source": "<code>www/js/app.js</code> の3行目、<code>// ons.platform.select(\"android\");</code> の1行を、次のように置き換えます。先頭の <code>//</code> を消し、この行を有効にします。上の2行のコメントは残します。HTMLとCSSは変えません。保存して<strong>プレビュー全体を再読み込み</strong>します。",
-      "translation": "استبدل السطر الثالث في <code>www/js/app.js</code>، وهو <code>// ons.platform.select(\"android\");</code>، كما يلي. احذف <code>//</code> من بدايته لتفعيل هذا السطر. احتفظ بسطري التعليق اللذين فوقه. لا تغيّر HTML وCSS. احفظ ثم <strong>أعد تحميل المعاينة بالكامل</strong>."
+      "source": "<code>www/js/app.js</code> の3行目、<code>// ons.platform.select(\"android\");</code> の1行を、次のように置き換えます。先頭の <code>//</code> を消し、この行を有効にします。上の2行のコメントは残します。保存して<strong>プレビュー全体を再読み込み</strong>します。",
+      "translation": "استبدل السطر الثالث في <code>www/js/app.js</code>، وهو <code>// ons.platform.select(\"android\");</code>، كما يلي. احذف <code>//</code> من بدايته لتفعيل هذا السطر. احتفظ بسطري التعليق اللذين فوقه. احفظ ثم <strong>أعد تحميل 「プレビュー」 (المعاينة) بالكامل</strong>."
     },
     {
       "source": "www/js/app.js · 置き換え · // ons.platform.select(\"android\"); の1行",
@@ -731,8 +731,8 @@
       "translation": "تنفيذ المعالجة عند اكتمال جاهزية الصفحة"
     },
     {
-      "source": "第3コマでは、配列に書いたデータから一覧を作り、押した名前を表示します。第2コマの終わりのコードから始めます。まず、<code>www/js/app.js</code> の3行目、<code>// ons.platform.select(\"android\");</code> の下に、1行空けて次のコードを追加します。ファイルの末尾になります。HTMLとCSSは変えません。",
-      "translation": "في الحصة 3، سننشئ القائمة من البيانات المكتوبة في المصفوفة، ونعرض اسم العنصر الذي تنقر عليه. نبدأ من الشيفرة في نهاية الحصة 2. أولًا، أضف الشيفرة التالية أسفل السطر الثالث في <code>www/js/app.js</code>، وهو <code>// ons.platform.select(\"android\");</code>، مع ترك سطر فارغ بينهما. ستكون هذه نهاية الملف. لا تغيّر HTML وCSS."
+      "source": "第3コマでは、配列に書いたデータから一覧を作り、押した名前を表示します。第2コマの終わりのコードから始めます。まず、<code>www/js/app.js</code> の3行目、<code>// ons.platform.select(\"android\");</code> の下に、1行空けて次のコードを追加します。ファイルの末尾になります。",
+      "translation": "في الحصة 3، سننشئ القائمة من البيانات المكتوبة في المصفوفة، ونعرض اسم العنصر الذي تنقر عليه. نبدأ من الشيفرة في نهاية الحصة 2. أولًا، أضف الشيفرة التالية أسفل السطر الثالث في <code>www/js/app.js</code>، وهو <code>// ons.platform.select(\"android\");</code>، مع ترك سطر فارغ بينهما. ستكون هذه نهاية الملف."
     },
     {
       "source": "www/js/app.js · 追加 · // ons.platform.select(\"android\"); の下",
@@ -763,8 +763,8 @@
       "translation": "تجميع بيانات العناصر الثلاثة في مصفوفة"
     },
     {
-      "source": "<code>www/js/app.js</code> を2か所変えます。HTMLとCSSは変えません。まず、3行目の <code>// ons.platform.select(\"android\");</code> と、STEP 10で追加した <code>// ページの要素が使えるようになってから処理する。</code> の間に、次のコードを追加します。前後は1行ずつ空けます。",
-      "translation": "غيّر موضعين في <code>www/js/app.js</code>. لا تغيّر HTML وCSS. أولًا، أضف الشيفرة التالية بين السطر الثالث <code>// ons.platform.select(\"android\");</code> والسطر <code>// ページの要素が使えるようになってから処理する。</code> الذي أضفته في STEP 10. اترك سطرًا فارغًا قبلها وبعدها."
+      "source": "<code>www/js/app.js</code> を2か所変えます。まず、3行目の <code>// ons.platform.select(\"android\");</code> と、STEP 10で追加した <code>// ページの要素が使えるようになってから処理する。</code> の間に、次のコードを追加します。前後は1行ずつ空けます。",
+      "translation": "غيّر موضعين في <code>www/js/app.js</code>. أولًا، أضف الشيفرة التالية بين السطر الثالث <code>// ons.platform.select(\"android\");</code> والسطر <code>// ページの要素が使えるようになってから処理する。</code> الذي أضفته في STEP 10. اترك سطرًا فارغًا قبلها وبعدها."
     },
     {
       "source": "次に、<code>init</code> の中で <code>txt_selected</code> に「一覧を準備しました」を入れている1行を、次の1行に置き換えます。",
@@ -823,8 +823,8 @@
       "translation": "إنشاء صفوف من المصفوفة وإدخال النصوص"
     },
     {
-      "source": "このSTEPでは、HTMLとJavaScriptを書き換えます。CSSは変えません。HTMLの <code>ons-list</code> は空になり、JavaScriptの <code>renderOshiList</code> が一覧を組み立てます。",
-      "translation": "في هذه الخطوة، عدّل HTML وJavaScript. لا تغيّر CSS. يصبح <code>ons-list</code> في HTML فارغًا، وتقوم <code>renderOshiList</code> في JavaScript ببناء القائمة."
+      "source": "このSTEPでは、HTMLとJavaScriptを書き換えます。HTMLの <code>ons-list</code> は空になり、JavaScriptの <code>renderOshiList</code> が一覧を組み立てます。",
+      "translation": "في هذه الخطوة، عدّل HTML وJavaScript. يصبح <code>ons-list</code> في HTML فارغًا، وتقوم <code>renderOshiList</code> في JavaScript ببناء القائمة."
     },
     {
       "source": "<code>www/index.html</code> では、<code>&lt;ons-list id=\"list_oshi\"&gt;</code> の行から <code>&lt;/ons-list&gt;</code> の行までを、次の1行に置き換えます。中の3個の <code>ons-list-item</code> は残しません。STEP 09で名前や種類をアレンジした人は、その文字を控えておき、STEP 14で配列に書きます。",
@@ -887,8 +887,8 @@
       "translation": "عرض اسم الصف الذي تم النقر عليه"
     },
     {
-      "source": "<code>www/js/app.js</code> を2か所変えます。HTMLとCSSは変えません。<code>renderOshiList</code> の2回目の <code>for</code> の中では、<code>txt_genre_</code> の行の下が空行になっています。その空行の下、<code>for</code> を閉じる <code>}</code> の上に、各行の <code>click</code> イベントを追加します。押された行に対応する <code>oshiItems[i]</code> を、<code>selectOshi</code> へ渡します。",
-      "translation": "غيّر موضعين في <code>www/js/app.js</code>. لا تغيّر HTML وCSS. داخل حلقة <code>for</code> الثانية في <code>renderOshiList</code>، يوجد سطر فارغ أسفل سطر <code>txt_genre_</code>. أضف حدث <code>click</code> لكل صف أسفل ذلك السطر الفارغ، وأعلى <code>}</code> الذي يغلق <code>for</code>. ويتم تمرير <code>oshiItems[i]</code> المطابق للصف الذي تم النقر عليه إلى <code>selectOshi</code>."
+      "source": "<code>www/js/app.js</code> を2か所変えます。<code>renderOshiList</code> の2回目の <code>for</code> の中では、<code>txt_genre_</code> の行の下が空行になっています。その空行の下、<code>for</code> を閉じる <code>}</code> の上に、各行の <code>click</code> イベントを追加します。押された行に対応する <code>oshiItems[i]</code> を、<code>selectOshi</code> へ渡します。",
+      "translation": "غيّر موضعين في <code>www/js/app.js</code>. داخل حلقة <code>for</code> الثانية في <code>renderOshiList</code>، يوجد سطر فارغ أسفل سطر <code>txt_genre_</code>. أضف حدث <code>click</code> لكل صف أسفل ذلك السطر الفارغ، وأعلى <code>}</code> الذي يغلق <code>for</code>. ويتم تمرير <code>oshiItems[i]</code> المطابق للصف الذي تم النقر عليه إلى <code>selectOshi</code>."
     },
     {
       "source": "www/js/app.js · 追加 · 2回目の for の中、空行の下",
@@ -927,12 +927,12 @@
       "translation": "التحقق من أدوار البيانات والعرض"
     },
     {
-      "source": "コードは変えません。STEP 13まで書いたコードが、第3コマの基準です。HTMLは一覧を置く場所、CSSは見た目、JavaScriptの配列は内容、関数は行の作成と選択を担当しています。",
-      "translation": "لا نغيّر الشيفرة في هذه الخطوة. الشيفرة التي كتبتها حتى STEP 13 هي المعيار للحصة 3. يمثل HTML مكان وضع القائمة، وCSS المظهر، ومصفوفة JavaScript المحتوى، وتتولى الدوال إنشاء الصفوف والتحديد."
+      "source": "<code>www/js/app.js</code> の配列 <code>oshiItems</code> を開きます。この配列の値を、行を作る関数と選んだ名前を表示する関数がそれぞれどこに使うか、プレビューで確かめます。",
+      "translation": "افتح المصفوفة <code>oshiItems</code> في <code>www/js/app.js</code>. تحقق في 「プレビュー」 (المعاينة) من المواضع التي تستخدم فيها كل من دالة إنشاء الصفوف ودالة عرض الاسم المختار قيم هذه المصفوفة."
     },
     {
-      "source": "配列の2件目の名前と種類を書き換え、再読み込みします。一覧と選択中の両方へ同じ変更が出ることを確認します。",
-      "translation": "غيّر اسم ونوع العنصر الثاني في المصفوفة، وأعد التحميل. تحقق من ظهور التغيير نفسه في كل من القائمة والنص المحدد."
+      "source": "2件目の名前と種類を書き換えて保存し、プレビューを再読み込みします。2行目に新しい名前と種類が表示されたら、その行を押し、一覧の下の「選択中」にも同じ名前が出ることを確かめます。",
+      "translation": "غيّر اسم العنصر الثاني ونوعه واحفظ التغييرات، ثم أعد تحميل 「プレビュー」 (المعاينة). عندما يظهر الاسم والنوع الجديدان في الصف الثاني، اضغط على ذلك الصف وتحقق من ظهور الاسم نفسه أيضا في 「選択中」 (قيد التحديد) أسفل القائمة."
     },
     {
       "source": "1件を複製して末尾へ加え、件数が4件になることを試します。オブジェクトの間のカンマに注意します。確認後は3件へ戻しても、自分の内容を残しても構いません。",
@@ -967,8 +967,8 @@
       "translation": "جعل القائمة صفحة يديرها navigator"
     },
     {
-      "source": "第4コマでは一覧から詳細を開き、戻れるようにします。第3コマの終わりのコードから始めます。このSTEPでは <code>www/index.html</code> だけを変えます。CSSとJavaScriptは変えません。",
-      "translation": "في الحصة 4، سنفتح التفاصيل من القائمة ونجعل الرجوع ممكنًا. نبدأ من الشيفرة في نهاية الحصة 3. في هذه الخطوة، غيّر <code>www/index.html</code> فقط. لا تغيّر CSS وJavaScript."
+      "source": "第4コマでは一覧から詳細を開き、戻れるようにします。第3コマの終わりのコードから始めます。このSTEPでは <code>www/index.html</code> だけを変えます。",
+      "translation": "في الحصة 4، سنفتح التفاصيل من القائمة ونجعل الرجوع ممكنًا. نبدأ من الشيفرة في نهاية الحصة 3. في هذه الخطوة، غيّر <code>www/index.html</code> فقط."
     },
     {
       "source": "まず、<code>&lt;body&gt;</code> の下、<code>&lt;ons-page id=\"page_list\"&gt;</code> の上に追加します。",
@@ -1155,16 +1155,16 @@
       "translation": "التحقق من النسخة المكتملة وجعلها دفتر المفضلات الخاص بك"
     },
     {
-      "source": "コードは変えません。STEP 17まで書いたコードが、<code>M01OshiList</code> の完成版です。順番に確認します。自分のアレンジを残す場合は、データや色の違いと、処理の違いを分けて見比べます。",
-      "translation": "لا نغيّر الشيفرة في هذه الخطوة. الشيفرة التي كتبتها حتى STEP 17 هي النسخة المكتملة لـ <code>M01OshiList</code>. تحقق من العناصر بالترتيب. وإذا كنت تريد الاحتفاظ بتخصيصاتك، فقارن الاختلافات في البيانات والألوان بشكل منفصل عن الاختلافات في منطق الشيفرة."
+      "source": "自分の好きなものノートをプレビューで開き、一覧からどの行を押しても、その項目の詳細が開くことを確かめます。",
+      "translation": "افتح دفتر المفضلات الخاص بك في 「プレビュー」 (المعاينة)، وتحقق من أن الضغط على أي صف في القائمة يفتح تفاصيل ذلك العنصر."
     },
     {
-      "source": "再読み込み直後は、見出しと3件の一覧が見えます。",
-      "translation": "فور إعادة التحميل، يظهر العنوان وقائمة تضم 3 عناصر."
+      "source": "再読み込みして、見出しと、<code>oshiItems</code> に入れた件数の行が見えることを確かめます。",
+      "translation": "أعد التحميل وتحقق من ظهور العنوان ومن أن عدد الصفوف المعروضة يساوي عدد العناصر التي وضعتها في <code>oshiItems</code>."
     },
     {
-      "source": "3件を順に開き、それぞれの名前・種類・理由が正しいことを確かめます。詳細の左上の戻るボタンを1回押すと、一覧へ戻ります。",
-      "translation": "افتح العناصر الـ 3 بالترتيب، وتحقق من صحة الاسم والنوع والسبب لكل منها. اضغط مرة واحدة على زر الرجوع في أعلى يسار شاشة التفاصيل للعودة إلى القائمة."
+      "source": "一覧の行を順に開き、それぞれの名前・種類・理由が自分の書いた内容と合うことを確かめます。詳細の左上の戻るボタンを1回押すと、一覧へ戻ります。",
+      "translation": "افتح صفوف القائمة بالترتيب وتحقق من أن اسم كل عنصر ونوعه وسبب تفضيله تطابق ما كتبته. اضغط مرة واحدة على زر الرجوع في أعلى يسار شاشة التفاصيل للعودة إلى القائمة."
     },
     {
       "source": "先頭のOS強制指定がコメントになっていることを確認します。STEP 09と同じく、Monacaの端末選択で <code>iPhone 15</code>、<code>Pixel 8</code> を選び、それぞれ <code>Reload</code> を押して一覧・詳細・戻るを比べます。",
@@ -1203,8 +1203,8 @@
       "translation": "إصدار رابط الاستيراد والتسليم"
     },
     {
-      "source": "コードは変えません。STEP 18で確かめた自分の好きなものノートを、公開URLで提出します。Monaca系の課題は、自分のプロジェクトを公開し、発行されたURLを先生に渡して提出します。通常版MonacaのFreeプランでは、プロジェクトをZIPなどのファイルに書き出せないので、ファイルではなくURLで渡します。",
-      "translation": "لا نغيّر الشيفرة في هذه الخطوة. سلّم دفتر المفضلات الذي تحققت منه في STEP 18 باستخدام رابط استيراده. لتسليم واجبات Monaca، انشر مشروعك الخاص وسلّم الرابط الصادر إلى المعلم. لا تتيح خطة Free للنسخة القياسية من Monaca تصدير المشروع على هيئة ملف ZIP أو ملف بتنسيق آخر، لذا سلّمه برابط بدل الملف."
+      "source": "Monaca クラウド IDEで自分の好きなものノートを公開し、発行されたURLを先生が案内する提出先へ貼り付けます。通常版MonacaのFreeプランではプロジェクトをZIPに書き出せないため、先生はこのURLから作品を取り込みます。",
+      "translation": "انشر دفتر المفضلات الخاص بك في Monaca クラウド IDE (بيئة التطوير السحابية في Monaca)، والصق الرابط الصادر في المكان الذي يحدده المعلم للتسليم. لا تتيح خطة Free في النسخة العادية من Monaca تصدير المشروع بصيغة ZIP، لذلك يستورد المعلم عملك من هذا الرابط."
     },
     {
       "source": "編集したファイルを、すべて保存します。保存していない変更は、相手へ渡りません。",

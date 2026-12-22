@@ -388,7 +388,7 @@
     },
     {
       "source": "ホットリロードで自分の一言と文字サイズが反映され、全文が読めた。",
-      "translation": "After hot reload, I could see my message at the new text size and read it to the end."
+      "translation": "After hot reload, your message is displayed at the new text size and can be read in full."
     },
     {
       "source": "STEP 04 · コマ8",
@@ -408,7 +408,7 @@
     },
     {
       "source": "自分の一言と文字サイズを控え、アプリの実行を終了した。",
-      "translation": "I noted down my message and text size and stopped the app."
+      "translation": "Your message and text size have been noted down, and the app is stopped."
     },
     {
       "source": "STEP 05 · コマ9",
@@ -600,7 +600,7 @@
     },
     {
       "source": "自分で付けた習慣名が、ホットリスタート後のカードに表示された。",
-      "translation": "After hot restart, the card displayed the name I chose for the habit."
+      "translation": "After hot restart, the card displays the name you chose for the habit."
     },
     {
       "source": "STEP 10 · コマ10",
@@ -788,7 +788,7 @@
     },
     {
       "source": "自分で決めた目標回数で上限に達し、1つ戻すとカードの回数と合計が1ずつ減った。",
-      "translation": "I reached the limit at the goal count I chose. When I undid one stamp, the count on the card and the total each decreased by one."
+      "translation": "The count reaches the limit at the goal you set. Undoing one stamp reduces both the count on the card and the total by one."
     },
     {
       "source": "STEP 15 · コマ11",

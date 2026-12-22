@@ -1208,7 +1208,7 @@
     },
     {
       "source": "自分のソースを開き、提出したアプリのどこにアレンジが表れているかを振り返ります。<code>createInitialHabits</code>の題材、<code>Text</code>の案内、<code>ThemeData</code>の配色、<code>StampMarks</code>の色、<code>Padding</code>や<code>SizedBox</code>の余白を、自分の目的に合わせて変えられます。",
-      "translation": "Abre tu código fuente e identifica dónde se ven tus cambios en la aplicación que entregaste. Puedes cambiar el tema en <code>createInitialHabits</code>, las indicaciones en <code>Text</code>, los colores en <code>ThemeData</code>, los colores en <code>StampMarks</code> y los márgenes en <code>Padding</code> o <code>SizedBox</code> según tu propio objetivo."
+      "translation": "Abre tu código fuente e identifica dónde se ven tus cambios en la aplicación que entregaste. Puedes cambiar el tema en <code>createInitialHabits</code>, las indicaciones en <code>Text</code>, los colores en <code>ThemeData</code>, los colores en <code>StampMarks</code> y el espacio interior con <code>Padding</code> y la separación entre elementos con <code>SizedBox</code> según tu propio objetivo."
     },
     {
       "source": "追加で直す場合も、ソース保存→解析→APK作成→そのAPKの操作確認という順番を保ちます。提出後にファイルを差し替える場合は、教員の提出ルールに従います。",

@@ -160,7 +160,7 @@
     },
     {
       "source": "使うプロジェクトは <code>M01OshiList</code> です。各STEPのコードは、前のSTEPのコードから変える箇所だけを載せています。本文の順に作業し、各STEPの確認欄で結果を確かめます。授業を休んだなどで途中から合流するときは、先生に伝えて、前のSTEPまでのコードを受け取ってから進みます。",
-      "translation": "使用的项目是 <code>M01OshiList</code>。各 STEP 的代码只列出相对上一个 STEP 的代码需要改动的地方。按正文的顺序操作，在每个 STEP 的检查栏中确认结果。如果因为缺课等原因要中途加入，请告诉老师，拿到截至上一个 STEP 的代码后再继续。"
+      "translation": "使用的项目是 <code>M01OshiList</code>。各 STEP 的代码只列出相对上一个 STEP 的代码需要改动的地方。按正文的顺序操作，在每个 STEP 的确认栏中确认结果。如果因为缺课等原因要中途加入，请告诉老师，拿到截至上一个 STEP 的代码后再继续。"
     },
     {
       "source": "コマ",
@@ -636,7 +636,7 @@
     },
     {
       "source": "<code>www/js/app.js</code> の3行目、<code>// ons.platform.select(\"android\");</code> の1行を、次のように置き換えます。先頭の <code>//</code> を消し、この行を有効にします。上の2行のコメントは残します。保存して<strong>プレビュー全体を再読み込み</strong>します。",
-      "translation": "把 <code>www/js/app.js</code> 第3行的 <code>// ons.platform.select(\"android\");</code> 这1行，按下面这样替换。删掉开头的 <code>//</code>，让这一行生效。上面2行注释保留。保存后<strong>重新加载整个预览</strong>。"
+      "translation": "把 <code>www/js/app.js</code> 第3行的 <code>// ons.platform.select(\"android\");</code> 这1行，按下面这样替换。删掉开头的 <code>//</code>，让这一行生效。上面2行注释保留。保存后<strong>重新加载整个「プレビュー」（预览）</strong>。"
     },
     {
       "source": "www/js/app.js · 置き換え · // ons.platform.select(\"android\"); の1行",
