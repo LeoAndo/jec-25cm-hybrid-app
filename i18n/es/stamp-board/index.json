@@ -47,8 +47,8 @@
       "translation": "03 Guarda y haz hot reload"
     },
     {
-      "source": "04 文字と大きさをアレンジする",
-      "translation": "04 Personaliza el texto y el tamaño"
+      "source": "04 変更を控えて実行を終える",
+      "translation": "04 Anota tus cambios y detén la ejecución"
     },
     {
       "source": "コマ9 · STEP 05〜09",
@@ -59,16 +59,16 @@
       "translation": "05 Convierte un hábito en una tarjeta"
     },
     {
-      "source": "06 余白と縦横の並びを読む",
-      "translation": "06 Lee los márgenes y la disposición vertical y horizontal"
+      "source": "06 カードの並びを読み、余白を変える",
+      "translation": "06 Examina la disposición de la tarjeta y cambia los espacios"
     },
     {
       "source": "07 データから一覧を作る",
       "translation": "07 Crea una lista a partir de datos"
     },
     {
-      "source": "08 配色と表示をそろえる",
-      "translation": "08 Unifica los colores y la visualización"
+      "source": "08 一覧の配色と表示を読み取る",
+      "translation": "08 Identifica qué determina los colores y la apariencia de la lista"
     },
     {
       "source": "09 カードの題材をアレンジする",
@@ -79,16 +79,16 @@
       "translation": "Clase 10 · STEP 10〜14"
     },
     {
-      "source": "10 回数と画面の関係を読む",
-      "translation": "10 Lee la relación entre el conteo y la pantalla"
+      "source": "10 回数を変えて一覧の表示を確かめる",
+      "translation": "10 Cambia el conteo y comprueba cómo se muestra en la lista"
     },
     {
       "source": "11 setStateでスタンプを増やす",
       "translation": "11 Aumenta los sellos con setState"
     },
     {
-      "source": "12 合計とマークを値から作る",
-      "translation": "12 Crea el total y las marcas a partir de valores"
+      "source": "12 スタンプを押して合計とマークを確かめる",
+      "translation": "12 Pon sellos y comprueba el total y las marcas"
     },
     {
       "source": "13 上限と戻す操作を確かめる",
@@ -111,8 +111,8 @@
       "translation": "16 Abre los detalles con Navigator"
     },
     {
-      "source": "17 受け取った習慣を表示する",
-      "translation": "17 Muestra el hábito recibido"
+      "source": "17 詳細に表示された習慣を確かめる",
+      "translation": "17 Comprueba qué hábito aparece en la pantalla de detalles"
     },
     {
       "source": "18 一覧と詳細を通して確かめる",
@@ -151,8 +151,8 @@
       "translation": "El proyecto que se crea en esta unidad es <code>F01StampBoard</code>. Solo con este libro de texto, puedes avanzar desde la creación de un nuevo proyecto hasta la ejecución de la lista, los sellos y los detalles. Léelo comparándolo con tus conocimientos de Fundamentos web y Java/Swift."
     },
     {
-      "source": "各STEPのコードは、前のSTEPのコードから変える箇所だけを載せています。前から順に、本文が示す場所を書き換えて進みます。授業を休んだなどで途中から合流するときは、先生に伝えて、前のSTEPまでのコードを受け取ってから進みます。",
-      "translation": "El código de cada STEP muestra solo las partes que cambian respecto al código del STEP anterior. Avanza en orden desde el principio y modifica los lugares que indica el texto. Si te incorporas a mitad de camino, por ejemplo porque faltaste a una clase, avísale a tu docente y recibe el código hasta el STEP anterior antes de continuar."
+      "source": "各STEPのコードは、前のSTEPのコードから変える箇所だけを載せています。本文の順に作業し、各STEPの確認欄で結果を確かめます。授業を休んだなどで途中から合流するときは、先生に伝えて、前のSTEPまでのコードを受け取ってから進みます。",
+      "translation": "El código de cada STEP muestra solo las partes que cambian respecto al código del STEP anterior. Sigue las instrucciones en orden y comprueba el resultado en la casilla de verificación de cada STEP. Si te incorporas a mitad de camino, por ejemplo porque faltaste a una clase, avísale a tu docente y recibe el código hasta el STEP anterior antes de continuar."
     },
     {
       "source": "STEP 00 · コマ8",
@@ -367,8 +367,8 @@
       "translation": "Este es un ejemplo después del cambio. Si ves tu propia frase en el iPhone, el hot reload aplicó el cambio."
     },
     {
-      "source": "今度は<code>fontSize</code>を28から30に変え、もう一度①をクリックして文字が大きくなることを確かめます。",
-      "translation": "Ahora cambia <code>fontSize</code> de 28 a 30, vuelve a hacer clic en ① y comprueba que el texto se vea más grande."
+      "source": "<code>fontSize</code>を28から30に変え、もう一度①をクリックします。iPhoneで文字が大きくなり、自分の一言が最後まで読めるか確かめます。読みにくければ数値を調整し、①で反映します。",
+      "translation": "Cambia <code>fontSize</code> de 28 a 30 y vuelve a hacer clic en ①. Comprueba en el iPhone que el texto se vea más grande y que puedas leer todo tu mensaje. Si cuesta leerlo, ajusta el valor y haz clic en ① para aplicarlo."
     },
     {
       "source": "後のSTEPで<code>main</code>や状態の初期値を変えたときは、保存してから円形の矢印をクリックします。",
@@ -379,68 +379,36 @@
       "translation": "Si no encuentras la barra de herramientas mientras se ejecuta la aplicación, abre <code>View &gt; Command Palette…</code> (表示 → コマンド パレット…) y elige <code>Flutter: Hot Reload</code> para aplicar los cambios, <code>Flutter: Hot Restart</code> para volver al estado inicial o <code>Debug: Stop</code> para detener la ejecución."
     },
     {
-      "source": "エラーが出たら<code>View &gt; Problems</code>（表示 → 問題）で最初のエラーを開き、閉じ括弧とカンマを確かめます。STEP 04へ続くので、アプリは実行したままにします。",
-      "translation": "Si aparece un error, abre <code>View &gt; Problems</code> (表示 → 問題), selecciona el primer error y revisa los paréntesis de cierre y las comas. Deja la aplicación en ejecución para continuar con el STEP 04."
+      "source": "エラーが出たら<code>View &gt; Problems</code>（表示 → 問題）で最初のエラーを開き、閉じ括弧とカンマを確かめます。",
+      "translation": "Si aparece un error, abre <code>View &gt; Problems</code> (表示 → 問題), selecciona el primer error y revisa los paréntesis de cierre y las comas."
     },
     {
       "source": "変更する文字とサイズはSwiftのラベル設定と同じ目的です。FlutterではWidgetを記述し直して再表示します。ホットリロードは保存したコードを実行中のアプリへ反映する機能で、ソースを端末内へ永続保存する機能ではありません。",
       "translation": "El texto y el tamaño que cambias tienen el mismo propósito que la configuración de etiquetas en Swift. En Flutter, vuelves a describir el widget para mostrarlo de nuevo. El hot reload es una función para aplicar el código guardado a la aplicación en ejecución, no una función para almacenar permanentemente el código fuente dentro del dispositivo."
     },
     {
-      "source": "文字とサイズを変え、ホットリロードで結果を確認できた。",
-      "translation": "Cambié el texto y el tamaño, y pude verificar el resultado con hot reload."
+      "source": "ホットリロードで自分の一言と文字サイズが反映され、全文が読めた。",
+      "translation": "Después del hot reload pude ver mi mensaje con el nuevo tamaño de letra y leerlo completo."
     },
     {
       "source": "STEP 04 · コマ8",
       "translation": "STEP 04 · Clase 8"
     },
     {
-      "source": "文字と大きさをアレンジする",
-      "translation": "Personaliza el texto y el tamaño"
+      "source": "変更を控えて実行を終える",
+      "translation": "Anota tus cambios y detén la ejecución"
     },
     {
-      "source": "コードは変えません。STEP 02で書いたコードが、第8コマ終了時の基準です。",
-      "translation": "Este STEP no tiene cambios de código. El código que escribiste en el STEP 02 es la referencia al final de la clase 8."
+      "source": "次のコマでも自分が変えた行を見つけられるように、<code>lib/main.dart</code>の<code>Text</code>に書いた一言と、<code>fontSize</code>の値を控えておきます。",
+      "translation": "Anota el mensaje que escribiste en <code>Text</code> y el valor de <code>fontSize</code> en <code>lib/main.dart</code> para que puedas encontrar la línea que cambiaste en la próxima clase."
     },
     {
-      "source": "最後に、表示する一言と文字の大きさを自分の題材へ変えます。「毎日必ず」より「できたときに少し」のように、自分が使いやすい文でも構いません。",
-      "translation": "Por último, cambia el mensaje mostrado y el tamaño del texto para que coincidan con tu propio tema. Puede ser una frase que te resulte cómoda de usar, como 「できたときに少し」 (Un poco cuando pueda) en lugar de 「毎日必ず」 (Todos los días sin falta)."
+      "source": "Xcodeでアプリの実行を終えるときと同じように、Visual Studio Codeのデバッグツールバーで四角（<code>Stop</code>）をクリックします。次のコマは、保存した自分のプロジェクトから始めます。",
+      "translation": "Igual que cuando detienes una aplicación en Xcode, haz clic en el cuadrado (<code>Stop</code>) de la barra de herramientas de depuración de Visual Studio Code. En la próxima clase empezarás con tu propio proyecto guardado."
     },
     {
-      "source": "場所",
-      "translation": "Ubicación"
-    },
-    {
-      "source": "変わること",
-      "translation": "Qué cambia"
-    },
-    {
-      "source": "<code>Text</code>の文字列",
-      "translation": "Cadena de texto en <code>Text</code>"
-    },
-    {
-      "source": "画面中央の一言。",
-      "translation": "Un mensaje en el centro de la pantalla."
-    },
-    {
-      "source": "<code>TextStyle</code>の<code>fontSize</code>",
-      "translation": "<code>fontSize</code> de <code>TextStyle</code>"
-    },
-    {
-      "source": "文字の大きさ。",
-      "translation": "El tamaño del texto."
-    },
-    {
-      "source": "保存し、ホットリロードして、全文が読めるか確認します。次回の合流のため、変えた文字・数値を控えておきます。",
-      "translation": "Guarda, haz hot reload y verifica que se pueda leer el texto completo. Anota el texto y los números que modificaste para poder retomarlo en la siguiente clase."
-    },
-    {
-      "source": "Web基礎では既存要素へ<code>textContent</code>を設定しました。Flutterでは表示する<code>Text</code>を返します。同じ「文字を変える」操作でも、画面の指定方法が違います。",
-      "translation": "En Fundamentos web, establecías <code>textContent</code> en un elemento existente. En Flutter, devuelves el <code>Text</code> que deseas mostrar. Aunque se trate de la misma operación de “cambiar el texto”, la forma de especificar la pantalla es diferente."
-    },
-    {
-      "source": "変更した場所と、画面の変化を確認した。",
-      "translation": "Verifiqué los lugares modificados y los cambios en la pantalla."
+      "source": "自分の一言と文字サイズを控え、アプリの実行を終了した。",
+      "translation": "Anoté mi mensaje y el tamaño de letra y detuve la ejecución de la aplicación."
     },
     {
       "source": "STEP 05 · コマ9",
@@ -455,8 +423,8 @@
       "translation": "Abre el mismo <code>F01StampBoard</code> en Visual Studio Code. Sigue las <a1>capturas del STEP 01</a1> para elegir el iPhone y ejecutar la aplicación. La pantalla inicial de hoy tiene un <code>Text</code> en el centro. En este STEP, reemplaza el <code>child</code> de <code>Center</code> por un <code>Card</code> y reúne el nombre del hábito, la marca y el conteo en una sola tarjeta."
     },
     {
-      "source": "<code>lib/main.dart</code>で、<code>child: Center(</code>の下にある、<code>child: Text(</code>で始まる1行（赤い行）を消し、同じ場所に緑の行を足します。赤い行は、STEP 04で文字や大きさを変えた行です。枠の中の文字と違っていても、その1行を消します。",
-      "translation": "En <code>lib/main.dart</code>, borra la línea que empieza con <code>child: Text(</code> (la línea roja), debajo de <code>child: Center(</code>, y agrega las líneas verdes en el mismo lugar. La línea roja es la línea en la que cambiaste el texto o el tamaño en el STEP 04. Aunque sea distinta del texto del recuadro, borra esa línea."
+      "source": "<code>lib/main.dart</code>で、<code>child: Center(</code>の下にある、<code>child: Text(</code>で始まる1行（赤い行）を消し、同じ場所に緑の行を足します。赤い行は、STEP 03で文字と大きさを変えた行です。枠の中の文字と違っていても、その1行を消します。",
+      "translation": "En <code>lib/main.dart</code>, borra la línea que empieza con <code>child: Text(</code> (la línea roja), debajo de <code>child: Center(</code>, y agrega las líneas verdes en el mismo lugar. La línea roja es la línea en la que cambiaste el texto y el tamaño en el STEP 03. Aunque sea distinta del texto del recuadro, borra esa línea."
     },
     {
       "source": "<code>Card</code>の中に<code>Padding</code>、さらに<code>Column</code>を置きます。<code>children</code>の角括弧の中へ<code>Text</code>、<code>SizedBox</code>、<code>Icon</code>を順番に並べます。今回は回数を変える処理をまだ付けないため、0 / 5 回のままです。",
@@ -479,12 +447,12 @@
       "translation": "STEP 06 · Clase 9"
     },
     {
-      "source": "余白と縦横の並びを読む",
-      "translation": "Lee los márgenes y la disposición vertical y horizontal"
+      "source": "カードの並びを読み、余白を変える",
+      "translation": "Examina la disposición de la tarjeta y cambia los espacios"
     },
     {
-      "source": "コードは変えません。STEP 05で書いたカードのコードを読み、余白の値を自分で変えて確かめます。",
-      "translation": "Este STEP no tiene cambios de código. Lee el código de la tarjeta que escribiste en el STEP 05 y cambia por tu cuenta los valores de los márgenes para comprobar el efecto."
+      "source": "iPhoneに表示したカードと<code>lib/main.dart</code>を見比べ、どの値がカードの内側の余白や部品どうしの間隔を決めているか確かめます。",
+      "translation": "Compara la tarjeta que ves en el iPhone con <code>lib/main.dart</code>. Comprueba qué valores determinan el espacio interior de la tarjeta y la separación entre sus componentes."
     },
     {
       "source": "<code>Column</code>は縦、<code>Row</code>は横に<code>children</code>を並べます。<code>Column</code>の<code>mainAxisSize: MainAxisSize.min</code>は主軸方向を必要な大きさに絞り、<code>crossAxisAlignment: CrossAxisAlignment.start</code>は横方向の開始側へ寄せます。型名を省略したdot shorthandは使いません。",
@@ -555,12 +523,12 @@
       "translation": "STEP 08 · Clase 9"
     },
     {
-      "source": "配色と表示をそろえる",
-      "translation": "Unifica los colores y la visualización"
+      "source": "一覧の配色と表示を読み取る",
+      "translation": "Identifica qué determina los colores y la apariencia de la lista"
     },
     {
-      "source": "コードは変えません。STEP 07で書いたコードのうち、配色と表示を決めている部分を読みます。",
-      "translation": "Este STEP no tiene cambios de código. Lee las partes del código que escribiste en el STEP 07 que definen los colores y la visualización."
+      "source": "iPhoneに表示した一覧と<code>lib/main.dart</code>を見比べます。画面の背景、カードの背景、合計欄の角を決めている箇所を探しましょう。",
+      "translation": "Compara la lista del iPhone con <code>lib/main.dart</code>. Busca las partes que determinan el fondo de la pantalla, el fondo de las tarjetas y la forma de las esquinas del recuadro del total."
     },
     {
       "source": "画面全体の配色を<code>StampApp</code>で指定します。<code>MaterialApp</code>の<code>theme</code>に<code>ThemeData</code>、<code>colorScheme</code>に<code>ColorScheme.fromSeed</code>を渡し、<code>seedColor</code>で基準の色を決めます。<code>Color(0xFF287A70)</code>の<code>FF</code>は不透明度、続く6桁はRGBです。",
@@ -595,12 +563,12 @@
       "translation": "Personaliza el tema de las tarjetas"
     },
     {
-      "source": "コードは変えません。STEP 07で書いたコードが、第9コマ終了時の基準です。",
-      "translation": "Este STEP no tiene cambios de código. El código que escribiste en el STEP 07 es la referencia al final de la clase 9."
-    },
-    {
       "source": "3件の名前と理由を、自分が使いたい題材へ変えます。学習でも、休憩でも、架空の習慣でも構いません。<code>Habit</code>を1つ増やす場合は同じ形でリストへ加えます。",
       "translation": "Cambia los nombres y las razones de los 3 elementos por un tema que quieras usar. Pueden ser estudios, descansos o hábitos ficticios. Si deseas agregar un <code>Habit</code> más, añádelo a la lista con el mismo formato."
+    },
+    {
+      "source": "場所",
+      "translation": "Ubicación"
     },
     {
       "source": "確認すること",
@@ -611,8 +579,8 @@
       "translation": "<code>name</code> y <code>reason</code> de <code>Habit</code>"
     },
     {
-      "source": "カードに自分の名前が出る。理由は次の詳細画面で使うため空にしない。",
-      "translation": "Los nombres propios aparecen en las tarjetas. No dejes la razón vacía, ya que se usará en la siguiente pantalla de detalles."
+      "source": "カードに自分で付けた習慣名が出る。理由は次の詳細画面で使うため空にしない。",
+      "translation": "En la tarjeta aparece el nombre que elegiste para el hábito. Escribe también la razón, porque se usará después en la pantalla de detalles."
     },
     {
       "source": "文字が読みやすい配色。",
@@ -631,24 +599,20 @@
       "translation": "Cambiar la visualización modificando los valores de los datos es igual que con un modelo de Java. Como Dart usa argumentos con nombre, puedes leer <code>name</code> y <code>reason</code> sin confundirlos. Personaliza con los valores y la decoración existentes, sin agregar nuevas API."
     },
     {
-      "source": "題材と配色を変え、どの値が画面へ出るか確認した。",
-      "translation": "Cambié el tema y los colores, y verifiqué qué valores aparecen en la pantalla."
+      "source": "自分で付けた習慣名が、ホットリスタート後のカードに表示された。",
+      "translation": "Después del hot restart, la tarjeta mostró el nombre que elegí para el hábito."
     },
     {
       "source": "STEP 10 · コマ10",
       "translation": "STEP 10 · Clase 10"
     },
     {
-      "source": "回数と画面の関係を読む",
-      "translation": "Lee la relación entre el conteo y la pantalla"
+      "source": "回数を変えて一覧の表示を確かめる",
+      "translation": "Cambia el conteo y comprueba cómo se muestra en la lista"
     },
     {
-      "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、<a1>STEP 01の写真</a1>と同じ手順で実行します。今日の開始画面は3件の静的な一覧です。今日は「現在の回数から表示する」という宣言的UIの使い方を操作で確かめます。",
-      "translation": "Abre <code>F01StampBoard</code> en Visual Studio Code y ejecuta la aplicación siguiendo las <a1>capturas del STEP 01</a1>. La pantalla inicial de hoy es una lista estática de tres elementos. Hoy vas a interactuar con la aplicación para comprobar cómo la UI declarativa determina qué mostrar a partir del conteo actual."
-    },
-    {
-      "source": "このSTEPでは、コードは変えません。STEP 09までのコードで、回数がどの表示につながっているかを読みます。",
-      "translation": "Este STEP no tiene cambios de código. Con el código hasta el STEP 09, lee con qué partes de la visualización se conecta el conteo."
+      "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、<a1>STEP 01の写真</a1>と同じ手順で実行します。前のコマで作った習慣が一覧に並ぶことを確かめます。今日は「現在の回数から表示する」という宣言的UIの使い方を操作で確かめます。",
+      "translation": "Abre <code>F01StampBoard</code> en Visual Studio Code y ejecuta la aplicación siguiendo las <a1>capturas del STEP 01</a1>. Comprueba que en la lista aparezcan los hábitos que creaste en la clase anterior. Hoy vas a interactuar con la aplicación para comprobar cómo la UI declarativa determina qué mostrar a partir del conteo actual."
     },
     {
       "source": "<code>Habit</code>の<code>count</code>、合計<code>total</code>、<code>StampMarks</code>の<code>count</code>がどうつながるかを先に読みます。数値・マーク・達成メッセージを別々に記憶せず、<code>count</code>を基準に計算します。初期データの<code>count</code>を一時的に1へ変えてホットリスタートし、複数の表示が同時に変わることを確かめ、0へ戻します。",
@@ -719,12 +683,12 @@
       "translation": "STEP 12 · Clase 10"
     },
     {
-      "source": "合計とマークを値から作る",
-      "translation": "Crea el total y las marcas a partir de valores"
+      "source": "スタンプを押して合計とマークを確かめる",
+      "translation": "Pon sellos y comprueba el total y las marcas"
     },
     {
-      "source": "コードは変えません。STEP 07で書いた、合計を数える<code>for</code>と<code>StampMarks</code>を読みます。",
-      "translation": "Este STEP no tiene cambios de código. Lee el <code>for</code> que cuenta el total y <code>StampMarks</code>, que escribiste en el STEP 07."
+      "source": "<code>lib/main.dart</code>で、各カードの<code>count</code>から合計とマークを表示する箇所を探します。",
+      "translation": "En <code>lib/main.dart</code>, busca dónde se usa el <code>count</code> de cada tarjeta para mostrar el total y las marcas."
     },
     {
       "source": "<code>build</code>の最初で<code>total</code>を0にし、<code>for</code>で全件の<code>count</code>を足します。合計を別の状態として持たないため、戻す操作でも合計の更新忘れが起こりにくくなります。",
@@ -739,8 +703,8 @@
       "translation": "Con la misma condición también se cambia el color, y <code>Wrap</code> pasa a la siguiente línea si el ancho no es suficiente. El objetivo <code>stampGoal</code> se coloca en un solo lugar al inicio del archivo, de modo que la cantidad de marcas, el límite y la cantidad restante hagan referencia al mismo objetivo. La cantidad restante es <code>stampGoal</code> - <code>habit.count</code>."
     },
     {
-      "source": "別々のカードを1回ずつ押し、合計が2、各カードは1になることを確認します。",
-      "translation": "Presiona una vez tarjetas distintas y confirma que el total sea 2 y cada tarjeta tenga 1."
+      "source": "2枚のカードを選びます。上限に達したカードは先に「1つ戻す」を押しておきます。それぞれのカードで「スタンプを押す」を1回押します。両方のカードで回数が1ずつ増え、丸が1つずつチェックに変わり、一覧の合計が2増えることを確かめます。",
+      "translation": "Elige dos tarjetas. Si alguna ya alcanzó el límite, presiona primero «1つ戻す» (Deshacer uno) en esa tarjeta. Luego presiona «スタンプを押す» (Poner sello) una vez en cada tarjeta. Comprueba que el conteo de cada tarjeta aumente en uno, que un círculo de cada tarjeta se convierta en una marca de verificación y que el total de la lista aumente en dos."
     },
     {
       "source": "合計の計算はJavaの拡張<code>for</code>と同じです。違うのは、Flutterでは<code>build</code>のたびに現在の一覧から算出し、その結果を<code>Text</code>へ渡すことです。<code>StampMarks</code>は状態を所有せず、受け取った値の表示だけを担当します。",
@@ -759,16 +723,16 @@
       "translation": "Verifica el límite y la operación de deshacer"
     },
     {
-      "source": "コードは変えません。STEP 11で付けたボタンと<code>changeStamp</code>の範囲の確認を、操作して確かめます。",
-      "translation": "Este STEP no tiene cambios de código. Comprueba, usando la aplicación, los botones que agregaste en el STEP 11 y la verificación de rango de <code>changeStamp</code>."
+      "source": "1枚のカードで回数を増減し、上限と0回でどちらのボタンが押せるか確かめます。",
+      "translation": "Aumenta y disminuye el conteo en una tarjeta. Comprueba qué botón puedes presionar cuando el conteo alcanza el límite y cuando llega a cero."
     },
     {
       "source": "回数は0〜<code>stampGoal</code>に収めます。ボタン側では、上限なら<code>onPressed</code>を<code>null</code>にして押せない表示にし、関数側でも範囲外なら<code>return</code>します。表示の無効化とデータの範囲確認を両方置きます。",
       "translation": "El conteo se mantiene entre 0 y <code>stampGoal</code>. En el botón, si alcanza el límite, se establece <code>onPressed</code> en <code>null</code> para mostrarlo deshabilitado; y en la función, si está fuera de rango, se ejecuta <code>return</code>. Se aplican ambas medidas: deshabilitar la visualización y validar el rango de los datos."
     },
     {
-      "source": "1件のスタンプを押すボタンを5回押し、達成の文が出て、そのボタンが無効になることを確認します。",
-      "translation": "Presiona el botón 「スタンプを押す」 (Poner sello) de un elemento 5 veces y verifica que aparezca el mensaje de logro y que el botón quede deshabilitado."
+      "source": "表示が5回になるまで「スタンプを押す」を押し、達成の文が出て、そのボタンが無効になることを確認します。",
+      "translation": "Presiona «スタンプを押す» (Poner sello) hasta que el conteo muestre 5. Comprueba que aparezca el mensaje de logro y que ese botón quede deshabilitado."
     },
     {
       "source": "1つ戻して4回にし、スタンプを押すボタンがまた使えることを確認します。",
@@ -807,10 +771,6 @@
       "translation": "Personaliza el conteo y la apariencia"
     },
     {
-      "source": "コードは変えません。STEP 11まで書いたコードが、第10コマ終了時の基準です。",
-      "translation": "Este STEP no tiene cambios de código. El código que escribiste hasta el STEP 11 es la referencia al final de la clase 10."
-    },
-    {
       "source": "ファイル先頭の<code>stampGoal</code>を5から3や7へ変え、上限・マークの数・残り回数・達成の文がそろうことを確認します。目標を減らす前には回数を0へ戻すか、ホットリスタートします。ホットリロードでは回数が残るため、5回のまま目標を3にすると「5 / 3 回 · あと-2回」と出ます。1つ戻すは押せる表示ですが、<code>changeStamp</code>が目標を超える次の回数を受け付けないため、押しても変わりません。そのときはホットリスタートで0へ戻します。",
       "translation": "Cambia <code>stampGoal</code> al inicio del archivo de 5 a 3 o 7, y confirma que el límite, la cantidad de marcas, la cantidad restante y el mensaje de logro coincidan. Antes de reducir el objetivo, vuelve el conteo a 0 o haz hot restart. Como el hot reload mantiene el conteo, si dejas 5 y bajas el objetivo a 3, aparecerá 「5 / 3 回 · あと-2回」 (5 / 3 veces · faltan -2 veces). El botón 「1つ戻す」 (Deshacer uno) parece habilitado, pero como <code>changeStamp</code> no acepta un nuevo conteo que supere el objetivo, no cambiará nada al presionarlo. En ese caso, haz hot restart para volver a 0."
     },
@@ -827,8 +787,8 @@
       "translation": "Tiene el mismo propósito que un valor de referencia constante en Java. El <code>const</code> de Dart es un valor fijado en tiempo de compilación y gestiona la cantidad objetivo de esta ocasión en un solo lugar. En lugar de agregar una nueva funcionalidad, personalizas los números y la decoración existentes."
     },
     {
-      "source": "目標と配色を変えても、上限・取消し・合計がそろった。",
-      "translation": "Incluso al cambiar el objetivo y los colores, el límite, la cancelación y el total coincidieron."
+      "source": "自分で決めた目標回数で上限に達し、1つ戻すとカードの回数と合計が1ずつ減った。",
+      "translation": "Alcancé el límite en la cantidad objetivo que elegí. Al deshacer un sello, el conteo de la tarjeta y el total disminuyeron en uno cada uno."
     },
     {
       "source": "STEP 15 · コマ11",
@@ -843,12 +803,8 @@
       "translation": "Abre <code>F01StampBoard</code> en Visual Studio Code y ejecuta la aplicación siguiendo las <a1>capturas del STEP 01</a1>. En la lista inicial de hoy ya puedes aumentar y disminuir el conteo de sellos. Hoy haremos que se pueda leer 「続けたい理由」 (Razón para continuar) en otra pantalla."
     },
     {
-      "source": "このSTEPでは、コードは変えません。詳細へ渡す<code>Habit</code>の項目を、STEP 14までのコードで確かめます。",
-      "translation": "Este STEP no tiene cambios de código. Con el código hasta el STEP 14, verifica los campos de <code>Habit</code> que se pasarán a los detalles."
-    },
-    {
-      "source": "詳細へ渡すのは選んだ<code>Habit</code>です。名前だけでなく<code>reason</code>と<code>count</code>も1つの値として渡せるため、同じ内容をもう一度検索する必要がありません。詳細では編集せず、スタンプの操作は一覧へ戻って行います。",
-      "translation": "Lo que se pasa a los detalles es el <code>Habit</code> seleccionado. Dado que no solo el nombre sino también <code>reason</code> y <code>count</code> se pueden pasar como un único valor, no es necesario volver a buscar el mismo contenido. En los detalles no se edita nada; las operaciones con los sellos se realizan volviendo a la lista."
+      "source": "<code>lib/main.dart</code>で習慣を1件選び、<code>Habit</code>の名前・理由・回数を確かめます。詳細画面にはこの<code>Habit</code>を渡します。名前だけでなく<code>reason</code>と<code>count</code>も1つの値として渡せるため、同じ内容をもう一度検索する必要がありません。詳細では編集せず、スタンプの操作は一覧へ戻って行います。",
+      "translation": "En <code>lib/main.dart</code>, elige un hábito y comprueba el nombre, la razón y el conteo de su <code>Habit</code>. Pasa ese <code>Habit</code> a la pantalla de detalles. El nombre, <code>reason</code> y <code>count</code> se pasan juntos como un solo valor, así que no hace falta volver a buscar los mismos datos. En la pantalla de detalles no se edita el hábito. Vuelve a la lista para poner o deshacer sellos."
     },
     {
       "source": "まず名前と<code>reason</code>を読み比べ、空の理由があれば記入します。個人的な内容を公開する必要はなく、架空の習慣でも構いません。クリック処理を増やす前に、表示に必要なデータが<code>Habit</code>へそろっていることを確認します。",
@@ -919,12 +875,12 @@
       "translation": "STEP 17 · Clase 11"
     },
     {
-      "source": "受け取った習慣を表示する",
-      "translation": "Muestra el hábito recibido"
+      "source": "詳細に表示された習慣を確かめる",
+      "translation": "Comprueba qué hábito aparece en la pantalla de detalles"
     },
     {
-      "source": "コードは変えません。STEP 16でファイルの末尾に追加した<code>HabitDetailPage</code>を読みます。",
-      "translation": "Este STEP no tiene cambios de código. Lee <code>HabitDetailPage</code>, que agregaste al final del archivo en el STEP 16."
+      "source": "一覧で「詳しく見る」を押し、詳細に出た習慣の名前・回数・理由を、<code>lib/main.dart</code>の末尾にある<code>HabitDetailPage</code>と見比べます。",
+      "translation": "Presiona «詳しく見る» (Ver detalles) en la lista. Compara el nombre, el conteo y la razón del hábito que aparecen en la pantalla de detalles con <code>HabitDetailPage</code> al final de <code>lib/main.dart</code>."
     },
     {
       "source": "<code>HabitDetailPage</code>は受け取った<code>Habit</code>を表示するだけなので<code>StatelessWidget</code>です。<code>const HabitDetailPage({super.key, required this.habit})</code>で<code>habit</code>を必須にし、<code>final</code>フィールドへ保持します。",
@@ -939,16 +895,16 @@
       "translation": "Como la lista y los detalles usan el mismo <code>StampMarks</code>, la cantidad objetivo y los criterios de color se mantienen unificados. No se crea un nuevo estado de <code>count</code> para los detalles. Muestra directamente el <code>habit.count</code> recibido."
     },
     {
-      "source": "3件とも詳細を開き、理由の取り違えがないか、長文が読めるかを確かめます。",
-      "translation": "Abre los detalles de los 3 elementos y confirma que las razones no estén confundidas y que se puedan leer los textos largos."
+      "source": "ほかの習慣も順に詳細を開き、理由の取り違えがないか、長文が読めるかを確かめます。",
+      "translation": "Abre en orden la pantalla de detalles de los demás hábitos. Comprueba que cada uno muestre su propia razón y que se puedan leer los textos largos."
     },
     {
       "source": "Swiftの初期化時に値を受け取る形に対応します。Dartは<code>required</code> <code>this.habit</code>で必須引数と代入をまとめます。表示専用だから<code>StatelessWidget</code>を選び、更新を管理する<code>State</code>を余分に作りません。",
       "translation": "Corresponde a la forma en Swift de recibir valores durante la inicialización. Dart combina el parámetro obligatorio y la asignación en <code>required</code> <code>this.habit</code>. Al ser exclusivamente para visualización, se elige <code>StatelessWidget</code> y no se crea un <code>State</code> innecesario para gestionar actualizaciones."
     },
     {
-      "source": "3件の名前・回数・理由が正しく表示された。",
-      "translation": "Se mostraron correctamente el nombre, el conteo y la razón de los 3 elementos."
+      "source": "どの習慣でも、その習慣の名前・回数・理由が表示された。",
+      "translation": "Cada hábito mostró su propio nombre, conteo y razón."
     },
     {
       "source": "STEP 18 · コマ11",
@@ -959,24 +915,20 @@
       "translation": "Verifica la lista y los detalles de principio a fin"
     },
     {
-      "source": "コードは変えません。STEP 16まで書いたコードで確かめます。",
-      "translation": "Este STEP no tiene cambios de código. Verifica con el código que escribiste hasta el STEP 16."
+      "source": "自分のスタンプ帳で、一覧で変えた回数が詳細にも反映されるか、次の順で試します。",
+      "translation": "En tu propio tablero de sellos, sigue estos pasos para comprobar si el conteo que cambiaste en la lista también se actualiza en la pantalla de detalles."
     },
     {
-      "source": "最後に一覧と詳細を通して動かします。説明を読めるだけでなく、変更したデータが操作中も一致することを確かめます。",
-      "translation": "Por último, ejecuta la lista y los detalles de principio a fin. Además de poder leer las explicaciones, confirma que los datos modificados se mantengan consistentes durante el uso."
+      "source": "一覧の件数と合計が、自分の習慣リストと各カードの回数に合っていることを確かめます。",
+      "translation": "Comprueba que el número de elementos coincida con tu lista de hábitos y que el total sea la suma de los conteos de las tarjetas."
     },
     {
-      "source": "一覧で初期3件と合計0を確認します。",
-      "translation": "En la lista, confirma los 3 elementos iniciales y un total de 0."
+      "source": "1件を自分の目標回数まで増やし、「スタンプを押す」が無効になったら「1つ戻す」を押します。",
+      "translation": "Aumenta el conteo de un hábito hasta la cantidad objetivo que elegiste. Cuando se deshabilite «スタンプを押す» (Poner sello), presiona «1つ戻す» (Deshacer uno)."
     },
     {
-      "source": "1件を5回まで押し、上限を確認して1つ戻します。",
-      "translation": "Presiona un elemento hasta 5 veces, confirma el límite superior y luego deshaz uno."
-    },
-    {
-      "source": "詳しく見るで名前・4回・理由が合うことを確認します。",
-      "translation": "Con 「詳しく見る」 (Ver detalles), confirma que coincidan el nombre, las 4 veces y la razón."
+      "source": "「詳しく見る」を押し、名前と理由が選んだ習慣のもので、表示が目標より1回少ないことを確かめます。",
+      "translation": "Presiona «詳しく見る» (Ver detalles). Comprueba que el nombre y la razón sean los del hábito que elegiste y que el conteo mostrado sea uno menos que tu objetivo."
     },
     {
       "source": "戻って別のカードも操作し、合計と各回数の関係を確認します。",
@@ -1007,12 +959,12 @@
       "translation": "Verifica los lugares que puedes personalizar"
     },
     {
-      "source": "コードは変えません。STEP 16まで書いたコードが、<code>F01StampBoard</code>の完成版です。",
-      "translation": "Este STEP no tiene cambios de código. El código que escribiste hasta el STEP 16 es la versión terminada de <code>F01StampBoard</code>."
-    },
-    {
       "source": "仕上げに、自分の題材で使いやすいスタンプ帳にします。変更する場所は、ここまでに扱った範囲から選びます。",
       "translation": "Como toque final, haz que el tablero de sellos sea cómodo de usar con tu propio tema. Elige los lugares a modificar dentro del alcance cubierto hasta ahora."
+    },
+    {
+      "source": "変わること",
+      "translation": "Qué cambia"
     },
     {
       "source": "一覧の名前と詳細の理由。",

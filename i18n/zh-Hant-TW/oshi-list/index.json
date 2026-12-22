@@ -159,8 +159,8 @@
       "translation": "新的思路是 <strong>auto-styling</strong>。我們會確認這樣一種機制：從同一份 HTML 出發，自動選出符合各 OS 的元件外觀。陣列、事件和畫面切換，則與 Web 基礎、Android、iOS 比較著閱讀寫法。"
     },
     {
-      "source": "使うプロジェクトは <code>M01OshiList</code> です。各STEPのコードは、前のSTEPのコードから変える箇所だけを載せています。前から順に、本文が示す場所を書き換えて進みます。授業を休んだなどで途中から合流するときは、先生に伝えて、前のSTEPまでのコードを受け取ってから進みます。",
-      "translation": "使用的專案是 <code>M01OshiList</code>。各 STEP 的程式碼，只列出相對於上一個 STEP 的程式碼要修改的地方。請從頭依序改寫正文指出的位置來進行。如果因為缺課等原因從中途加入，請告訴老師，領取到上一個 STEP 為止的程式碼後再繼續。"
+      "source": "使うプロジェクトは <code>M01OshiList</code> です。各STEPのコードは、前のSTEPのコードから変える箇所だけを載せています。本文の順に作業し、各STEPの確認欄で結果を確かめます。授業を休んだなどで途中から合流するときは、先生に伝えて、前のSTEPまでのコードを受け取ってから進みます。",
+      "translation": "使用的專案是 <code>M01OshiList</code>。各 STEP 的程式碼，只列出相對於上一個 STEP 的程式碼需要修改的地方。請依照課文的順序操作，並用每個 STEP 的確認欄核對結果。如果因為缺課等原因而中途加入，請告訴老師，先取得到上一個 STEP 為止的程式碼，再繼續進行。"
     },
     {
       "source": "コマ",
@@ -327,8 +327,8 @@
       "translation": "用 CSS 調整卡片的邊距和顏色"
     },
     {
-      "source": "<code>www/css/style.css</code> には、STEP 00で書いたコメントの1行だけがあります。この中身を、次のコードですべて置き換えます。HTMLは変えません。",
-      "translation": "<code>www/css/style.css</code> 中只有 STEP 00 寫的那一行註解。請用以下程式碼替換其全部內容。HTML 不變。"
+      "source": "<code>www/css/style.css</code> には、STEP 00で書いたコメントの1行だけがあります。この中身を、次のコードですべて置き換えます。",
+      "translation": "<code>www/css/style.css</code> 中只有 STEP 00 寫的那一行註解。請用以下程式碼替換其全部內容。"
     },
     {
       "source": "<code>.oshi-card</code> はカード全体、<code>.oshi-name</code> は名前に適用されます。",
@@ -379,8 +379,8 @@
       "translation": "把相同結構的卡片增至 3 張"
     },
     {
-      "source": "<code>www/index.html</code> で、1枚目のカードを閉じる <code>&lt;/article&gt;</code> の下、<code>&lt;/main&gt;</code> の上に、次のコードを追加します。1つ目と同じ形の <code>article</code> を2つ増やし、名前と種類を変えています。CSSは変えません。CSSは共通なので、3枚とも同じ形になります。",
-      "translation": "請在 <code>www/index.html</code> 中，結束第 1 張卡片的 <code>&lt;/article&gt;</code> 下方、<code>&lt;/main&gt;</code> 上方，新增以下程式碼。這是增加 2 個與第 1 個形狀相同的 <code>article</code>，並改變了名稱和類別。CSS 不變。CSS 是共用的，所以 3 張卡片形狀相同。"
+      "source": "<code>www/index.html</code> で、1枚目のカードを閉じる <code>&lt;/article&gt;</code> の下、<code>&lt;/main&gt;</code> の上に、次のコードを追加します。1つ目と同じ形の <code>article</code> を2つ増やし、名前と種類を変えています。CSSは共通なので、3枚とも同じ形になります。",
+      "translation": "請在 <code>www/index.html</code> 中，結束第 1 張卡片的 <code>&lt;/article&gt;</code> 下方、<code>&lt;/main&gt;</code> 上方，新增以下程式碼。這是增加 2 個與第 1 個形狀相同的 <code>article</code>，並改變了名稱和類別。CSS 是共用的，所以 3 張卡片形狀相同。"
     },
     {
       "source": "www/index.html · 追加 · 1枚目の &lt;/article&gt; の下",
@@ -419,8 +419,8 @@
       "translation": "第1堂課的確認與自訂"
     },
     {
-      "source": "コードは変えません。STEP 03まで書いたコードが、第1コマ終了時の基準です。自分の内容に変える前に、3枚が表示されることを確かめます。カードはまだ押しても何も起きません。",
-      "translation": "程式碼不變。寫到 STEP 03 為止的程式碼，就是第 1 堂課結束時的基準。在改成自己的內容之前，先確認顯示了 3 張卡片。卡片現在點擊了也不會發生任何事。"
+      "source": "Monacaのプレビューで、3枚のカードにそれぞれ名前・種類・好きな理由が表示されることを確かめます。いまのカードは表示用です。",
+      "translation": "在 Monaca 的「プレビュー」（預覽）中，確認三張卡片各自顯示名稱、類別和喜愛的理由。目前這些卡片只用來顯示內容。"
     },
     {
       "source": "自分の好きなものを1つ選び、1枚目の名前・種類・好きな理由を自分の言葉へ変えます。",
@@ -479,8 +479,8 @@
       "translation": "www/index.html · 新增 · components/loader.css 的 link 下方"
     },
     {
-      "source": "続けて、<code>css/style.css</code> を読み込む <code>link</code> の下、<code>&lt;/head&gt;</code> の上に、Onsen UIのJavaScript1本と自分の <code>js/app.js</code> を読み込む <code>script</code> を追加します。CSSのファイルは変えません。",
-      "translation": "接著，請在載入 <code>css/style.css</code> 的 <code>link</code> 下方、<code>&lt;/head&gt;</code> 上方，新增 <code>script</code>，載入 1 個 Onsen UI 的 JavaScript 和自己的 <code>js/app.js</code>。CSS 檔案不變。"
+      "source": "続けて、<code>css/style.css</code> を読み込む <code>link</code> の下、<code>&lt;/head&gt;</code> の上に、Onsen UIのJavaScript1本と自分の <code>js/app.js</code> を読み込む <code>script</code> を追加します。",
+      "translation": "接著，請在載入 <code>css/style.css</code> 的 <code>link</code> 下方、<code>&lt;/head&gt;</code> 上方，新增 <code>script</code>，載入 1 個 Onsen UI 的 JavaScript 和自己的 <code>js/app.js</code>。"
     },
     {
       "source": "www/index.html · 追加 · css/style.css の link の下",
@@ -511,8 +511,8 @@
       "translation": "把頁面和工具列換成 Onsen UI"
     },
     {
-      "source": "<code>www/index.html</code> の <code>body</code> の中を <code>ons-page</code> で囲み、その先頭に <code>ons-toolbar</code> を置きます。カードはまだ前のコマのHTMLです。CSSと <code>app.js</code> は変えません。",
-      "translation": "請用 <code>ons-page</code> 包圍 <code>www/index.html</code> 中 <code>body</code> 的內容，並在其開頭放上 <code>ons-toolbar</code>。卡片仍是上一堂課的 HTML。CSS 和 <code>app.js</code> 不變。"
+      "source": "<code>www/index.html</code> の <code>body</code> の中を <code>ons-page</code> で囲み、その先頭に <code>ons-toolbar</code> を置きます。カードはまだ前のコマのHTMLです。",
+      "translation": "請用 <code>ons-page</code> 包圍 <code>www/index.html</code> 中 <code>body</code> 的內容，並在其開頭放上 <code>ons-toolbar</code>。卡片仍是上一堂課的 HTML。"
     },
     {
       "source": "まず、<code>&lt;body&gt;</code> の下、<code>&lt;main class=\"app-section\"&gt;</code> の上に追加します。",
@@ -635,8 +635,8 @@
       "translation": "本單元的新概念是 <strong>auto-styling</strong>。Onsen UI 根據執行環境，把同一個 <code>ons-toolbar</code> 或 <code>ons-list-item</code> 切換為 iOS 導向或 Android 導向的外觀。不需要自己為每個 OS 製作 2 套畫面。"
     },
     {
-      "source": "<code>www/js/app.js</code> の3行目、<code>// ons.platform.select(\"android\");</code> の1行を、次のように置き換えます。先頭の <code>//</code> を消し、この行を有効にします。上の2行のコメントは残します。HTMLとCSSは変えません。保存して<strong>プレビュー全体を再読み込み</strong>します。",
-      "translation": "請把 <code>www/js/app.js</code> 第 3 行的 <code>// ons.platform.select(\"android\");</code> 這一行，如下替換。刪除開頭的 <code>//</code>，讓這一行生效。上方 2 行註解保留不動。HTML 和 CSS 不變。儲存後<strong>重新載入整個預覽</strong>。"
+      "source": "<code>www/js/app.js</code> の3行目、<code>// ons.platform.select(\"android\");</code> の1行を、次のように置き換えます。先頭の <code>//</code> を消し、この行を有効にします。上の2行のコメントは残します。保存して<strong>プレビュー全体を再読み込み</strong>します。",
+      "translation": "請把 <code>www/js/app.js</code> 第 3 行的 <code>// ons.platform.select(\"android\");</code> 這一行，如下替換。刪除開頭的 <code>//</code>，讓這一行生效。上方 2 行註解保留不動。儲存後<strong>重新載入整個「プレビュー」（預覽）</strong>。"
     },
     {
       "source": "www/js/app.js · 置き換え · // ons.platform.select(\"android\"); の1行",
@@ -731,8 +731,8 @@
       "translation": "在頁面產生時進行處理"
     },
     {
-      "source": "第3コマでは、配列に書いたデータから一覧を作り、押した名前を表示します。第2コマの終わりのコードから始めます。まず、<code>www/js/app.js</code> の3行目、<code>// ons.platform.select(\"android\");</code> の下に、1行空けて次のコードを追加します。ファイルの末尾になります。HTMLとCSSは変えません。",
-      "translation": "第 3 堂課要從寫在陣列中的資料建立清單，並顯示點擊的名稱。從第 2 堂課結束時的程式碼開始。首先，請在 <code>www/js/app.js</code> 第 3 行的 <code>// ons.platform.select(\"android\");</code> 下方，空一行後新增以下程式碼。這裡就是檔案的結尾。HTML 和 CSS 不變。"
+      "source": "第3コマでは、配列に書いたデータから一覧を作り、押した名前を表示します。第2コマの終わりのコードから始めます。まず、<code>www/js/app.js</code> の3行目、<code>// ons.platform.select(\"android\");</code> の下に、1行空けて次のコードを追加します。ファイルの末尾になります。",
+      "translation": "第 3 堂課要從寫在陣列中的資料建立清單，並顯示點擊的名稱。從第 2 堂課結束時的程式碼開始。首先，請在 <code>www/js/app.js</code> 第 3 行的 <code>// ons.platform.select(\"android\");</code> 下方，空一行後新增以下程式碼。這裡就是檔案的結尾。"
     },
     {
       "source": "www/js/app.js · 追加 · // ons.platform.select(\"android\"); の下",
@@ -763,8 +763,8 @@
       "translation": "把 3 筆資料整理到陣列中"
     },
     {
-      "source": "<code>www/js/app.js</code> を2か所変えます。HTMLとCSSは変えません。まず、3行目の <code>// ons.platform.select(\"android\");</code> と、STEP 10で追加した <code>// ページの要素が使えるようになってから処理する。</code> の間に、次のコードを追加します。前後は1行ずつ空けます。",
-      "translation": "<code>www/js/app.js</code> 要修改 2 處。HTML 和 CSS 不變。首先，請在第 3 行的 <code>// ons.platform.select(\"android\");</code> 與 STEP 10 新增的 <code>// ページの要素が使えるようになってから処理する。</code> 之間，新增以下程式碼。前後各空一行。"
+      "source": "<code>www/js/app.js</code> を2か所変えます。まず、3行目の <code>// ons.platform.select(\"android\");</code> と、STEP 10で追加した <code>// ページの要素が使えるようになってから処理する。</code> の間に、次のコードを追加します。前後は1行ずつ空けます。",
+      "translation": "<code>www/js/app.js</code> 要修改 2 處。首先，請在第 3 行的 <code>// ons.platform.select(\"android\");</code> 與 STEP 10 新增的 <code>// ページの要素が使えるようになってから処理する。</code> 之間，新增以下程式碼。前後各空一行。"
     },
     {
       "source": "次に、<code>init</code> の中で <code>txt_selected</code> に「一覧を準備しました」を入れている1行を、次の1行に置き換えます。",
@@ -823,8 +823,8 @@
       "translation": "從陣列建立資料列，並填入文字"
     },
     {
-      "source": "このSTEPでは、HTMLとJavaScriptを書き換えます。CSSは変えません。HTMLの <code>ons-list</code> は空になり、JavaScriptの <code>renderOshiList</code> が一覧を組み立てます。",
-      "translation": "本 STEP 要改寫 HTML 和 JavaScript。CSS 不變。HTML 中的 <code>ons-list</code> 變為空，由 JavaScript 的 <code>renderOshiList</code> 組裝清單。"
+      "source": "このSTEPでは、HTMLとJavaScriptを書き換えます。HTMLの <code>ons-list</code> は空になり、JavaScriptの <code>renderOshiList</code> が一覧を組み立てます。",
+      "translation": "本 STEP 要改寫 HTML 和 JavaScript。HTML 中的 <code>ons-list</code> 變為空，由 JavaScript 的 <code>renderOshiList</code> 組裝清單。"
     },
     {
       "source": "<code>www/index.html</code> では、<code>&lt;ons-list id=\"list_oshi\"&gt;</code> の行から <code>&lt;/ons-list&gt;</code> の行までを、次の1行に置き換えます。中の3個の <code>ons-list-item</code> は残しません。STEP 09で名前や種類をアレンジした人は、その文字を控えておき、STEP 14で配列に書きます。",
@@ -887,8 +887,8 @@
       "translation": "顯示點擊的列的名稱"
     },
     {
-      "source": "<code>www/js/app.js</code> を2か所変えます。HTMLとCSSは変えません。<code>renderOshiList</code> の2回目の <code>for</code> の中では、<code>txt_genre_</code> の行の下が空行になっています。その空行の下、<code>for</code> を閉じる <code>}</code> の上に、各行の <code>click</code> イベントを追加します。押された行に対応する <code>oshiItems[i]</code> を、<code>selectOshi</code> へ渡します。",
-      "translation": "<code>www/js/app.js</code> 要修改 2 處。HTML 和 CSS 不變。在 <code>renderOshiList</code> 的第 2 個 <code>for</code> 中，<code>txt_genre_</code> 那一行的下方是空行。請在該空行的下方、結束 <code>for</code> 的 <code>}</code> 上方，新增各列的 <code>click</code> 事件。把與被點擊的列對應的 <code>oshiItems[i]</code> 傳給 <code>selectOshi</code>。"
+      "source": "<code>www/js/app.js</code> を2か所変えます。<code>renderOshiList</code> の2回目の <code>for</code> の中では、<code>txt_genre_</code> の行の下が空行になっています。その空行の下、<code>for</code> を閉じる <code>}</code> の上に、各行の <code>click</code> イベントを追加します。押された行に対応する <code>oshiItems[i]</code> を、<code>selectOshi</code> へ渡します。",
+      "translation": "<code>www/js/app.js</code> 要修改 2 處。在 <code>renderOshiList</code> 的第 2 個 <code>for</code> 中，<code>txt_genre_</code> 那一行的下方是空行。請在該空行的下方、結束 <code>for</code> 的 <code>}</code> 上方，新增各列的 <code>click</code> 事件。把與被點擊的列對應的 <code>oshiItems[i]</code> 傳給 <code>selectOshi</code>。"
     },
     {
       "source": "www/js/app.js · 追加 · 2回目の for の中、空行の下",
@@ -927,12 +927,12 @@
       "translation": "確認資料與顯示的角色"
     },
     {
-      "source": "コードは変えません。STEP 13まで書いたコードが、第3コマの基準です。HTMLは一覧を置く場所、CSSは見た目、JavaScriptの配列は内容、関数は行の作成と選択を担当しています。",
-      "translation": "程式碼不變。寫到 STEP 13 為止的程式碼，就是第 3 堂課的基準。HTML 負責放置清單的位置，CSS 負責外觀，JavaScript 的陣列負責內容，函式負責建立資料列和選取。"
+      "source": "<code>www/js/app.js</code> の配列 <code>oshiItems</code> を開きます。この配列の値を、行を作る関数と選んだ名前を表示する関数がそれぞれどこに使うか、プレビューで確かめます。",
+      "translation": "開啟 <code>www/js/app.js</code>，找到 <code>oshiItems</code> 陣列。在「プレビュー」（預覽）中，分別觀察建立清單列的函式和顯示所選名稱的函式，看看它們各把陣列裡的值用在哪裡。"
     },
     {
-      "source": "配列の2件目の名前と種類を書き換え、再読み込みします。一覧と選択中の両方へ同じ変更が出ることを確認します。",
-      "translation": "請改寫陣列中第 2 筆的名稱和類別，然後重新載入。確認清單和選取中兩處都出現相同的變更。"
+      "source": "2件目の名前と種類を書き換えて保存し、プレビューを再読み込みします。2行目に新しい名前と種類が表示されたら、その行を押し、一覧の下の「選択中」にも同じ名前が出ることを確かめます。",
+      "translation": "修改第 2 筆的名稱和類別，儲存後重新載入「プレビュー」（預覽）。第 2 列顯示新的名稱和類別後，點選這一列，確認清單下方的「選択中」（目前選取）也出現同一個名稱。"
     },
     {
       "source": "1件を複製して末尾へ加え、件数が4件になることを試します。オブジェクトの間のカンマに注意します。確認後は3件へ戻しても、自分の内容を残しても構いません。",
@@ -967,8 +967,8 @@
       "translation": "把清單變為由 navigator 管理的頁面"
     },
     {
-      "source": "第4コマでは一覧から詳細を開き、戻れるようにします。第3コマの終わりのコードから始めます。このSTEPでは <code>www/index.html</code> だけを変えます。CSSとJavaScriptは変えません。",
-      "translation": "第 4 堂課實作從清單開啟詳細資訊，並能返回。從第 3 堂課結束時的程式碼開始。本 STEP 只修改 <code>www/index.html</code>。CSS 和 JavaScript 不變。"
+      "source": "第4コマでは一覧から詳細を開き、戻れるようにします。第3コマの終わりのコードから始めます。このSTEPでは <code>www/index.html</code> だけを変えます。",
+      "translation": "第 4 堂課實作從清單開啟詳細資訊，並能返回。從第 3 堂課結束時的程式碼開始。本 STEP 只修改 <code>www/index.html</code>。"
     },
     {
       "source": "まず、<code>&lt;body&gt;</code> の下、<code>&lt;ons-page id=\"page_list\"&gt;</code> の上に追加します。",
@@ -1155,16 +1155,16 @@
       "translation": "確認完成版，做成自己的喜愛筆記"
     },
     {
-      "source": "コードは変えません。STEP 17まで書いたコードが、<code>M01OshiList</code> の完成版です。順番に確認します。自分のアレンジを残す場合は、データや色の違いと、処理の違いを分けて見比べます。",
-      "translation": "程式碼不變。寫到 STEP 17 為止的程式碼就是 <code>M01OshiList</code> 的完成版。請按順序確認。如果要保留自己的自訂內容，請將資料和顏色的差異、處理方式的差異分開比對。"
+      "source": "自分の好きなものノートをプレビューで開き、一覧からどの行を押しても、その項目の詳細が開くことを確かめます。",
+      "translation": "在「プレビュー」（預覽）中開啟自己的喜愛筆記，確認點選清單中的任一列都會開啟該項目的詳細資訊。"
     },
     {
-      "source": "再読み込み直後は、見出しと3件の一覧が見えます。",
-      "translation": "剛重新載入時，會看到標題及包含 3 筆資料的清單。"
+      "source": "再読み込みして、見出しと、<code>oshiItems</code> に入れた件数の行が見えることを確かめます。",
+      "translation": "重新載入後，確認標題已顯示，而且清單的列數與 <code>oshiItems</code> 裡的資料筆數相同。"
     },
     {
-      "source": "3件を順に開き、それぞれの名前・種類・理由が正しいことを確かめます。詳細の左上の戻るボタンを1回押すと、一覧へ戻ります。",
-      "translation": "請依序開啟 3 筆資料，確認各自的名稱、類別、理由都正確。按一下詳細資訊畫面左上角的返回按鈕，就會回到清單。"
+      "source": "一覧の行を順に開き、それぞれの名前・種類・理由が自分の書いた内容と合うことを確かめます。詳細の左上の戻るボタンを1回押すと、一覧へ戻ります。",
+      "translation": "依序開啟清單中的每一列，核對各筆資料的名稱、類別和理由是否與你寫的內容相符。按一下詳細資訊畫面左上角的返回按鈕，就會回到清單。"
     },
     {
       "source": "先頭のOS強制指定がコメントになっていることを確認します。STEP 09と同じく、Monacaの端末選択で <code>iPhone 15</code>、<code>Pixel 8</code> を選び、それぞれ <code>Reload</code> を押して一覧・詳細・戻るを比べます。",
@@ -1203,8 +1203,8 @@
       "translation": "發行匯入連結並繳交"
     },
     {
-      "source": "コードは変えません。STEP 18で確かめた自分の好きなものノートを、公開URLで提出します。Monaca系の課題は、自分のプロジェクトを公開し、発行されたURLを先生に渡して提出します。通常版MonacaのFreeプランでは、プロジェクトをZIPなどのファイルに書き出せないので、ファイルではなくURLで渡します。",
-      "translation": "程式碼不變。請使用匯入連結繳交在 STEP 18 檢查過的喜愛筆記。Monaca 系列的作業需要公開自己的專案，再將發行的連結交給老師。標準版 Monaca 的 Free 方案無法把專案匯出為 ZIP 等檔案，因此需要繳交連結。"
+      "source": "Monaca クラウド IDEで自分の好きなものノートを公開し、発行されたURLを先生が案内する提出先へ貼り付けます。通常版MonacaのFreeプランではプロジェクトをZIPに書き出せないため、先生はこのURLから作品を取り込みます。",
+      "translation": "在 Monaca クラウド IDE 中公開自己的喜愛筆記，把取得的網址貼到老師指定的繳交處。標準版 Monaca 的 Free 方案無法將專案匯出為 ZIP，因此老師會透過這個網址匯入你的作品。"
     },
     {
       "source": "編集したファイルを、すべて保存します。保存していない変更は、相手へ渡りません。",
