@@ -330,10 +330,10 @@ def build(manifest_path, output, *, config=None, assets_directory=None, fonts_di
         content = ('<p>スマートフォンでもPCでも、ブラウザから教科書を読めます。</p>'
                    f'<p><a class="web-primary" href="versions/{latest}/index.html">最新の公開版を開く</a></p>'
                    f'<p class="web-edition">最新の版：<b>{latest}</b></p>'
-                   '<p>授業中は、先生がClassroomで案内した版を使ってください。下の一覧からも同じ版を開けます。</p>'
+                   '<p>授業中は、先生がClassroomで案内したURLから教科書を開いてください。</p>'
                    '<h2>公開している版</h2><ul class="web-versions">' + ''.join(
                        f'<li><a href="versions/{entry["version"]}/index.html"><span class="web-version">{entry["version"]}</span></a>{"（最新）" if entry["version"] == latest else ""}</li>'
-                       for entry in releases) + '</ul>'
+                       for entry in releases[:5]) + '</ul>'
                    '<details><summary>PCでアプリとして使う（任意）</summary>'
                    '<p>対応ブラウザのメニューから、このサイトをアプリとして追加できます。通常のブラウザ表示でも同じ内容を読めます。閲覧にはインターネット接続が必要です。</p>'
                    '<p>確認済みのチェックは、この端末のブラウザに保存されます。別の端末とは同期しません。</p></details>')

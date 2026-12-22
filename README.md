@@ -236,7 +236,7 @@ ZIPにはGitで管理しているプロジェクトのファイルを収録し�
 
 ### Web版の教科書
 
-[Web版の入口](https://leoando.github.io/jec-25cm-hybrid-app/)から教材の版を選び、日本語の単元一覧を開けます。入口には言語選択を置かず、MonacaのM01・M02、FlutterのF01・F02の順で並べます。教科書を開いたあと、日本語と9言語を切り替えられます。授業では先生がClassroomで案内した版のURLを使ってください。教材ZIPは従来どおりGoogle Drive・Google Classroomで配布し、Web版にはZIPダウンロードやGitHubの変更履歴へのリンクを載せません。
+[Web版の入口](https://leoando.github.io/jec-25cm-hybrid-app/)の「公開している版」には、公開日時が新しい順に直近5件を表示します。版を選ぶと、日本語の単元一覧を開けます。入口には言語選択を置かず、MonacaのM01・M02、FlutterのF01・F02の順で並べます。教科書を開いたあと、日本語と9言語を切り替えられます。授業では先生がClassroomで案内した版のURLを使ってください。教材ZIPは従来どおりGoogle Drive・Google Classroomで配布し、Web版にはZIPダウンロードやGitHubの変更履歴へのリンクを載せません。
 
 公開済みの教材ZIPをもとにするため、Web版の本文・コード・画像は同じ版のZIPと共通です。Web版には教材の版と入口へのリンクを追加し、確認済みチェックは版・単元ごとにブラウザへ保存します。端末間の同期やオフライン閲覧は行いません。
 

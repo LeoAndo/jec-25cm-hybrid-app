@@ -170,6 +170,19 @@ class WebTextbooksTest(unittest.TestCase):
         listing = root.split('<ul class="web-versions">', 1)[1]
         self.assertLess(listing.index(self.old), listing.index(self.new))
 
+    def test_lists_five_most_recent_releases_and_preserves_older_editions(self):
+        versions = [self.old, self.new] + [
+            f"materials-2026.12.{day:02d}-" + "c" * 12 for day in range(3, 7)
+        ]
+        report = self.build([self.release(version) for version in versions])
+        root = (self.output / "index.html").read_text()
+        listing = root.split('<ul class="web-versions">', 1)[1].split("</ul>", 1)[0]
+        self.assertEqual(web.Document(listing).links, [
+            f"versions/{version}/index.html" for version in reversed(versions[1:])
+        ])
+        self.assertTrue((self.output / f"versions/{self.old}/docs/one/index.html").is_file())
+        self.assertEqual([entry["version"] for entry in report["releases"]], versions[::-1])
+
     def test_requires_timezone_and_asset_metadata_from_downloader(self):
         entry = self.release(published_at="2026-12-01T00:00:00")
         with self.assertRaisesRegex(ValueError, "タイムゾーン"):
