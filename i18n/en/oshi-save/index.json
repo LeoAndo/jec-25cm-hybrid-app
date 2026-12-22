@@ -535,8 +535,8 @@
       "translation": "Check and customize"
     },
     {
-      "source": "コードは変えません。STEP 03まで書いたコードが、第5コマ終了時の基準です。今日の終わりは、作った範囲を使って自分の表現に変えます。",
-      "translation": "There are no code changes in this STEP. The code you have written up to STEP 03 is the reference at the end of session 5. At the end of today, you use what you have built so far to make the app your own."
+      "source": "次の表から1か所選び、自分の好きなものに合わせて入力例や見た目、最初に表示する内容を変えます。",
+      "translation": "Choose one part from the following table and customize the example input, the appearance, or the content shown at startup to reflect what you like."
     },
     {
       "source": "変える場所",
@@ -595,8 +595,8 @@
       "translation": "Read the difference between arrays and JSON"
     },
     {
-      "source": "Monaca クラウド IDEで同じ好きなものノートを開きます。開始状態は「入力して追加できるが、再読み込みすると初期データに戻る」です。このSTEPでは、コードは変えません。保存する前に、画面で使う配列と、保存へ渡す文字列を区別します。",
-      "translation": "Open the same favorites notebook in the Monaca クラウド IDE. The starting state is \"you can enter and add, but a reload returns to the initial data\". There are no code changes in this STEP. Before saving, distinguish the array used on screen from the string passed to storage."
+      "source": "Monaca クラウド IDEで同じ好きなものノートを開きます。プレビューで1件追加して再読み込みし、一覧が初期データに戻ることを確かめます。次の表で、一覧に使う値をどんな文字列に変換すれば保存できるかを見てみましょう。",
+      "translation": "Open the same favorites notebook in the Monaca クラウド IDE. Add one item in プレビュー (Preview), reload, and check that the list returns to its initial data. Look at the following table to see what kind of string the list values must be converted to for storage."
     },
     {
       "source": "<strong>JSONは、値を文字で表すための決まった形式</strong>です。JavaScriptの配列やオブジェクトそのものではありません。<code>JSON.stringify</code> は値をJSONの文字列にし、<code>JSON.parse</code> はJSONの文字列から値を復元します。今回の保存対象は文字列の3項目を持つオブジェクトの配列です。",
@@ -931,8 +931,8 @@
       "translation": "Check saving and customize"
     },
     {
-      "source": "コードは変えません。STEP 08まで書いたコードが、第6コマ終了時の基準です。入力→追加→詳細→戻る→再読み込みの順で動かし、保存した内容が復元されることを確認します。次に、ソースの初期データを自分の言葉へ変えます。",
-      "translation": "There are no code changes in this STEP. The code you have written up to STEP 08 is the reference at the end of session 6. Run through input → add → detail → back → reload, and confirm that the saved content is restored. Next, change the initial data in the source into your own words."
+      "source": "プレビューで1件追加し、詳細を開いて入力した内容を確かめます。一覧に戻って再読み込みし、追加した項目が残っていることを確認します。次に、ソースの初期データを自分の言葉へ変えます。",
+      "translation": "In プレビュー (Preview), add one item and open its detail screen to check what you entered. Return to the list, reload, and confirm that the item you added is still there. Then change the initial data in the source code to use your own words."
     },
     {
       "source": "<strong>保存データがあると、ソースの初期データより優先して表示されます。</strong> <code>createInitialItems</code>を書き換えても画面が変わらない場合は、変更したコードのミスとは限りません。必要な入力を控えたうえで、アプリ内の初期化を使ってソースの内容を確認します。",
@@ -991,8 +991,8 @@
       "translation": "Start preparing Flutter in class"
     },
     {
-      "source": "今日は好きなものノートを仕上げて提出します。このコマでは、教科書のコードは変えません。STEP 08まで書いたコードに、自分のアレンジを加えて仕上げます。最初の10分で、後半に使うFlutter SDKのダウンロードを始めます。授業前に取得しておく必要はありません。",
-      "translation": "Today you finish your favorites notebook and submit it. In this session, the textbook code does not change. You finish the app by adding your own customizations to the code you have written up to STEP 08. In the first 10 minutes, start downloading the Flutter SDK for the second half of the course. You do not need to have obtained it before class."
+      "source": "授業の最初の10分で、後半に使うFlutter SDKのダウンロードを始めます。取得を待つ間に、自分の好きなものノートを仕上げて提出します。",
+      "translation": "During the first 10 minutes of class, start downloading the Flutter SDK you will use in the second half of the course. While it downloads, finish and submit your favorites notebook."
     },
     {
       "source": "<a1>共通資料のSTEP 4〜7</a1>を別のタブで開きます。",
@@ -1031,8 +1031,8 @@
       "translation": "Make customizations that stay in your submission"
     },
     {
-      "source": "コードは変えません。Monaca クラウド IDEへ戻り、自分の好きなものノートを仕上げます。既に扱った文字・色・初期データから変更箇所を選び、どんなものが好きで、なぜ好きなのかが伝わる内容にします。",
-      "translation": "There are no code changes in this STEP. Go back to the Monaca クラウド IDE and finish your own favorites notebook. Choose what to change from the text, colors, and initial data you have already worked with, and make the content convey what you like and why you like it."
+      "source": "Monaca クラウド IDEへ戻り、次の表から自分の作品で変える場所を選びます。先生が初めて開いたときに、どんなものが好きで、なぜ好きなのかが伝わる内容にします。",
+      "translation": "Go back to the Monaca クラウド IDE. Use the following table to choose what to change in your project. When your teacher first opens it, they should be able to tell what you like and why."
     },
     {
       "source": "確認方法",
@@ -1099,8 +1099,8 @@
       "translation": "Check the operations and the import URL"
     },
     {
-      "source": "コードは変えません。ソースの初期の内容が表示された状態から完成確認を始めます。必要な入力は内容を控えて、先生と確認してから初期化します。",
-      "translation": "There are no code changes in this STEP. Start the final check from the state where the initial contents of the source are displayed. For any input you need, note down its content and reset after checking with your teacher."
+      "source": "プレビューで、ソースに書いた初期データから一覧・詳細・追加の順に確かめます。以前の入力が残っている場合は、必要な内容を控え、先生と確認してからアプリ内で初期化します。",
+      "translation": "In プレビュー (Preview), start with the initial data in your source code and check the list, then the detail screen, then adding an item. If earlier entries are still there, note down anything you need and check with your teacher before resetting the data in the app."
     },
     {
       "source": "一覧の各行から詳細へ進み、名前・種類・理由が一致することを確認します。",
@@ -1151,8 +1151,8 @@
       "translation": "Submit and check preparation status"
     },
     {
-      "source": "コードは変えません。先生が授業中に案内する提出先・締め切りを確認し、STEP 12で自分の <code>M02OshiSave</code> から発行した公開URLを提出します。まだ案内がない場合は、URLを控えて先生へ確認します。",
-      "translation": "There are no code changes in this STEP. Check the submission site and deadline that your teacher announces in class, and submit the import URL you generated in STEP 12 for your own <code>M02OshiSave</code> project. If there is no announcement yet, note down the URL and check with your teacher."
+      "source": "先生が授業中に案内する提出先・締め切りを確認し、STEP 12で自分の <code>M02OshiSave</code> から発行した公開URLを提出します。まだ案内がない場合は、URLを控えて先生へ確認します。",
+      "translation": "Check the submission site and deadline that your teacher announces in class, and submit the import URL you generated in STEP 12 for your own <code>M02OshiSave</code> project. If there is no announcement yet, note down the URL and check with your teacher."
     },
     {
       "source": "通常版MonacaのFreeプランではZIPを学生の提出物にしません。先生は公開URLから取り込み、初期データと操作を確認します。公開中の自分のプロジェクトは提出後に削除しません。",
@@ -1179,8 +1179,8 @@
       "translation": "Check the places you can customize"
     },
     {
-      "source": "コードは変えません。最後に提出したソースを見ながら、次の3点を確かめます。",
-      "translation": "There are no code changes in this STEP. Finally, while looking at the source you submitted, check the following 3 points."
+      "source": "提出したソースとプレビューを見比べ、自分が変えた箇所について次の3点を確かめます。",
+      "translation": "Compare the source code you submitted with プレビュー (Preview) and check the following three points about the changes you made."
     },
     {
       "source": "どのファイルの、どの文字・色・初期データを変更したか。",

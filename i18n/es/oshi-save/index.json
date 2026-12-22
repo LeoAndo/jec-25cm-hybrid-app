@@ -535,8 +535,8 @@
       "translation": "Verificación y personalización"
     },
     {
-      "source": "コードは変えません。STEP 03まで書いたコードが、第5コマ終了時の基準です。今日の終わりは、作った範囲を使って自分の表現に変えます。",
-      "translation": "Este STEP no tiene cambios de código. El código que escribiste hasta el STEP 03 es la referencia al finalizar la clase 5. Para terminar la clase de hoy, usa lo que construiste y cámbialo para expresarte a tu manera."
+      "source": "次の表から1か所選び、自分の好きなものに合わせて入力例や見た目、最初に表示する内容を変えます。",
+      "translation": "Elige una parte de la siguiente tabla y personaliza el ejemplo de entrada, la apariencia o el contenido inicial según tus gustos."
     },
     {
       "source": "変える場所",
@@ -595,8 +595,8 @@
       "translation": "Lee la diferencia entre arreglos y JSON"
     },
     {
-      "source": "Monaca クラウド IDEで同じ好きなものノートを開きます。開始状態は「入力して追加できるが、再読み込みすると初期データに戻る」です。このSTEPでは、コードは変えません。保存する前に、画面で使う配列と、保存へ渡す文字列を区別します。",
-      "translation": "Abre el mismo cuaderno de favoritos en Monaca クラウド IDE. El estado inicial es “puedes escribir y agregar, pero al recargar vuelve a los datos iniciales”. En este STEP no hay cambios de código. Antes de guardar, distinguiremos entre el arreglo utilizado en la pantalla y la cadena de texto que se pasa al almacenamiento."
+      "source": "Monaca クラウド IDEで同じ好きなものノートを開きます。プレビューで1件追加して再読み込みし、一覧が初期データに戻ることを確かめます。次の表で、一覧に使う値をどんな文字列に変換すれば保存できるかを見てみましょう。",
+      "translation": "Abre el mismo cuaderno de favoritos en Monaca クラウド IDE. Agrega un elemento en la プレビュー (vista previa), recarga y comprueba que la lista vuelva a mostrar los datos iniciales. Mira la siguiente tabla para ver en qué tipo de cadena se deben convertir los valores de la lista para poder guardarlos."
     },
     {
       "source": "<strong>JSONは、値を文字で表すための決まった形式</strong>です。JavaScriptの配列やオブジェクトそのものではありません。<code>JSON.stringify</code> は値をJSONの文字列にし、<code>JSON.parse</code> はJSONの文字列から値を復元します。今回の保存対象は文字列の3項目を持つオブジェクトの配列です。",
@@ -931,8 +931,8 @@
       "translation": "Verificar el guardado y personalizar"
     },
     {
-      "source": "コードは変えません。STEP 08まで書いたコードが、第6コマ終了時の基準です。入力→追加→詳細→戻る→再読み込みの順で動かし、保存した内容が復元されることを確認します。次に、ソースの初期データを自分の言葉へ変えます。",
-      "translation": "Este STEP no tiene cambios de código. El código que escribiste hasta el STEP 08 es la referencia al finalizar la clase 6. Ejecuta la secuencia de ingresar → agregar → detalle → volver → recargar, y confirma que el contenido guardado se restaure. A continuación, cambia los datos iniciales del código fuente con tus propias palabras."
+      "source": "プレビューで1件追加し、詳細を開いて入力した内容を確かめます。一覧に戻って再読み込みし、追加した項目が残っていることを確認します。次に、ソースの初期データを自分の言葉へ変えます。",
+      "translation": "En la プレビュー (vista previa), agrega un elemento y abre su pantalla de detalle para comprobar lo que ingresaste. Regresa a la lista, recarga y confirma que el elemento siga allí. Después cambia los datos iniciales del código fuente para expresarlos con tus propias palabras."
     },
     {
       "source": "<strong>保存データがあると、ソースの初期データより優先して表示されます。</strong> <code>createInitialItems</code>を書き換えても画面が変わらない場合は、変更したコードのミスとは限りません。必要な入力を控えたうえで、アプリ内の初期化を使ってソースの内容を確認します。",
@@ -991,8 +991,8 @@
       "translation": "Comienza la preparación de Flutter en clase"
     },
     {
-      "source": "今日は好きなものノートを仕上げて提出します。このコマでは、教科書のコードは変えません。STEP 08まで書いたコードに、自分のアレンジを加えて仕上げます。最初の10分で、後半に使うFlutter SDKのダウンロードを始めます。授業前に取得しておく必要はありません。",
-      "translation": "Hoy terminaremos el cuaderno de favoritos y lo entregaremos. En esta clase, el libro de texto no tiene cambios de código. Terminarás el trabajo agregando tus propias personalizaciones al código que escribiste hasta el STEP 08. En los primeros 10 minutos comenzaremos a descargar el SDK de Flutter que usaremos en la segunda mitad. No es necesario descargarlo antes de la clase."
+      "source": "授業の最初の10分で、後半に使うFlutter SDKのダウンロードを始めます。取得を待つ間に、自分の好きなものノートを仕上げて提出します。",
+      "translation": "Durante los primeros 10 minutos de clase, inicia la descarga del Flutter SDK que usarás en la segunda mitad del curso. Mientras se descarga, termina y entrega tu cuaderno de favoritos."
     },
     {
       "source": "<a1>共通資料のSTEP 4〜7</a1>を別のタブで開きます。",
@@ -1031,8 +1031,8 @@
       "translation": "Crea personalizaciones que se conserven en la entrega"
     },
     {
-      "source": "コードは変えません。Monaca クラウド IDEへ戻り、自分の好きなものノートを仕上げます。既に扱った文字・色・初期データから変更箇所を選び、どんなものが好きで、なぜ好きなのかが伝わる内容にします。",
-      "translation": "Este STEP no tiene cambios de código. Regresa a Monaca クラウド IDE y termina tu propio cuaderno de favoritos. Elige las partes a modificar entre los textos, colores y datos iniciales que ya manejamos, para que transmita qué cosas te gustan y por qué te gustan."
+      "source": "Monaca クラウド IDEへ戻り、次の表から自分の作品で変える場所を選びます。先生が初めて開いたときに、どんなものが好きで、なぜ好きなのかが伝わる内容にします。",
+      "translation": "Regresa a Monaca クラウド IDE y elige en la siguiente tabla qué parte de tu proyecto vas a cambiar. Cuando tu docente lo abra por primera vez, el contenido debe mostrar qué te gusta y por qué."
     },
     {
       "source": "確認方法",
@@ -1099,8 +1099,8 @@
       "translation": "Verifica el funcionamiento y la URL de importación"
     },
     {
-      "source": "コードは変えません。ソースの初期の内容が表示された状態から完成確認を始めます。必要な入力は内容を控えて、先生と確認してから初期化します。",
-      "translation": "Este STEP no tiene cambios de código. Comienza la comprobación final desde el estado en que se muestra el contenido inicial del código fuente. Anota los datos ingresados que necesites y realiza el restablecimiento tras confirmarlo con tu docente."
+      "source": "プレビューで、ソースに書いた初期データから一覧・詳細・追加の順に確かめます。以前の入力が残っている場合は、必要な内容を控え、先生と確認してからアプリ内で初期化します。",
+      "translation": "En la プレビュー (vista previa), parte de los datos iniciales de tu código fuente y comprueba, en este orden, la lista, la pantalla de detalle y la función de agregar un elemento. Si quedan datos que ingresaste antes, anota lo que necesites y consulta con tu docente antes de restablecer los datos desde la aplicación."
     },
     {
       "source": "一覧の各行から詳細へ進み、名前・種類・理由が一致することを確認します。",
@@ -1151,8 +1151,8 @@
       "translation": "Entrega y verifica el estado de preparación"
     },
     {
-      "source": "コードは変えません。先生が授業中に案内する提出先・締め切りを確認し、STEP 12で自分の <code>M02OshiSave</code> から発行した公開URLを提出します。まだ案内がない場合は、URLを控えて先生へ確認します。",
-      "translation": "Este STEP no tiene cambios de código. Consulta el lugar de entrega y la fecha límite que indique tu docente en clase. Entrega la URL de importación que generaste en el STEP 12 para tu propio proyecto <code>M02OshiSave</code>. Si aún no hay indicaciones, anota la URL y consulta con tu docente."
+      "source": "先生が授業中に案内する提出先・締め切りを確認し、STEP 12で自分の <code>M02OshiSave</code> から発行した公開URLを提出します。まだ案内がない場合は、URLを控えて先生へ確認します。",
+      "translation": "Consulta el lugar de entrega y la fecha límite que indique tu docente en clase. Entrega la URL de importación que generaste en el STEP 12 para tu propio proyecto <code>M02OshiSave</code>. Si aún no hay indicaciones, anota la URL y consulta con tu docente."
     },
     {
       "source": "通常版MonacaのFreeプランではZIPを学生の提出物にしません。先生は公開URLから取り込み、初期データと操作を確認します。公開中の自分のプロジェクトは提出後に削除しません。",
@@ -1179,8 +1179,8 @@
       "translation": "Verifica los lugares que puedes personalizar"
     },
     {
-      "source": "コードは変えません。最後に提出したソースを見ながら、次の3点を確かめます。",
-      "translation": "Este STEP no tiene cambios de código. Por último, mientras miras el código fuente entregado, verifica los siguientes 3 puntos."
+      "source": "提出したソースとプレビューを見比べ、自分が変えた箇所について次の3点を確かめます。",
+      "translation": "Compara el código fuente que entregaste con la プレビュー (vista previa) y comprueba los siguientes tres puntos sobre los cambios que hiciste."
     },
     {
       "source": "どのファイルの、どの文字・色・初期データを変更したか。",

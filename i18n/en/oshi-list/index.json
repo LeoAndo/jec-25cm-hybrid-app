@@ -159,8 +159,8 @@
       "translation": "The new idea is <strong>auto-styling</strong>. You will see how, from one HTML file, the look of each component is chosen to match the OS. For arrays, events, and switching screens, you read the code while comparing it with Web Basics, Android, and iOS."
     },
     {
-      "source": "使うプロジェクトは <code>M01OshiList</code> です。各STEPのコードは、前のSTEPのコードから変える箇所だけを載せています。前から順に、本文が示す場所を書き換えて進みます。授業を休んだなどで途中から合流するときは、先生に伝えて、前のSTEPまでのコードを受け取ってから進みます。",
-      "translation": "The project you use is <code>M01OshiList</code>. The code for each STEP shows only the parts that change from the previous STEP's code. Work through the STEPs in order, editing the places the text points to. If you join partway through, for example because you missed a class, tell your teacher and get the code up to the previous STEP before you continue."
+      "source": "使うプロジェクトは <code>M01OshiList</code> です。各STEPのコードは、前のSTEPのコードから変える箇所だけを載せています。本文の順に作業し、各STEPの確認欄で結果を確かめます。授業を休んだなどで途中から合流するときは、先生に伝えて、前のSTEPまでのコードを受け取ってから進みます。",
+      "translation": "The project you use is <code>M01OshiList</code>. The code for each STEP shows only the parts that change from the previous STEP's code. Follow the instructions in order and use the check box in each STEP to verify the result. If you join partway through, for example because you missed a class, tell your teacher and get the code up to the previous STEP before you continue."
     },
     {
       "source": "コマ",
@@ -327,8 +327,8 @@
       "translation": "Adjust the card's spacing and color with CSS"
     },
     {
-      "source": "<code>www/css/style.css</code> には、STEP 00で書いたコメントの1行だけがあります。この中身を、次のコードですべて置き換えます。HTMLは変えません。",
-      "translation": "<code>www/css/style.css</code> contains only the one comment line you wrote in STEP 00. Replace all of its contents with the following code. Do not change the HTML."
+      "source": "<code>www/css/style.css</code> には、STEP 00で書いたコメントの1行だけがあります。この中身を、次のコードですべて置き換えます。",
+      "translation": "<code>www/css/style.css</code> contains only the one comment line you wrote in STEP 00. Replace all of its contents with the following code."
     },
     {
       "source": "<code>.oshi-card</code> はカード全体、<code>.oshi-name</code> は名前に適用されます。",
@@ -379,8 +379,8 @@
       "translation": "Make three cards with the same structure"
     },
     {
-      "source": "<code>www/index.html</code> で、1枚目のカードを閉じる <code>&lt;/article&gt;</code> の下、<code>&lt;/main&gt;</code> の上に、次のコードを追加します。1つ目と同じ形の <code>article</code> を2つ増やし、名前と種類を変えています。CSSは変えません。CSSは共通なので、3枚とも同じ形になります。",
-      "translation": "In <code>www/index.html</code>, add the following code below the <code>&lt;/article&gt;</code> that closes the first card, above <code>&lt;/main&gt;</code>. It adds two more <code>article</code> elements with the same shape as the first one, with different names and types. Do not change the CSS. The CSS is shared, so all three cards get the same shape."
+      "source": "<code>www/index.html</code> で、1枚目のカードを閉じる <code>&lt;/article&gt;</code> の下、<code>&lt;/main&gt;</code> の上に、次のコードを追加します。1つ目と同じ形の <code>article</code> を2つ増やし、名前と種類を変えています。CSSは共通なので、3枚とも同じ形になります。",
+      "translation": "In <code>www/index.html</code>, add the following code below the <code>&lt;/article&gt;</code> that closes the first card, above <code>&lt;/main&gt;</code>. It adds two more <code>article</code> elements with the same shape as the first one, with different names and types. The CSS is shared, so all three cards get the same shape."
     },
     {
       "source": "www/index.html · 追加 · 1枚目の &lt;/article&gt; の下",
@@ -419,8 +419,8 @@
       "translation": "Session 1 check and customization"
     },
     {
-      "source": "コードは変えません。STEP 03まで書いたコードが、第1コマ終了時の基準です。自分の内容に変える前に、3枚が表示されることを確かめます。カードはまだ押しても何も起きません。",
-      "translation": "There are no code changes in this STEP. The code you have written up to STEP 03 is the reference at the end of session 1. Before changing it to your own content, check that the three cards are displayed. Tapping a card does nothing yet."
+      "source": "Monacaのプレビューで、3枚のカードにそれぞれ名前・種類・好きな理由が表示されることを確かめます。いまのカードは表示用です。",
+      "translation": "In Monaca's プレビュー (Preview), check that each of the three cards shows a name, a type, and a reason you like it. At this point the cards are just for display."
     },
     {
       "source": "自分の好きなものを1つ選び、1枚目の名前・種類・好きな理由を自分の言葉へ変えます。",
@@ -479,8 +479,8 @@
       "translation": "www/index.html · add · below the link for components/loader.css"
     },
     {
-      "source": "続けて、<code>css/style.css</code> を読み込む <code>link</code> の下、<code>&lt;/head&gt;</code> の上に、Onsen UIのJavaScript1本と自分の <code>js/app.js</code> を読み込む <code>script</code> を追加します。CSSのファイルは変えません。",
-      "translation": "Next, below the <code>link</code> that loads <code>css/style.css</code> and above <code>&lt;/head&gt;</code>, add the <code>script</code> tags that load the one Onsen UI JavaScript file and your own <code>js/app.js</code>. Do not change the CSS file."
+      "source": "続けて、<code>css/style.css</code> を読み込む <code>link</code> の下、<code>&lt;/head&gt;</code> の上に、Onsen UIのJavaScript1本と自分の <code>js/app.js</code> を読み込む <code>script</code> を追加します。",
+      "translation": "Next, below the <code>link</code> that loads <code>css/style.css</code> and above <code>&lt;/head&gt;</code>, add the <code>script</code> tags that load the one Onsen UI JavaScript file and your own <code>js/app.js</code>."
     },
     {
       "source": "www/index.html · 追加 · css/style.css の link の下",
@@ -511,8 +511,8 @@
       "translation": "Replace the page and toolbar with Onsen UI"
     },
     {
-      "source": "<code>www/index.html</code> の <code>body</code> の中を <code>ons-page</code> で囲み、その先頭に <code>ons-toolbar</code> を置きます。カードはまだ前のコマのHTMLです。CSSと <code>app.js</code> は変えません。",
-      "translation": "Wrap the inside of <code>body</code> in <code>www/index.html</code> in <code>ons-page</code>, and put <code>ons-toolbar</code> at its top. The cards are still the HTML from the previous session. Do not change the CSS or <code>app.js</code>."
+      "source": "<code>www/index.html</code> の <code>body</code> の中を <code>ons-page</code> で囲み、その先頭に <code>ons-toolbar</code> を置きます。カードはまだ前のコマのHTMLです。",
+      "translation": "Wrap the inside of <code>body</code> in <code>www/index.html</code> in <code>ons-page</code>, and put <code>ons-toolbar</code> at its top. The cards are still the HTML from the previous session."
     },
     {
       "source": "まず、<code>&lt;body&gt;</code> の下、<code>&lt;main class=\"app-section\"&gt;</code> の上に追加します。",
@@ -635,8 +635,8 @@
       "translation": "The new concept of this unit is <strong>auto-styling</strong>. Depending on the runtime environment, Onsen UI switches the same <code>ons-toolbar</code> and <code>ons-list-item</code> to an iOS look or an Android look. You do not need to build two sets of screens, one for each OS."
     },
     {
-      "source": "<code>www/js/app.js</code> の3行目、<code>// ons.platform.select(\"android\");</code> の1行を、次のように置き換えます。先頭の <code>//</code> を消し、この行を有効にします。上の2行のコメントは残します。HTMLとCSSは変えません。保存して<strong>プレビュー全体を再読み込み</strong>します。",
-      "translation": "Replace line 3 of <code>www/js/app.js</code>, the line <code>// ons.platform.select(\"android\");</code>, as follows. Remove the leading <code>//</code> to enable this line. Keep the two comment lines above it. Do not change the HTML or the CSS. Save and <strong>reload the whole preview</strong>."
+      "source": "<code>www/js/app.js</code> の3行目、<code>// ons.platform.select(\"android\");</code> の1行を、次のように置き換えます。先頭の <code>//</code> を消し、この行を有効にします。上の2行のコメントは残します。保存して<strong>プレビュー全体を再読み込み</strong>します。",
+      "translation": "Replace line 3 of <code>www/js/app.js</code>, the line <code>// ons.platform.select(\"android\");</code>, as follows. Remove the leading <code>//</code> to enable this line. Keep the two comment lines above it. Save and <strong>reload the whole preview</strong>."
     },
     {
       "source": "www/js/app.js · 置き換え · // ons.platform.select(\"android\"); の1行",
@@ -731,8 +731,8 @@
       "translation": "Run code once the page is ready"
     },
     {
-      "source": "第3コマでは、配列に書いたデータから一覧を作り、押した名前を表示します。第2コマの終わりのコードから始めます。まず、<code>www/js/app.js</code> の3行目、<code>// ons.platform.select(\"android\");</code> の下に、1行空けて次のコードを追加します。ファイルの末尾になります。HTMLとCSSは変えません。",
-      "translation": "In session 3, you build the list from data written in an array and display the name you tapped. You start from the code at the end of session 2. First, in <code>www/js/app.js</code>, leave one blank line below line 3, <code>// ons.platform.select(\"android\");</code>, and add the following code. It goes at the end of the file. Do not change the HTML or the CSS."
+      "source": "第3コマでは、配列に書いたデータから一覧を作り、押した名前を表示します。第2コマの終わりのコードから始めます。まず、<code>www/js/app.js</code> の3行目、<code>// ons.platform.select(\"android\");</code> の下に、1行空けて次のコードを追加します。ファイルの末尾になります。",
+      "translation": "In session 3, you build the list from data written in an array and display the name you tapped. You start from the code at the end of session 2. First, in <code>www/js/app.js</code>, leave one blank line below line 3, <code>// ons.platform.select(\"android\");</code>, and add the following code. It goes at the end of the file."
     },
     {
       "source": "www/js/app.js · 追加 · // ons.platform.select(\"android\"); の下",
@@ -763,8 +763,8 @@
       "translation": "Put the three items of data into an array"
     },
     {
-      "source": "<code>www/js/app.js</code> を2か所変えます。HTMLとCSSは変えません。まず、3行目の <code>// ons.platform.select(\"android\");</code> と、STEP 10で追加した <code>// ページの要素が使えるようになってから処理する。</code> の間に、次のコードを追加します。前後は1行ずつ空けます。",
-      "translation": "You change two places in <code>www/js/app.js</code>. Do not change the HTML or the CSS. First, add the following code between line 3, <code>// ons.platform.select(\"android\");</code>, and <code>// ページの要素が使えるようになってから処理する。</code>, which you added in STEP 10. Leave one blank line before and after it."
+      "source": "<code>www/js/app.js</code> を2か所変えます。まず、3行目の <code>// ons.platform.select(\"android\");</code> と、STEP 10で追加した <code>// ページの要素が使えるようになってから処理する。</code> の間に、次のコードを追加します。前後は1行ずつ空けます。",
+      "translation": "You change two places in <code>www/js/app.js</code>. First, add the following code between line 3, <code>// ons.platform.select(\"android\");</code>, and <code>// ページの要素が使えるようになってから処理する。</code>, which you added in STEP 10. Leave one blank line before and after it."
     },
     {
       "source": "次に、<code>init</code> の中で <code>txt_selected</code> に「一覧を準備しました」を入れている1行を、次の1行に置き換えます。",
@@ -823,8 +823,8 @@
       "translation": "Build rows from the array and fill in the text"
     },
     {
-      "source": "このSTEPでは、HTMLとJavaScriptを書き換えます。CSSは変えません。HTMLの <code>ons-list</code> は空になり、JavaScriptの <code>renderOshiList</code> が一覧を組み立てます。",
-      "translation": "In this STEP, you edit the HTML and the JavaScript. Do not change the CSS. <code>ons-list</code> in the HTML becomes empty, and <code>renderOshiList</code> in the JavaScript builds the list."
+      "source": "このSTEPでは、HTMLとJavaScriptを書き換えます。HTMLの <code>ons-list</code> は空になり、JavaScriptの <code>renderOshiList</code> が一覧を組み立てます。",
+      "translation": "In this STEP, you edit the HTML and the JavaScript. <code>ons-list</code> in the HTML becomes empty, and <code>renderOshiList</code> in the JavaScript builds the list."
     },
     {
       "source": "<code>www/index.html</code> では、<code>&lt;ons-list id=\"list_oshi\"&gt;</code> の行から <code>&lt;/ons-list&gt;</code> の行までを、次の1行に置き換えます。中の3個の <code>ons-list-item</code> は残しません。STEP 09で名前や種類をアレンジした人は、その文字を控えておき、STEP 14で配列に書きます。",
@@ -887,8 +887,8 @@
       "translation": "Display the name of the row you tapped"
     },
     {
-      "source": "<code>www/js/app.js</code> を2か所変えます。HTMLとCSSは変えません。<code>renderOshiList</code> の2回目の <code>for</code> の中では、<code>txt_genre_</code> の行の下が空行になっています。その空行の下、<code>for</code> を閉じる <code>}</code> の上に、各行の <code>click</code> イベントを追加します。押された行に対応する <code>oshiItems[i]</code> を、<code>selectOshi</code> へ渡します。",
-      "translation": "You change two places in <code>www/js/app.js</code>. Do not change the HTML or the CSS. Inside the second <code>for</code> in <code>renderOshiList</code>, there is a blank line below the <code>txt_genre_</code> line. Below that blank line, and above the <code>}</code> that closes the <code>for</code>, add a <code>click</code> event for each row. It passes the <code>oshiItems[i]</code> that matches the tapped row to <code>selectOshi</code>."
+      "source": "<code>www/js/app.js</code> を2か所変えます。<code>renderOshiList</code> の2回目の <code>for</code> の中では、<code>txt_genre_</code> の行の下が空行になっています。その空行の下、<code>for</code> を閉じる <code>}</code> の上に、各行の <code>click</code> イベントを追加します。押された行に対応する <code>oshiItems[i]</code> を、<code>selectOshi</code> へ渡します。",
+      "translation": "You change two places in <code>www/js/app.js</code>. Inside the second <code>for</code> in <code>renderOshiList</code>, there is a blank line below the <code>txt_genre_</code> line. Below that blank line, and above the <code>}</code> that closes the <code>for</code>, add a <code>click</code> event for each row. It passes the <code>oshiItems[i]</code> that matches the tapped row to <code>selectOshi</code>."
     },
     {
       "source": "www/js/app.js · 追加 · 2回目の for の中、空行の下",
@@ -927,12 +927,12 @@
       "translation": "Check the roles of data and display"
     },
     {
-      "source": "コードは変えません。STEP 13まで書いたコードが、第3コマの基準です。HTMLは一覧を置く場所、CSSは見た目、JavaScriptの配列は内容、関数は行の作成と選択を担当しています。",
-      "translation": "There are no code changes in this STEP. The code you have written up to STEP 13 is the reference for session 3. The HTML is where the list goes, the CSS is the look, the JavaScript array is the content, and the functions handle building the rows and the selection."
+      "source": "<code>www/js/app.js</code> の配列 <code>oshiItems</code> を開きます。この配列の値を、行を作る関数と選んだ名前を表示する関数がそれぞれどこに使うか、プレビューで確かめます。",
+      "translation": "Open the <code>oshiItems</code> array in <code>www/js/app.js</code>. In プレビュー (Preview), check where the function that builds the rows and the function that displays the selected name each use the values from this array."
     },
     {
-      "source": "配列の2件目の名前と種類を書き換え、再読み込みします。一覧と選択中の両方へ同じ変更が出ることを確認します。",
-      "translation": "Change the name and type of the second item in the array and reload. Check that the same change appears both in the list and in the selected text."
+      "source": "2件目の名前と種類を書き換えて保存し、プレビューを再読み込みします。2行目に新しい名前と種類が表示されたら、その行を押し、一覧の下の「選択中」にも同じ名前が出ることを確かめます。",
+      "translation": "Change the name and type of the second item, save, and reload プレビュー (Preview). When the new name and type appear in the second row, tap that row. Check that the same name also appears next to 「選択中」 (Selected) below the list."
     },
     {
       "source": "1件を複製して末尾へ加え、件数が4件になることを試します。オブジェクトの間のカンマに注意します。確認後は3件へ戻しても、自分の内容を残しても構いません。",
@@ -967,8 +967,8 @@
       "translation": "Make the list a page managed by the navigator"
     },
     {
-      "source": "第4コマでは一覧から詳細を開き、戻れるようにします。第3コマの終わりのコードから始めます。このSTEPでは <code>www/index.html</code> だけを変えます。CSSとJavaScriptは変えません。",
-      "translation": "In session 4, you open the detail screen from the list and make it possible to go back. You start from the code at the end of session 3. In this STEP, you change only <code>www/index.html</code>. Do not change the CSS or the JavaScript."
+      "source": "第4コマでは一覧から詳細を開き、戻れるようにします。第3コマの終わりのコードから始めます。このSTEPでは <code>www/index.html</code> だけを変えます。",
+      "translation": "In session 4, you open the detail screen from the list and make it possible to go back. You start from the code at the end of session 3. In this STEP, you change only <code>www/index.html</code>."
     },
     {
       "source": "まず、<code>&lt;body&gt;</code> の下、<code>&lt;ons-page id=\"page_list\"&gt;</code> の上に追加します。",
@@ -1155,16 +1155,16 @@
       "translation": "Check the finished version and make it your own favorites notebook"
     },
     {
-      "source": "コードは変えません。STEP 17まで書いたコードが、<code>M01OshiList</code> の完成版です。順番に確認します。自分のアレンジを残す場合は、データや色の違いと、処理の違いを分けて見比べます。",
-      "translation": "There are no code changes in this STEP. The code you have written up to STEP 17 is the finished version of <code>M01OshiList</code>. Check the items in order. If you keep your own customizations, compare differences in data and colors separately from differences in the code logic."
+      "source": "自分の好きなものノートをプレビューで開き、一覧からどの行を押しても、その項目の詳細が開くことを確かめます。",
+      "translation": "Open your favorites notebook in プレビュー (Preview). Check that tapping any row in the list opens the detail screen for that item."
     },
     {
-      "source": "再読み込み直後は、見出しと3件の一覧が見えます。",
-      "translation": "Right after a reload, you see the heading and a list of three items."
+      "source": "再読み込みして、見出しと、<code>oshiItems</code> に入れた件数の行が見えることを確かめます。",
+      "translation": "Reload and check that you can see the heading and one row for each item in <code>oshiItems</code>."
     },
     {
-      "source": "3件を順に開き、それぞれの名前・種類・理由が正しいことを確かめます。詳細の左上の戻るボタンを1回押すと、一覧へ戻ります。",
-      "translation": "Open the three items in order and check that the name, type, and reason of each are correct. Tap the back button at the top left of the detail screen once to return to the list."
+      "source": "一覧の行を順に開き、それぞれの名前・種類・理由が自分の書いた内容と合うことを確かめます。詳細の左上の戻るボタンを1回押すと、一覧へ戻ります。",
+      "translation": "Open each row in the list in order. Check that its name, type, and reason match what you wrote. Tap the back button at the top left of the detail screen once to return to the list."
     },
     {
       "source": "先頭のOS強制指定がコメントになっていることを確認します。STEP 09と同じく、Monacaの端末選択で <code>iPhone 15</code>、<code>Pixel 8</code> を選び、それぞれ <code>Reload</code> を押して一覧・詳細・戻るを比べます。",
@@ -1203,8 +1203,8 @@
       "translation": "Generate and submit the import URL"
     },
     {
-      "source": "コードは変えません。STEP 18で確かめた自分の好きなものノートを、公開URLで提出します。Monaca系の課題は、自分のプロジェクトを公開し、発行されたURLを先生に渡して提出します。通常版MonacaのFreeプランでは、プロジェクトをZIPなどのファイルに書き出せないので、ファイルではなくURLで渡します。",
-      "translation": "There are no code changes in this STEP. Submit the favorites notebook you checked in STEP 18 using its import URL. For Monaca assignments, publish your own project and give your teacher the resulting URL. The Free plan for standard Monaca does not let you export projects as ZIP files or other files, so submit the URL instead of a file."
+      "source": "Monaca クラウド IDEで自分の好きなものノートを公開し、発行されたURLを先生が案内する提出先へ貼り付けます。通常版MonacaのFreeプランではプロジェクトをZIPに書き出せないため、先生はこのURLから作品を取り込みます。",
+      "translation": "Publish your favorites notebook in the Monaca クラウド IDE and paste the URL it generates into the submission site your teacher specifies. The Free plan for standard Monaca cannot export a project as a ZIP, so your teacher will use this URL to import your work."
     },
     {
       "source": "編集したファイルを、すべて保存します。保存していない変更は、相手へ渡りません。",

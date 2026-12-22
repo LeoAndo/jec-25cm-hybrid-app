@@ -151,8 +151,8 @@
       "translation": "El proyecto de esta unidad es <code>F02StampRelease</code>. En este libro de texto se incluye el código inicial y los pasos de creación y ejecución. También puedes continuar a partir del tablero de sellos que ya hayas creado. Léelo comparándolo con tus conocimientos de Fundamentos web y Java/Swift."
     },
     {
-      "source": "STEP 00では開始コードの全体を載せ、STEP 01からは、前のSTEPのコードから変える箇所だけを載せています。前から順に、本文が示す場所を書き換えて進みます。授業を休んだなどで途中から合流するときは、先生に伝えて、前のSTEPまでのコードを受け取ってから進みます。",
-      "translation": "En el STEP 00 se muestra el código inicial completo y, a partir del STEP 01, solo las partes que cambian respecto al código del STEP anterior. Avanza en orden desde el principio y modifica los lugares que indica el texto. Si te incorporas a mitad de camino, por ejemplo porque faltaste a una clase, avísale a tu docente y recibe el código hasta el STEP anterior antes de continuar."
+      "source": "STEP 00では開始コードの全体を載せ、STEP 01からは、前のSTEPのコードから変える箇所だけを載せています。本文の順に作業し、各STEPの確認欄で結果を確かめます。授業を休んだなどで途中から合流するときは、先生に伝えて、前のSTEPまでのコードを受け取ってから進みます。",
+      "translation": "En el STEP 00 se muestra el código inicial completo y, a partir del STEP 01, solo las partes que cambian respecto al código del STEP anterior. Sigue las instrucciones en orden y comprueba el resultado en la casilla de verificación de cada STEP. Si te incorporas a mitad de camino, por ejemplo porque faltaste a una clase, avísale a tu docente y recibe el código hasta el STEP anterior antes de continuar."
     },
     {
       "source": "STEP 00 · コマ12",
@@ -475,10 +475,6 @@
       "translation": "Personalizar el tema de entrada"
     },
     {
-      "source": "コードは変えません。STEP 03まで書いたコードが、第12コマ終了時の基準です。",
-      "translation": "Este STEP no tiene cambios de código. El código que escribiste hasta el STEP 03 es la referencia al final de la clase 12."
-    },
-    {
       "source": "名前と理由の入力例、見出し、カードの初期データを自分の題材へ変えます。個人的な体験を開示する必要はなく、架空の習慣でも構いません。",
       "translation": "Cambia los ejemplos de entrada para el nombre y la razón, los encabezados y los datos iniciales de las tarjetas a tu propio tema. No es necesario que reveles experiencias personales; los hábitos ficticios también están bien."
     },
@@ -539,10 +535,6 @@
       "translation": "Abre el mismo tablero de sellos en Visual Studio Code y muéstralo en el iPhone siguiendo las <a1>capturas del STEP 00</a1>. Al empezar, puedes agregar hábitos escribiéndolos, pero desaparecen al reiniciar. Hoy guardaremos los registros en el dispositivo."
     },
     {
-      "source": "このSTEPでは、コードは変えません。保存の処理を書く前に、完了を待つ処理の流れを読みます。",
-      "translation": "Este STEP no tiene cambios de código. Antes de escribir el procesamiento de guardado, lee el flujo del procesamiento que espera la finalización."
-    },
-    {
       "source": "この単元の新概念は<strong>非同期処理と、その完了を待つ<code>async</code> / <code>await</code></strong>です。Dartの<code>Future</code>は、後で完了する処理の結果を表します。<code>Future&lt;bool&gt;</code>なら、完了後に<code>true</code>か<code>false</code>を受け取る形です。",
       "translation": "El nuevo concepto de esta unidad es el <strong>procesamiento asíncrono (非同期処理) y <code>async</code> / <code>await</code>, que esperan su finalización</strong>. En Dart, <code>Future</code> representa el resultado de un procesamiento que se completará más tarde. Con <code>Future&lt;bool&gt;</code>, se recibe <code>true</code> o <code>false</code> una vez completado."
     },
@@ -551,8 +543,8 @@
       "translation": "Dentro de una función con <code>async</code>, puedes usar <code>await</code>. Con <code>await</code>, la ejecución continúa después de que se complete ese procesamiento. En lugar de detener toda la pantalla de forma síncrona para esperar, la pantalla puede seguir mostrándose mientras se espera. Así se crea un orden en el que no se muestre “guardado” ni se borre la entrada antes de que se complete el guardado."
     },
     {
-      "source": "次は流れを読む抜粋で、このSTEPではまだ追加しません。次のSTEPでパッケージを加え、コードを書き換えます。",
-      "translation": "A continuación se muestra un fragmento para leer el flujo; aún no lo agregues en este STEP. En el siguiente STEP agregaremos el paquete y modificaremos el código."
+      "source": "下のDartとJavaの例を読み比べます。Dartでは、どの行で保存の完了を待ち、どの条件で次の処理に進むかを確かめましょう。",
+      "translation": "Compara los ejemplos de Dart y Java de abajo. En Dart, identifica la línea que espera a que termine el guardado y la condición que permite continuar con el siguiente paso."
     },
     {
       "source": "Javaの同期的な戻り値と比較し、今回は<code>Future</code>の完了を待って結果を得る点を新しく扱います。Java／Swiftの非同期APIを履修済みとは仮定しません。既知の順次処理から「完了後の続き」と「待機中の画面」を区別します。",
@@ -811,10 +803,6 @@
       "translation": "Verificar el guardado y personalizar"
     },
     {
-      "source": "コードは変えません。STEP 08まで書いたコードが、第13コマ終了時の基準です。",
-      "translation": "Este STEP no tiene cambios de código. El código que escribiste hasta el STEP 08 es la referencia al final de la clase 13."
-    },
-    {
       "source": "入力→保存→詳細→再起動→復元を一続きで確かめます。次に<code>createInitialHabits</code>の名前と理由を自分の題材へ変えます。",
       "translation": "Verifica de manera continua el flujo: entrada → guardado → detalles → reinicio → restauración. A continuación, cambia los nombres y las razones en <code>createInitialHabits</code> por tu propio tema."
     },
@@ -863,10 +851,6 @@
       "translation": "Abre en Visual Studio Code el tablero de sellos capaz de guardar datos. Hoy lo ejecutaremos por primera vez en Android y crearemos el APK para entregar. La descarga inicial del SDK, Gradle, etc., también se realiza dentro del horario de clase."
     },
     {
-      "source": "このSTEPでは、<code>lib/main.dart</code>のコードは変えません。STEP 09までのコードを、Androidで初めて動かします。",
-      "translation": "Este STEP no tiene cambios en el código de <code>lib/main.dart</code>. Ejecuta por primera vez en Android el código hasta el STEP 09."
-    },
-    {
       "source": "<code>flutter doctor -v</code>で<code>Android toolchain</code>の項目を確認します。不足やライセンスの案内がある場合は先生と内容を確認します。",
       "translation": "Verifica el elemento <code>Android toolchain</code> con <code>flutter doctor -v</code>. Si faltan componentes o aparece un aviso de licencia, revisa el contenido con tu docente."
     },
@@ -907,10 +891,6 @@
       "translation": "Generar el APK en formato de entrega"
     },
     {
-      "source": "コードは変えません。STEP 09までのコードから、提出するAPKを作ります。",
-      "translation": "Este STEP no tiene cambios de código. A partir del código hasta el STEP 09, genera el APK que vas a entregar."
-    },
-    {
       "source": "Androidで一覧・追加・保存・詳細を確認したら、デバッグツールバーの四角 <code>Stop</code> で実行を終了します。提出用の<code>release</code> APKを作るため、ソースを保存し、<code>flutter analyze</code>で指摘がないか確認します。",
       "translation": "Tras comprobar la lista, la adición de hábitos, el guardado y los detalles en Android, detén la ejecución con el cuadrado <code>Stop</code> de la barra de herramientas de depuración. Para crear el APK de tipo <code>release</code> que vas a entregar, guarda el código fuente y comprueba con <code>flutter analyze</code> si hay problemas."
     },
@@ -943,12 +923,8 @@
       "translation": "Instalar el APK generado"
     },
     {
-      "source": "コードは変えません。STEP 11で作ったAPKを、そのまま使います。",
-      "translation": "Este STEP no tiene cambios de código. Usa tal cual el APK que generaste en el STEP 11."
-    },
-    {
-      "source": "生成したAPKをそのままAndroidエミュレータへ入れます。まだデバッグ実行中なら、ツールバーの四角 <code>Stop</code> で終了します。ターミナルで<code>flutter devices</code>を実行し、APKを入れるAndroidエミュレータのIDを確認します。下のAndroid端末IDは実際のIDに置き換えます。",
-      "translation": "Instala el APK generado tal cual en el emulador de Android. Si todavía estás depurando, detén la ejecución con el cuadrado <code>Stop</code> de la barra de herramientas. Ejecuta <code>flutter devices</code> en la terminal y busca el ID del emulador de Android donde vas a instalar el APK. Sustituye el ID del dispositivo Android que aparece abajo por el ID real."
+      "source": "STEP 11で作った<code>app-release.apk</code>をAndroidエミュレータにインストールします。まだデバッグ実行中なら、ツールバーの四角 <code>Stop</code> で終了します。ターミナルで<code>flutter devices</code>を実行し、APKを入れるAndroidエミュレータのIDを確認します。下のAndroid端末IDは実際のIDに置き換えます。",
+      "translation": "Instala en el emulador de Android el <code>app-release.apk</code> que generaste en el STEP 11. Si todavía estás depurando, detén la ejecución con el cuadrado <code>Stop</code> de la barra de herramientas. Ejecuta <code>flutter devices</code> en la terminal y busca el ID del emulador de Android donde vas a instalar el APK. Sustituye el ID del dispositivo Android que aparece abajo por el ID real."
     },
     {
       "source": "<code>use-application-binary</code>で指定したファイルを使うため、ここで別のソースを再ビルドする操作ではありません。<code>no-resident</code>は起動後にコマンドを終了する指定で、アプリは端末で操作できます。",
@@ -995,12 +971,8 @@
       "translation": "Distinguir entre el código fuente y los datos guardados"
     },
     {
-      "source": "コードは変えません。APKに入るものと、端末に残る記録を区別します。",
-      "translation": "Este STEP no tiene cambios de código. Distingue entre lo que se incluye en el APK y los registros que quedan en el dispositivo."
-    },
-    {
-      "source": "APKに入るのはビルドされたアプリで、エミュレータへ入力した記録ではありません。教員が別の端末へ初めて入れたとき、学生の入力済みの4件目は出ません。",
-      "translation": "Lo que se incluye en el APK es la aplicación compilada, no los registros que ingresaste en el emulador. Cuando el docente la instale por primera vez en otro dispositivo, no aparecerá el cuarto elemento ingresado por el estudiante."
+      "source": "Androidの一覧を開き、<code>createInitialHabits</code>に書いた習慣と、入力画面から追加した習慣を見比べます。先生が別の端末にAPKを初めて入れると、ソースに書いた初期の習慣が表示されます。入力画面から追加した習慣は、自分が入力した端末に残ります。",
+      "translation": "Abre la lista en Android. Compara los hábitos de <code>createInitialHabits</code> con los que agregaste desde la pantalla de entrada. Cuando tu docente instale el APK por primera vez en otro dispositivo, verá los hábitos iniciales del código fuente. Los hábitos que agregaste desde la pantalla de entrada quedan en el dispositivo donde los ingresaste."
     },
     {
       "source": "相手にも見せたい題材は<code>createInitialHabits</code>へ書きます。名前・理由、画面の見出し・入力例、配色など、ソースに残した変更がアレンジの対象です。保存済みデータで初期値が隠れている場合は、必要な記録を控えてアプリ内で初期化し、確認します。",
@@ -1025,10 +997,6 @@
     {
       "source": "配色を整えてAPKを作り直す",
       "translation": "Ajustar los colores y regenerar el APK"
-    },
-    {
-      "source": "コードは変えません。STEP 08まで書いたコードが、第14コマ終了時の基準です。",
-      "translation": "Este STEP no tiene cambios de código. El código que escribiste hasta el STEP 08 es la referencia al final de la clase 14."
     },
     {
       "source": "配色・余白・題材を調整し、もう一度APKを作ります。ここでは新しい機能を追加せず、既に扱った場所を変えます。",
@@ -1083,12 +1051,8 @@
       "translation": "Decidir el orden de la verificación final"
     },
     {
-      "source": "Visual Studio Codeで自分のスタンプ帳を開きます。今日は新しい概念を追加せず、作品を仕上げて通常APKを提出します。",
-      "translation": "Abre tu propio tablero de sellos en Visual Studio Code. Hoy no agregaremos conceptos nuevos; daremos los toques finales a la aplicación y entregaremos el APK normal."
-    },
-    {
-      "source": "このコマでは、教科書のコードは変えません。STEP 14までに自分でアレンジしたコードを、上書きせずにそのまま仕上げます。",
-      "translation": "En esta clase, el libro de texto no tiene cambios de código. Termina tal cual, sin sobrescribirlo, el código que personalizaste por tu cuenta hasta el STEP 14."
+      "source": "Visual Studio Codeで前のコマにアレンジした自分のスタンプ帳を開きます。提出するAPKを作る前に、次の操作を試しましょう。",
+      "translation": "Abre en Visual Studio Code el tablero de sellos que personalizaste en la clase anterior. Prueba las siguientes operaciones antes de generar el APK que vas a entregar."
     },
     {
       "source": "確認順を決め、結果を短く控えます。必要な記録は初期化前に別に残します。",
@@ -1139,10 +1103,6 @@
       "translation": "Completarlo como tu propio trabajo"
     },
     {
-      "source": "コードは変えません。STEP 15までのコードで、題材と見た目の値を自分で変えて仕上げます。",
-      "translation": "Este STEP no tiene cambios de código. Con el código hasta el STEP 15, cambia por tu cuenta el tema y los valores de la apariencia para darle los toques finales."
-    },
-    {
       "source": "自分の題材に合う名前・理由・見出し・入力例をそろえます。「何を続けたい人が使うアプリか」が初期画面から伝わるようにします。本人の私生活を公開する必要はありません。",
       "translation": "Alinea nombres, razones, encabezados y ejemplos de entrada que se adapten a tu propio tema. Haz que desde la pantalla inicial se transmita “para qué tipo de persona que desea continuar qué hábito es esta aplicación”. No es necesario que expongas tu vida privada."
     },
@@ -1173,10 +1133,6 @@
     {
       "source": "最終APKを確認して提出する",
       "translation": "Verificar el APK final y entregarlo"
-    },
-    {
-      "source": "コードは変えません。STEP 16で仕上げたコードから、最終APKを作ります。",
-      "translation": "Este STEP no tiene cambios de código. Genera el APK final a partir del código que terminaste en el STEP 16."
     },
     {
       "source": "ソースを保存し、<code>flutter analyze</code>の指摘を確認して、<code>flutter build apk</code>で最終APKを作ります。生成した<code>app-release.apk</code>そのものをSTEP 12のコマンドでAndroidへ入れ、STEP 15の順で確認します。",
@@ -1211,12 +1167,8 @@
       "translation": "Verificar las partes modificadas y el funcionamiento"
     },
     {
-      "source": "コードは変えません。STEP 17で提出したアプリで確かめます。",
-      "translation": "Este STEP no tiene cambios de código. Verifica con la aplicación que entregaste en el STEP 17."
-    },
-    {
-      "source": "提出したアプリを動かしながら、次の内容を確かめます。",
-      "translation": "Mientras ejecutas la aplicación entregada, comprueba los siguientes aspectos."
+      "source": "提出したAPKを入れたAndroidエミュレータでスタンプ帳を開き、自分のソースと画面を見比べながら次の4点を確かめます。",
+      "translation": "Abre el tablero de sellos en el emulador de Android donde instalaste el APK que entregaste. Comprueba los siguientes cuatro puntos mientras comparas tu código fuente con la pantalla."
     },
     {
       "source": "どのような人が、何を記録するためのスタンプ帳になっているか。",
@@ -1255,12 +1207,8 @@
       "translation": "Repasar las partes que puedes personalizar"
     },
     {
-      "source": "コードは変えません。STEP 08まで書いたコードが、この単元の完成版です。",
-      "translation": "Este STEP no tiene cambios de código. El código que escribiste hasta el STEP 08 es la versión terminada de esta unidad."
-    },
-    {
-      "source": "最後に、既に扱ったアレンジの場所を振り返ります。<code>createInitialHabits</code>の題材、<code>Text</code>の案内、<code>ThemeData</code>の配色、<code>StampMarks</code>の色、<code>Padding</code>や<code>SizedBox</code>の余白を、自分の目的に合わせて変えられます。",
-      "translation": "Por último, repasemos los puntos de personalización ya tratados. Puedes cambiar el tema en <code>createInitialHabits</code>, las indicaciones en <code>Text</code>, los colores en <code>ThemeData</code>, los colores en <code>StampMarks</code> y los márgenes en <code>Padding</code> o <code>SizedBox</code> según tu propio objetivo."
+      "source": "自分のソースを開き、提出したアプリのどこにアレンジが表れているかを振り返ります。<code>createInitialHabits</code>の題材、<code>Text</code>の案内、<code>ThemeData</code>の配色、<code>StampMarks</code>の色、<code>Padding</code>や<code>SizedBox</code>の余白を、自分の目的に合わせて変えられます。",
+      "translation": "Abre tu código fuente e identifica dónde se ven tus cambios en la aplicación que entregaste. Puedes cambiar el tema en <code>createInitialHabits</code>, las indicaciones en <code>Text</code>, los colores en <code>ThemeData</code>, los colores en <code>StampMarks</code> y los márgenes en <code>Padding</code> o <code>SizedBox</code> según tu propio objetivo."
     },
     {
       "source": "追加で直す場合も、ソース保存→解析→APK作成→そのAPKの操作確認という順番を保ちます。提出後にファイルを差し替える場合は、教員の提出ルールに従います。",

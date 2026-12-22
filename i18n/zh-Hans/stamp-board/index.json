@@ -47,8 +47,8 @@
       "translation": "03 保存并热重载"
     },
     {
-      "source": "04 文字と大きさをアレンジする",
-      "translation": "04 修改文字和大小"
+      "source": "04 変更を控えて実行を終える",
+      "translation": "04 记下修改并结束运行"
     },
     {
       "source": "コマ9 · STEP 05〜09",
@@ -59,16 +59,16 @@
       "translation": "05 把习惯做成1张卡片"
     },
     {
-      "source": "06 余白と縦横の並びを読む",
-      "translation": "06 读懂边距和纵横排列"
+      "source": "06 カードの並びを読み、余白を変える",
+      "translation": "06 查看卡片的布局并调整边距"
     },
     {
       "source": "07 データから一覧を作る",
       "translation": "07 根据数据生成列表"
     },
     {
-      "source": "08 配色と表示をそろえる",
-      "translation": "08 统一配色和显示"
+      "source": "08 一覧の配色と表示を読み取る",
+      "translation": "08 查看列表的配色和显示效果"
     },
     {
       "source": "09 カードの題材をアレンジする",
@@ -79,16 +79,16 @@
       "translation": "第10节课 · STEP 10～14"
     },
     {
-      "source": "10 回数と画面の関係を読む",
-      "translation": "10 读懂次数与页面的关系"
+      "source": "10 回数を変えて一覧の表示を確かめる",
+      "translation": "10 更改次数并检查列表的显示"
     },
     {
       "source": "11 setStateでスタンプを増やす",
       "translation": "11 用 setState 增加印章"
     },
     {
-      "source": "12 合計とマークを値から作る",
-      "translation": "12 根据值生成合计和标记"
+      "source": "12 スタンプを押して合計とマークを確かめる",
+      "translation": "12 盖印章并检查合计和标记"
     },
     {
       "source": "13 上限と戻す操作を確かめる",
@@ -111,8 +111,8 @@
       "translation": "16 用 Navigator 打开详情"
     },
     {
-      "source": "17 受け取った習慣を表示する",
-      "translation": "17 显示收到的习惯"
+      "source": "17 詳細に表示された習慣を確かめる",
+      "translation": "17 核对详情中显示的习惯"
     },
     {
       "source": "18 一覧と詳細を通して確かめる",
@@ -151,8 +151,8 @@
       "translation": "本单元制作的项目是 <code>F01StampBoard</code>。仅凭本课本，就可以完成从新建到运行列表、印章、详情界面的全过程。阅读时请对照 Web 基础和 Java/Swift 的知识。"
     },
     {
-      "source": "各STEPのコードは、前のSTEPのコードから変える箇所だけを載せています。前から順に、本文が示す場所を書き換えて進みます。授業を休んだなどで途中から合流するときは、先生に伝えて、前のSTEPまでのコードを受け取ってから進みます。",
-      "translation": "各 STEP 的代码只列出相对上一个 STEP 的代码需要改动的地方。请从前往后按顺序，改写正文所指出的位置，逐步推进。如果因为缺课等原因要中途加入，请告诉老师，拿到截至上一个 STEP 的代码后再继续。"
+      "source": "各STEPのコードは、前のSTEPのコードから変える箇所だけを載せています。本文の順に作業し、各STEPの確認欄で結果を確かめます。授業を休んだなどで途中から合流するときは、先生に伝えて、前のSTEPまでのコードを受け取ってから進みます。",
+      "translation": "各 STEP 的代码只列出相对上一个 STEP 的代码需要改动的地方。按正文的顺序操作，在每个 STEP 的检查栏中确认结果。如果因为缺课等原因要中途加入，请告诉老师，拿到截至上一个 STEP 的代码后再继续。"
     },
     {
       "source": "STEP 00 · コマ8",
@@ -367,8 +367,8 @@
       "translation": "这是修改后的示例。如果看到自己写的那句话，就说明热重载已让更改生效。"
     },
     {
-      "source": "今度は<code>fontSize</code>を28から30に変え、もう一度①をクリックして文字が大きくなることを確かめます。",
-      "translation": "现在把 <code>fontSize</code> 从 28 改为 30，再点击一次①，确认文字变大了。"
+      "source": "<code>fontSize</code>を28から30に変え、もう一度①をクリックします。iPhoneで文字が大きくなり、自分の一言が最後まで読めるか確かめます。読みにくければ数値を調整し、①で反映します。",
+      "translation": "把 <code>fontSize</code> 从 28 改为 30，再点击一次①。在 iPhone 上确认文字变大了，并检查自己写的那句话能否从头读到尾。如果不容易阅读，就调整数值，并点击①使修改生效。"
     },
     {
       "source": "後のSTEPで<code>main</code>や状態の初期値を変えたときは、保存してから円形の矢印をクリックします。",
@@ -379,68 +379,36 @@
       "translation": "如果应用正在运行，却找不到工具栏，请打开 <code>View &gt; Command Palette…</code>（表示 → コマンド パレット…）。要更新页面，选择 <code>Flutter: Hot Reload</code>；要恢复初始值，选择 <code>Flutter: Hot Restart</code>；要结束运行，选择 <code>Debug: Stop</code>。"
     },
     {
-      "source": "エラーが出たら<code>View &gt; Problems</code>（表示 → 問題）で最初のエラーを開き、閉じ括弧とカンマを確かめます。STEP 04へ続くので、アプリは実行したままにします。",
-      "translation": "如果出现错误，请选择 <code>View &gt; Problems</code>（表示 → 問題），打开第一条错误，检查右括号和逗号。接下来继续 STEP 04，请让应用保持运行。"
+      "source": "エラーが出たら<code>View &gt; Problems</code>（表示 → 問題）で最初のエラーを開き、閉じ括弧とカンマを確かめます。",
+      "translation": "如果出现错误，请选择 <code>View &gt; Problems</code>（表示 → 問題），打开第一条错误，检查右括号和逗号。"
     },
     {
       "source": "変更する文字とサイズはSwiftのラベル設定と同じ目的です。FlutterではWidgetを記述し直して再表示します。ホットリロードは保存したコードを実行中のアプリへ反映する機能で、ソースを端末内へ永続保存する機能ではありません。",
       "translation": "改变文字和大小，目的与 Swift 中设置标签相同。在 Flutter 中是重新描述 Widget 并重新显示。热重载是把保存的代码反映到正在运行的应用中的功能，不是把源代码持久保存到设备内的功能。"
     },
     {
-      "source": "文字とサイズを変え、ホットリロードで結果を確認できた。",
-      "translation": "已改变文字和大小，并通过热重载确认了结果。"
+      "source": "ホットリロードで自分の一言と文字サイズが反映され、全文が読めた。",
+      "translation": "热重载后，页面显示了我写的那句话，字号也变了，而且整句话都能读完。"
     },
     {
       "source": "STEP 04 · コマ8",
       "translation": "STEP 04 · 第8节课"
     },
     {
-      "source": "文字と大きさをアレンジする",
-      "translation": "修改文字和大小"
+      "source": "変更を控えて実行を終える",
+      "translation": "记下修改并结束运行"
     },
     {
-      "source": "コードは変えません。STEP 02で書いたコードが、第8コマ終了時の基準です。",
-      "translation": "代码不变。STEP 02 中写的代码，就是第8节课结束时的基准。"
+      "source": "次のコマでも自分が変えた行を見つけられるように、<code>lib/main.dart</code>の<code>Text</code>に書いた一言と、<code>fontSize</code>の値を控えておきます。",
+      "translation": "记下你在 <code>lib/main.dart</code> 的 <code>Text</code> 中写的那句话和 <code>fontSize</code> 的值，这样下节课也能找到自己改过的那一行。"
     },
     {
-      "source": "最後に、表示する一言と文字の大きさを自分の題材へ変えます。「毎日必ず」より「できたときに少し」のように、自分が使いやすい文でも構いません。",
-      "translation": "最后，把显示的那句话和文字的大小改成自己的主题。像「できたときに少し」（能做到的时候做一点）而不是「毎日必ず」（每天必做）这样，换成自己更顺手的句子也可以。"
+      "source": "Xcodeでアプリの実行を終えるときと同じように、Visual Studio Codeのデバッグツールバーで四角（<code>Stop</code>）をクリックします。次のコマは、保存した自分のプロジェクトから始めます。",
+      "translation": "像在 Xcode 中结束应用运行时一样，点击 Visual Studio Code 调试工具栏中的方形按钮（<code>Stop</code>）。下节课从你自己保存的项目开始。"
     },
     {
-      "source": "場所",
-      "translation": "位置"
-    },
-    {
-      "source": "変わること",
-      "translation": "会变化的内容"
-    },
-    {
-      "source": "<code>Text</code>の文字列",
-      "translation": "<code>Text</code> 的字符串"
-    },
-    {
-      "source": "画面中央の一言。",
-      "translation": "页面中央的那句话。"
-    },
-    {
-      "source": "<code>TextStyle</code>の<code>fontSize</code>",
-      "translation": "<code>TextStyle</code> 的 <code>fontSize</code>"
-    },
-    {
-      "source": "文字の大きさ。",
-      "translation": "文字的大小。"
-    },
-    {
-      "source": "保存し、ホットリロードして、全文が読めるか確認します。次回の合流のため、変えた文字・数値を控えておきます。",
-      "translation": "保存并热重载，确认整句话能完整读到。为下节课的中途加入做准备，记下自己改过的文字和数值。"
-    },
-    {
-      "source": "Web基礎では既存要素へ<code>textContent</code>を設定しました。Flutterでは表示する<code>Text</code>を返します。同じ「文字を変える」操作でも、画面の指定方法が違います。",
-      "translation": "在 Web 基础中，是给现有元素设置 <code>textContent</code>。在 Flutter 中，是返回要显示的 <code>Text</code>。同样是“改变文字”的操作，指定页面的方法却不同。"
-    },
-    {
-      "source": "変更した場所と、画面の変化を確認した。",
-      "translation": "已确认改动的位置和页面的变化。"
+      "source": "自分の一言と文字サイズを控え、アプリの実行を終了した。",
+      "translation": "我记下了自己写的那句话和字号，并结束了应用的运行。"
     },
     {
       "source": "STEP 05 · コマ9",
@@ -455,8 +423,8 @@
       "translation": "在 Visual Studio Code 中打开同一个 <code>F01StampBoard</code>，按照 <a1>STEP 01 的截图</a1>选择 iPhone 并运行应用。今天的起始页面中央只有一个 <code>Text</code>。本 STEP 把 <code>Center</code> 的 <code>child</code> 换成 <code>Card</code>，把习惯名称、标记和次数放在一张卡片上。"
     },
     {
-      "source": "<code>lib/main.dart</code>で、<code>child: Center(</code>の下にある、<code>child: Text(</code>で始まる1行（赤い行）を消し、同じ場所に緑の行を足します。赤い行は、STEP 04で文字や大きさを変えた行です。枠の中の文字と違っていても、その1行を消します。",
-      "translation": "在 <code>lib/main.dart</code> 中，删除 <code>child: Center(</code> 下面以 <code>child: Text(</code> 开头的那1行（红色的行），并在同一位置添加绿色的行。红色的行就是在 STEP 04 中改过文字和大小的那一行。即使与框里的文字不同，也删除那1行。"
+      "source": "<code>lib/main.dart</code>で、<code>child: Center(</code>の下にある、<code>child: Text(</code>で始まる1行（赤い行）を消し、同じ場所に緑の行を足します。赤い行は、STEP 03で文字と大きさを変えた行です。枠の中の文字と違っていても、その1行を消します。",
+      "translation": "在 <code>lib/main.dart</code> 中，删除 <code>child: Center(</code> 下面以 <code>child: Text(</code> 开头的那1行（红色的行），并在同一位置添加绿色的行。红色的行就是你在 STEP 03 改过文字和字号的那一行。即使与框里的文字不同，也删除那1行。"
     },
     {
       "source": "<code>Card</code>の中に<code>Padding</code>、さらに<code>Column</code>を置きます。<code>children</code>の角括弧の中へ<code>Text</code>、<code>SizedBox</code>、<code>Icon</code>を順番に並べます。今回は回数を変える処理をまだ付けないため、0 / 5 回のままです。",
@@ -479,12 +447,12 @@
       "translation": "STEP 06 · 第9节课"
     },
     {
-      "source": "余白と縦横の並びを読む",
-      "translation": "读懂边距和纵横排列"
+      "source": "カードの並びを読み、余白を変える",
+      "translation": "查看卡片的布局并调整边距"
     },
     {
-      "source": "コードは変えません。STEP 05で書いたカードのコードを読み、余白の値を自分で変えて確かめます。",
-      "translation": "代码不变。阅读 STEP 05 中写的卡片代码，自己修改边距的值来确认效果。"
+      "source": "iPhoneに表示したカードと<code>lib/main.dart</code>を見比べ、どの値がカードの内側の余白や部品どうしの間隔を決めているか確かめます。",
+      "translation": "对照 iPhone 上显示的卡片和 <code>lib/main.dart</code>，找出哪些值决定了卡片的内边距以及部件之间的间距。"
     },
     {
       "source": "<code>Column</code>は縦、<code>Row</code>は横に<code>children</code>を並べます。<code>Column</code>の<code>mainAxisSize: MainAxisSize.min</code>は主軸方向を必要な大きさに絞り、<code>crossAxisAlignment: CrossAxisAlignment.start</code>は横方向の開始側へ寄せます。型名を省略したdot shorthandは使いません。",
@@ -555,12 +523,12 @@
       "translation": "STEP 08 · 第9节课"
     },
     {
-      "source": "配色と表示をそろえる",
-      "translation": "统一配色和显示"
+      "source": "一覧の配色と表示を読み取る",
+      "translation": "查看列表的配色和显示效果"
     },
     {
-      "source": "コードは変えません。STEP 07で書いたコードのうち、配色と表示を決めている部分を読みます。",
-      "translation": "代码不变。阅读 STEP 07 所写代码中决定配色和显示的部分。"
+      "source": "iPhoneに表示した一覧と<code>lib/main.dart</code>を見比べます。画面の背景、カードの背景、合計欄の角を決めている箇所を探しましょう。",
+      "translation": "对照 iPhone 上显示的列表和 <code>lib/main.dart</code>。找出设置页面背景、卡片背景以及合计栏边角形状的位置。"
     },
     {
       "source": "画面全体の配色を<code>StampApp</code>で指定します。<code>MaterialApp</code>の<code>theme</code>に<code>ThemeData</code>、<code>colorScheme</code>に<code>ColorScheme.fromSeed</code>を渡し、<code>seedColor</code>で基準の色を決めます。<code>Color(0xFF287A70)</code>の<code>FF</code>は不透明度、続く6桁はRGBです。",
@@ -595,12 +563,12 @@
       "translation": "修改卡片的主题"
     },
     {
-      "source": "コードは変えません。STEP 07で書いたコードが、第9コマ終了時の基準です。",
-      "translation": "代码不变。STEP 07 中写的代码，就是第9节课结束时的基准。"
-    },
-    {
       "source": "3件の名前と理由を、自分が使いたい題材へ変えます。学習でも、休憩でも、架空の習慣でも構いません。<code>Habit</code>を1つ増やす場合は同じ形でリストへ加えます。",
       "translation": "把3条习惯的名称和理由改成自己想用的主题。学习、休息或虚构的习惯都可以。要增加1个 <code>Habit</code> 时，按同样的形式加到列表里。"
+    },
+    {
+      "source": "場所",
+      "translation": "位置"
     },
     {
       "source": "確認すること",
@@ -611,8 +579,8 @@
       "translation": "<code>Habit</code> 的 <code>name</code>、<code>reason</code>"
     },
     {
-      "source": "カードに自分の名前が出る。理由は次の詳細画面で使うため空にしない。",
-      "translation": "卡片上显示自己写的名称。理由会在之后的详情页面中用到，不要留空。"
+      "source": "カードに自分で付けた習慣名が出る。理由は次の詳細画面で使うため空にしない。",
+      "translation": "卡片上会显示你自己取的习惯名称。理由会在之后的详情页面中用到，不要留空。"
     },
     {
       "source": "文字が読みやすい配色。",
@@ -631,24 +599,20 @@
       "translation": "通过改变数据的值来改变显示，这一点与 Java 的模型相同。Dart 用的是命名参数，所以不会把 <code>name</code> 和 <code>reason</code> 读混。不添加新的 API，只用现有的值和装饰来修改。"
     },
     {
-      "source": "題材と配色を変え、どの値が画面へ出るか確認した。",
-      "translation": "已改变主题和配色，并确认了哪个值会显示到页面上。"
+      "source": "自分で付けた習慣名が、ホットリスタート後のカードに表示された。",
+      "translation": "热重启后，卡片上显示了我自己取的习惯名称。"
     },
     {
       "source": "STEP 10 · コマ10",
       "translation": "STEP 10 · 第10节课"
     },
     {
-      "source": "回数と画面の関係を読む",
-      "translation": "读懂次数与页面的关系"
+      "source": "回数を変えて一覧の表示を確かめる",
+      "translation": "更改次数并检查列表的显示"
     },
     {
-      "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、<a1>STEP 01の写真</a1>と同じ手順で実行します。今日の開始画面は3件の静的な一覧です。今日は「現在の回数から表示する」という宣言的UIの使い方を操作で確かめます。",
-      "translation": "在 Visual Studio Code 中打开 <code>F01StampBoard</code>，按照 <a1>STEP 01 的截图</a1>运行应用。今天从包含 3 条记录的静态列表开始。通过操作来确认声明式 UI 如何根据当前次数显示内容。"
-    },
-    {
-      "source": "このSTEPでは、コードは変えません。STEP 09までのコードで、回数がどの表示につながっているかを読みます。",
-      "translation": "本 STEP 中代码不变。用截至 STEP 09 的代码，读懂次数与哪些显示相关联。"
+      "source": "Visual Studio Codeで<code>F01StampBoard</code>を開き、<a1>STEP 01の写真</a1>と同じ手順で実行します。前のコマで作った習慣が一覧に並ぶことを確かめます。今日は「現在の回数から表示する」という宣言的UIの使い方を操作で確かめます。",
+      "translation": "在 Visual Studio Code 中打开 <code>F01StampBoard</code>，按照 <a1>STEP 01 的截图</a1>运行应用。确认列表中显示了上节课创建的习惯。通过操作来确认声明式 UI 如何根据当前次数显示内容。"
     },
     {
       "source": "<code>Habit</code>の<code>count</code>、合計<code>total</code>、<code>StampMarks</code>の<code>count</code>がどうつながるかを先に読みます。数値・マーク・達成メッセージを別々に記憶せず、<code>count</code>を基準に計算します。初期データの<code>count</code>を一時的に1へ変えてホットリスタートし、複数の表示が同時に変わることを確かめ、0へ戻します。",
@@ -719,12 +683,12 @@
       "translation": "STEP 12 · 第10节课"
     },
     {
-      "source": "合計とマークを値から作る",
-      "translation": "根据值生成合计和标记"
+      "source": "スタンプを押して合計とマークを確かめる",
+      "translation": "盖印章并检查合计和标记"
     },
     {
-      "source": "コードは変えません。STEP 07で書いた、合計を数える<code>for</code>と<code>StampMarks</code>を読みます。",
-      "translation": "代码不变。阅读 STEP 07 中写的、用来计算合计的 <code>for</code> 和 <code>StampMarks</code>。"
+      "source": "<code>lib/main.dart</code>で、各カードの<code>count</code>から合計とマークを表示する箇所を探します。",
+      "translation": "在 <code>lib/main.dart</code> 中找出根据各张卡片的 <code>count</code> 显示合计和标记的地方。"
     },
     {
       "source": "<code>build</code>の最初で<code>total</code>を0にし、<code>for</code>で全件の<code>count</code>を足します。合計を別の状態として持たないため、戻す操作でも合計の更新忘れが起こりにくくなります。",
@@ -739,8 +703,8 @@
       "translation": "用同样的条件也改变颜色，宽度不够时由 <code>Wrap</code> 换行。目标 <code>stampGoal</code> 只放在文件开头的1处，标记数、上限和剩余次数都引用同一个目标。剩余次数是 <code>stampGoal</code> - <code>habit.count</code>。"
     },
     {
-      "source": "別々のカードを1回ずつ押し、合計が2、各カードは1になることを確認します。",
-      "translation": "对不同的卡片各点击1次，确认合计为2、各卡片为1。"
+      "source": "2枚のカードを選びます。上限に達したカードは先に「1つ戻す」を押しておきます。それぞれのカードで「スタンプを押す」を1回押します。両方のカードで回数が1ずつ増え、丸が1つずつチェックに変わり、一覧の合計が2増えることを確かめます。",
+      "translation": "选两张卡片。如果某张卡片已达到上限，先点击它的「1つ戻す」（减一次）。在两张卡片上各点击一次「スタンプを押す」（盖印章）。确认两张卡片上的次数各增加 1，各有一个圆圈变成对勾，列表的合计增加 2。"
     },
     {
       "source": "合計の計算はJavaの拡張<code>for</code>と同じです。違うのは、Flutterでは<code>build</code>のたびに現在の一覧から算出し、その結果を<code>Text</code>へ渡すことです。<code>StampMarks</code>は状態を所有せず、受け取った値の表示だけを担当します。",
@@ -759,16 +723,16 @@
       "translation": "确认上限和退回操作"
     },
     {
-      "source": "コードは変えません。STEP 11で付けたボタンと<code>changeStamp</code>の範囲の確認を、操作して確かめます。",
-      "translation": "代码不变。通过实际操作，确认 STEP 11 中在按钮和 <code>changeStamp</code> 里加上的范围检查。"
+      "source": "1枚のカードで回数を増減し、上限と0回でどちらのボタンが押せるか確かめます。",
+      "translation": "在一张卡片上增加和减少次数，分别检查达到上限时和降到 0 次时哪个按钮可以点击。"
     },
     {
       "source": "回数は0〜<code>stampGoal</code>に収めます。ボタン側では、上限なら<code>onPressed</code>を<code>null</code>にして押せない表示にし、関数側でも範囲外なら<code>return</code>します。表示の無効化とデータの範囲確認を両方置きます。",
       "translation": "把次数控制在0～<code>stampGoal</code> 之内。按钮一侧，到达上限时把 <code>onPressed</code> 设为 <code>null</code>，显示为不可点击；函数一侧，超出范围时也 <code>return</code>。显示的禁用和数据的范围检查两者都要有。"
     },
     {
-      "source": "1件のスタンプを押すボタンを5回押し、達成の文が出て、そのボタンが無効になることを確認します。",
-      "translation": "把其中1条的「スタンプを押す」（盖印章）按钮点击5次，确认出现达成的文字，并且该按钮变为禁用。"
+      "source": "表示が5回になるまで「スタンプを押す」を押し、達成の文が出て、そのボタンが無効になることを確認します。",
+      "translation": "点击「スタンプを押す」（盖印章）直到显示 5 次，确认页面显示已达成目标的文字，且这个按钮变为禁用。"
     },
     {
       "source": "1つ戻して4回にし、スタンプを押すボタンがまた使えることを確認します。",
@@ -807,10 +771,6 @@
       "translation": "修改次数和外观"
     },
     {
-      "source": "コードは変えません。STEP 11まで書いたコードが、第10コマ終了時の基準です。",
-      "translation": "代码不变。写到 STEP 11 为止的代码，就是第10节课结束时的基准。"
-    },
-    {
       "source": "ファイル先頭の<code>stampGoal</code>を5から3や7へ変え、上限・マークの数・残り回数・達成の文がそろうことを確認します。目標を減らす前には回数を0へ戻すか、ホットリスタートします。ホットリロードでは回数が残るため、5回のまま目標を3にすると「5 / 3 回 · あと-2回」と出ます。1つ戻すは押せる表示ですが、<code>changeStamp</code>が目標を超える次の回数を受け付けないため、押しても変わりません。そのときはホットリスタートで0へ戻します。",
       "translation": "把文件开头的 <code>stampGoal</code> 从5改为3或7，确认上限、标记数、剩余次数和达成的文字保持一致。减少目标之前，先把次数退回到0，或者热重启。热重载会保留次数，所以在5次的状态下把目标改为3，就会显示「5 / 3 回 · あと-2回」（5 / 3 次 · 还差-2次）。「1つ戻す」（退回一个）看起来可以点击，但 <code>changeStamp</code> 不接受超过目标的下一个次数，所以点了也不会变。这时用热重启恢复为0。"
     },
@@ -827,8 +787,8 @@
       "translation": "目的与 Java 中不会改变的基准值相同。Dart 的 <code>const</code> 是在编译时确定的值，这次用它在1处管理目标次数。不加新功能，只修改现有的数值和装饰。"
     },
     {
-      "source": "目標と配色を変えても、上限・取消し・合計がそろった。",
-      "translation": "改变目标和配色后，上限、退回和合计仍然一致。"
+      "source": "自分で決めた目標回数で上限に達し、1つ戻すとカードの回数と合計が1ずつ減った。",
+      "translation": "次数达到我设定的目标后就无法再增加，减一次后，卡片的次数和合计各减少了 1。"
     },
     {
       "source": "STEP 15 · コマ11",
@@ -843,12 +803,8 @@
       "translation": "在 Visual Studio Code 中打开 <code>F01StampBoard</code>，按照 <a1>STEP 01 的截图</a1>运行应用。今天从可以增减印章的列表开始。接下来要让「続けたい理由」（想坚持的理由）能在另一个页面中阅读。"
     },
     {
-      "source": "このSTEPでは、コードは変えません。詳細へ渡す<code>Habit</code>の項目を、STEP 14までのコードで確かめます。",
-      "translation": "本 STEP 中代码不变。用截至 STEP 14 的代码，确认要传给详情的 <code>Habit</code> 有哪些项目。"
-    },
-    {
-      "source": "詳細へ渡すのは選んだ<code>Habit</code>です。名前だけでなく<code>reason</code>と<code>count</code>も1つの値として渡せるため、同じ内容をもう一度検索する必要がありません。詳細では編集せず、スタンプの操作は一覧へ戻って行います。",
-      "translation": "传给详情的是选中的 <code>Habit</code>。不只是名称，<code>reason</code> 和 <code>count</code> 也能作为1个值一起传过去，所以不需要再查找一次同样的内容。详情中不做编辑，印章的操作回到列表进行。"
+      "source": "<code>lib/main.dart</code>で習慣を1件選び、<code>Habit</code>の名前・理由・回数を確かめます。詳細画面にはこの<code>Habit</code>を渡します。名前だけでなく<code>reason</code>と<code>count</code>も1つの値として渡せるため、同じ内容をもう一度検索する必要がありません。詳細では編集せず、スタンプの操作は一覧へ戻って行います。",
+      "translation": "在 <code>lib/main.dart</code> 中选一个习惯，查看这个 <code>Habit</code> 的名称、理由和次数。传给详情页面的是这个 <code>Habit</code>。不只是名称，<code>reason</code> 和 <code>count</code> 也能作为1个值一起传过去，所以不需要再查找一次同样的内容。详情中不做编辑，印章的操作回到列表进行。"
     },
     {
       "source": "まず名前と<code>reason</code>を読み比べ、空の理由があれば記入します。個人的な内容を公開する必要はなく、架空の習慣でも構いません。クリック処理を増やす前に、表示に必要なデータが<code>Habit</code>へそろっていることを確認します。",
@@ -919,12 +875,12 @@
       "translation": "STEP 17 · 第11节课"
     },
     {
-      "source": "受け取った習慣を表示する",
-      "translation": "显示收到的习惯"
+      "source": "詳細に表示された習慣を確かめる",
+      "translation": "核对详情中显示的习惯"
     },
     {
-      "source": "コードは変えません。STEP 16でファイルの末尾に追加した<code>HabitDetailPage</code>を読みます。",
-      "translation": "代码不变。阅读 STEP 16 中添加到文件末尾的 <code>HabitDetailPage</code>。"
+      "source": "一覧で「詳しく見る」を押し、詳細に出た習慣の名前・回数・理由を、<code>lib/main.dart</code>の末尾にある<code>HabitDetailPage</code>と見比べます。",
+      "translation": "在列表中点击「詳しく見る」（查看详情），对照 <code>lib/main.dart</code> 末尾的 <code>HabitDetailPage</code>，核对详情中显示的习惯名称、次数和理由。"
     },
     {
       "source": "<code>HabitDetailPage</code>は受け取った<code>Habit</code>を表示するだけなので<code>StatelessWidget</code>です。<code>const HabitDetailPage({super.key, required this.habit})</code>で<code>habit</code>を必須にし、<code>final</code>フィールドへ保持します。",
@@ -939,16 +895,16 @@
       "translation": "列表和详情使用同一个 <code>StampMarks</code>，所以目标次数和颜色的基准是一致的。不在详情中新建 <code>count</code> 的状态。直接显示收到的 <code>habit.count</code>。"
     },
     {
-      "source": "3件とも詳細を開き、理由の取り違えがないか、長文が読めるかを確かめます。",
-      "translation": "3条都打开详情，确认理由没有弄混，长文能够阅读。"
+      "source": "ほかの習慣も順に詳細を開き、理由の取り違えがないか、長文が読めるかを確かめます。",
+      "translation": "依次打开其他习惯的详情，确认每个理由都对应正确的习惯，并检查较长的文字能否读完。"
     },
     {
       "source": "Swiftの初期化時に値を受け取る形に対応します。Dartは<code>required</code> <code>this.habit</code>で必須引数と代入をまとめます。表示専用だから<code>StatelessWidget</code>を選び、更新を管理する<code>State</code>を余分に作りません。",
       "translation": "对应 Swift 在初始化时接收值的形式。Dart 用 <code>required</code> <code>this.habit</code> 把必需参数和赋值合在一起。因为只用于显示，所以选择 <code>StatelessWidget</code>，不额外创建管理更新的 <code>State</code>。"
     },
     {
-      "source": "3件の名前・回数・理由が正しく表示された。",
-      "translation": "3条习惯的名称、次数和理由已正确显示。"
+      "source": "どの習慣でも、その習慣の名前・回数・理由が表示された。",
+      "translation": "每个习惯都显示了它自己的名称、次数和理由。"
     },
     {
       "source": "STEP 18 · コマ11",
@@ -959,24 +915,20 @@
       "translation": "从列表到详情连贯地确认"
     },
     {
-      "source": "コードは変えません。STEP 16まで書いたコードで確かめます。",
-      "translation": "代码不变。用写到 STEP 16 为止的代码来确认。"
+      "source": "自分のスタンプ帳で、一覧で変えた回数が詳細にも反映されるか、次の順で試します。",
+      "translation": "在自己的印章簿中按以下顺序操作，看看在列表中改过的次数是否也会反映在详情中。"
     },
     {
-      "source": "最後に一覧と詳細を通して動かします。説明を読めるだけでなく、変更したデータが操作中も一致することを確かめます。",
-      "translation": "最后把列表和详情连起来运行一遍。不只是能读懂说明，还要确认改动的数据在操作中也保持一致。"
+      "source": "一覧の件数と合計が、自分の習慣リストと各カードの回数に合っていることを確かめます。",
+      "translation": "确认列表的条目数与自己的习惯数相符，合计与各张卡片的次数之和相符。"
     },
     {
-      "source": "一覧で初期3件と合計0を確認します。",
-      "translation": "在列表中确认初始的3条和合计0。"
+      "source": "1件を自分の目標回数まで増やし、「スタンプを押す」が無効になったら「1つ戻す」を押します。",
+      "translation": "把其中一个习惯的次数增加到你设定的目标，等「スタンプを押す」（盖印章）变为禁用后，点击「1つ戻す」（减一次）。"
     },
     {
-      "source": "1件を5回まで押し、上限を確認して1つ戻します。",
-      "translation": "对其中1条点击到5次，确认上限后退回1个。"
-    },
-    {
-      "source": "詳しく見るで名前・4回・理由が合うことを確認します。",
-      "translation": "用「詳しく見る」（查看详情）确认名称、4次和理由都对得上。"
+      "source": "「詳しく見る」を押し、名前と理由が選んだ習慣のもので、表示が目標より1回少ないことを確かめます。",
+      "translation": "点击「詳しく見る」（查看详情），确认名称和理由属于所选的习惯，显示的次数比目标少 1 次。"
     },
     {
       "source": "戻って別のカードも操作し、合計と各回数の関係を確認します。",
@@ -1007,12 +959,12 @@
       "translation": "确认可以修改的地方"
     },
     {
-      "source": "コードは変えません。STEP 16まで書いたコードが、<code>F01StampBoard</code>の完成版です。",
-      "translation": "代码不变。写到 STEP 16 为止的代码，就是 <code>F01StampBoard</code> 的完成版。"
-    },
-    {
       "source": "仕上げに、自分の題材で使いやすいスタンプ帳にします。変更する場所は、ここまでに扱った範囲から選びます。",
       "translation": "最后，把它做成用自己的主题、用起来顺手的印章簿。要修改的位置，从到目前为止学过的范围中选择。"
+    },
+    {
+      "source": "変わること",
+      "translation": "会变化的内容"
     },
     {
       "source": "一覧の名前と詳細の理由。",
